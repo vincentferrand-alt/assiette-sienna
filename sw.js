@@ -2,7 +2,7 @@
    - la page : réseau d'abord (pour recevoir les nouvelles versions), sinon la copie gardée sur l'appareil ;
    - les modules Firebase : gardés sur l'appareil après le premier chargement ;
    - produits-off.json : géré par l'appli elle-même (IndexedDB), pas ici. */
-const V = 'assiette-v1';
+const V = 'assiette-v2';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).catch(() => {}).then(() => self.skipWaiting()));
@@ -20,7 +20,8 @@ function networkFirst(r) {
     const finish = x => { if (!done) { done = true; resolve(x); } };
     // réseau trop lent (mauvais wifi) : au bout de 3 s on ouvre la copie de l'appareil
     const t = setTimeout(() => caches.match(r, { ignoreSearch: true }).then(m => { if (m) finish(m); }), 3000);
-    fetch(r).then(res => {
+    // no-cache : on redemande toujours au site s'il y a une nouvelle version (sinon le navigateur garde l'ancienne ~10 min)
+    fetch(r.url, { cache: 'no-cache', credentials: 'same-origin' }).then(res => {
       if (res.ok) { const cp = res.clone(); caches.open(V).then(c => c.put(r, cp)); }
       clearTimeout(t); finish(res);
     }).catch(() => { clearTimeout(t); fromCache(r).then(finish); });

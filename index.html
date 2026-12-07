@@ -320,6 +320,8 @@ body.compact .total .big{font-size:clamp(36px,7vh,52px)}
   <p id="st-msg" style="font-size:14px;color:#567;min-height:18px"></p>
   <button class="btn blue" style="font-size:18px;padding:12px" onclick="autoUpdateBase(true)">🔄 Mettre à jour les produits maintenant</button>
   <p id="st-extra" style="font-size:13px;color:#789"></p>
+  <button class="btn ghost" onclick="updateApp()">⬆️ Mettre à jour l'appli</button>
+  <p id="st-ver" style="font-size:13px;color:#789;margin:0"></p>
   <div id="st-errs" style="text-align:left;font-size:12px;color:#789;margin:6px 0"></div>
   <div class="two"><button class="btn grey" onclick="closeSettings()">Fermer</button></div>
   <p style="font-size:12px;color:#789">Les produits se mettent à jour tout seuls quand l'appli est ouverte avec internet. Données : <a href="https://openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a> (licence ODbL) et table Ciqual de l'Anses (Licence Ouverte). Valeurs indicatives, à vérifier sur l'étiquette.</p>
@@ -353,6 +355,7 @@ body.compact .total .big{font-size:clamp(36px,7vh,52px)}
   <h2>👋 Bienvenue !</h2><p>Qui utilise cet appareil ?</p>
   <div id="r-body"></div>
 </div></div>
+<button id="upd-bar" onclick="updateApp()" style="display:none;position:fixed;left:50%;bottom:max(10px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:30;background:#2fb36f;color:#fff;border-radius:18px;padding:10px 16px;font-size:16px;font-weight:800;box-shadow:0 4px 0 #1f8a52;white-space:nowrap">🆕 Nouvelle version : touche ici</button>
 <div id="toast" style="display:none;position:fixed;left:50%;top:max(10px,env(safe-area-inset-top));transform:translateX(-50%);background:#233;color:#fff;border-radius:16px;padding:8px 14px;font-size:14px;font-weight:600;z-index:30;max-width:92vw;text-align:center"></div>
 
 <script>
@@ -1562,6 +1565,31 @@ function applyIcons(){
     }
   }catch(err){}
 }
+/* ---------- MISE À JOUR DE L'APPLI ----------
+ APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
+ (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
+const APP_VERSION='2026-12-07.2';
+let updChecked=0,updNew='';
+async function fetchSiteVersion(){
+  const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);
+  const m=(await r.text()).match(/const APP_VERSION='([^']+)'/);return m?m[1]:'';
+}
+async function checkUpdate(force){
+  if(!/^https?:$/.test(location.protocol)||(!force&&Date.now()-updChecked<20*60e3))return;
+  updChecked=Date.now();
+  try{const v=await fetchSiteVersion();if(v&&v!==APP_VERSION){updNew=v;$('upd-bar').style.display='block';verUI()}}catch(e){}
+}
+function verUI(){const e=$('st-ver');if(e)e.textContent='Version '+APP_VERSION+(updNew?' · nouvelle version prête : '+updNew:' · à jour')}
+async function updateApp(){
+  if(!/^https?:$/.test(location.protocol)){info('Mise à jour','Cette copie de l\'appli est un fichier sur l\'appareil : ouvre l\'appli depuis son adresse internet pour avoir les mises à jour.');return}
+  toast('⬆️ Mise à jour…');
+  try{await fetchSiteVersion()}catch(e){toast('');info('Pas d\'internet','Connecte-toi au wifi ou au réseau, puis réessaie.');return}
+  try{const r=await navigator.serviceWorker.getRegistration();if(r)await r.update()}catch(e){}
+  try{const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}catch(e){} // seulement la copie de l'appli : repas et réglages restent
+  location.reload();
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate()});
+setTimeout(()=>checkUpdate(true),4000);
 function registerSW(){if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{})}
 
 /* ---------- TITRE DE L'APPLI (chaque famille met le sien) ---------- */
@@ -1578,7 +1606,7 @@ function titleSet(){return !!titleCfg&&(titleCfg.t!=='Mon assiette'||titleCfg.e!
  À l'ouverture, avec internet, l'appli vérifie (au plus toutes les 12 h) s'il a changé et le recharge en arrière-plan. */
 function fmtDate(d){const x=new Date(d);return isNaN(x)?String(d):x.toLocaleDateString('fr-FR')}
 function toast(t,ms){const e=$('toast');e.textContent=t;e.style.display=t?'block':'none';clearTimeout(e._t);if(t&&ms)e._t=setTimeout(()=>e.style.display='none',ms)}
-function openSettings(){$('st-msg').textContent='';$('st-bar').style.width='0';renderSettings();syncUI();renderSetParent();errUI();$('m-set').classList.add('on')}
+function openSettings(){$('st-msg').textContent='';$('st-bar').style.width='0';renderSettings();syncUI();renderSetParent();errUI();verUI();checkUpdate(true);$('m-set').classList.add('on')}
 function closeSettings(){unlockedUntil=0;closeM('m-set')} // on reverrouille en fermant
 function renderSettings(){
   const b=BASEINFO;
