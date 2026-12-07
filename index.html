@@ -1125,6 +1125,7 @@ const cleanCode=c=>String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
 const fmtCode=c=>(c.match(/.{1,5}/g)||[]).join('-');
 const famPath=()=>'familles/'+fam.id;
 const plain=o=>JSON.parse(JSON.stringify(o));
+const SYNC_DAYS=7;
 function syncConfigured(){return !!(FIREBASE_CONFIG||window.__fbMock)}
 async function fbAdapter(){
   if(window.__fbMock)return window.__fbMock;
@@ -1139,6 +1140,8 @@ async function fbAdapter(){
     set:(p,d)=>F.setDoc(ref(p),d),
     del:p=>F.deleteDoc(ref(p)),
     onCol:(p,cb,err)=>F.onSnapshot(F.query(F.collection(db,...p.split('/')),F.limit(400)),s=>safe(()=>cb(s.docs.map(d=>({_id:d.id,...d.data()})),s.metadata)),err),
+    // seulement les documents récents : beaucoup moins de lectures (quota gratuit de Firebase)
+    onColSince:(p,f,min,cb,err)=>F.onSnapshot(F.query(F.collection(db,...p.split('/')),F.where(f,'>=',min),F.limit(200)),s=>safe(()=>cb(s.docs.map(d=>({_id:d.id,...d.data()})),s.metadata)),err),
     onDoc:(p,cb,err)=>F.onSnapshot(ref(p),s=>safe(()=>cb(s.exists()?s.data():null,s.metadata)),err)
   };
 }
@@ -1159,8 +1162,14 @@ async function syncStart(){
   const P=famPath();
   // les repas notés avant de rejoindre la famille sont envoyés une fois
   hist.forEach(m=>{if(!m.sync){FB.set(P+'/repas/'+mealRid(m),mealDoc(m)).catch(syncFail);m.sync=1}});save('mp_hist',hist);
-  unsubs.push(FB.onCol(P+'/repas',docs=>{
-    hist=docs.map(d=>({...d,rid:d._id,sync:1})).sort((a,b)=>a.t<b.t?1:-1).slice(0,300);
+  /* Repas : on ne relit que ceux des 7 derniers jours (sinon tout l'historique est relu à chaque ouverture
+     et le quota gratuit de Firebase ne suffit que pour une dizaine de familles). Les plus anciens restent sur l'appareil. */
+  const since=new Date(Date.now()-SYNC_DAYS*864e5).toISOString();
+  const onRepas=(cb,e)=>FB.onColSince?FB.onColSince(P+'/repas','t',since,cb,e):FB.onCol(P+'/repas',cb,e);
+  unsubs.push(onRepas(docs=>{
+    const recent=docs.filter(d=>d.t>=since).map(d=>({...d,rid:d._id,sync:1})),ids=new Set(recent.map(d=>d.rid));
+    const old=hist.filter(m=>m.t<since&&!(m.rid&&ids.has(m.rid)));
+    hist=[...recent,...old].sort((a,b)=>a.t<b.t?1:-1).slice(0,300);
     save('mp_hist',hist);if(viewOn('hist'))renderHist();
     syncState='ok';syncUI();
   },syncFail));
