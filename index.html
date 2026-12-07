@@ -134,6 +134,13 @@ h1{margin:0;font-size:clamp(19px,5vw,26px);flex:1;line-height:1.15}
 .hdet.on{display:block}
 .hdet div.l{display:flex;justify-content:space-between;gap:8px;padding:4px 0;font-size:16px}
 .hdet .two .btn{font-size:17px;padding:12px}
+.camhelp{text-align:left;background:#fff6e8;border-radius:18px;padding:12px 14px;margin-bottom:8px}
+.camhelp h3{margin:0 0 6px;font-size:19px;text-align:center}
+.camhelp ol{margin:0;padding-left:0;list-style:none;counter-reset:n}
+.camhelp li{counter-increment:n;position:relative;padding:6px 0 6px 40px;font-size:16px;line-height:1.3}
+.camhelp li::before{content:counter(n);position:absolute;left:0;top:4px;width:30px;height:30px;border-radius:50%;background:#ff8a2a;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.camhelp b{white-space:nowrap}
+.camhelp .alt{font-size:14px;color:#678;margin-top:6px}
 .scanbox{background:#222;border-radius:20px;overflow:hidden;position:relative;margin-bottom:8px;min-height:140px}
 .scanbox video{width:100%;display:block;height:min(38vh,320px);object-fit:cover;background:#222}
 .scanbox .aim{position:absolute;left:8%;right:8%;top:30%;bottom:30%;border:4px solid #ff8a2a;border-radius:14px;pointer-events:none}
@@ -193,6 +200,7 @@ body.compact .total .big{font-size:clamp(36px,7vh,52px)}
   .prog,.gdots i{background:#2e4238}
   .hdet{border-color:#2e4238}
   .modal{background:rgba(0,0,0,.65)}
+  .camhelp{background:#2b2416;color:#efe6d6}.camhelp .alt{color:#a9b8b0}
   .shgrid a{background:#1b2a23;color:#e3ece7;box-shadow:0 2px 0 #0a120e}
   #fam-box div[style*="monospace"]{background:#0f1a15!important}
   a{color:#7fb6ff}
@@ -299,7 +307,8 @@ body.compact .total .big{font-size:clamp(36px,7vh,52px)}
 <!-- MODAL SCANNER -->
 <div class="modal" id="m-scan"><div class="box">
   <h2>📷 Scanner</h2>
-  <div class="scanbox"><video id="s-video" playsinline muted autoplay></video><div class="aim"></div></div>
+  <div class="camhelp" id="s-help" style="display:none"></div>
+  <div class="scanbox" id="s-box"><video id="s-video" playsinline muted autoplay></video><div class="aim"></div></div>
   <div id="s-msg">Place le code-barres bien droit dans le cadre.</div>
   <button class="btn ghost" id="s-cam" style="display:none;font-size:16px;padding:9px;margin-bottom:6px" onclick="switchCam()">🔄 Autre caméra</button>
   <input type="file" id="s-file" accept="image/*" capture="environment" style="display:none" onchange="photoScan(this)">
@@ -965,7 +974,7 @@ function stopScan(){
   if(scanStream){scanStream.getTracks().forEach(t=>t.stop());scanStream=null}
   try{$('s-video').srcObject=null}catch(e){}
 }
-function closeScan(){stopScan();closeM('m-scan')}
+function closeScan(){stopScan();hideCamHelp();closeM('m-scan')}
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&scanning)closeScan()});
 /* Caméra : certains téléphones (souvent Samsung à plusieurs objectifs) donnent une image NOIRE avec l'objectif choisi
  par défaut. L'appli le détecte et essaie alors les autres caméras arrière ; on peut aussi changer à la main.
@@ -1009,6 +1018,55 @@ async function nextCam(auto){
 }
 async function switchCam(){if(scanning){scanUserCam=true;await nextCam(false)}}
 let scanFrames=0,scanDark=0,scanUserCam=false;
+
+/* ---------- CAMÉRA BLOQUÉE : aide pas à pas ----------
+ Une page web ne peut pas ouvrir les réglages du téléphone. On redemande l'autorisation quand c'est possible,
+ sinon on montre les étapes pour CE téléphone / navigateur. */
+async function camPermState(){
+  try{if(navigator.permissions&&navigator.permissions.query){const st=await navigator.permissions.query({name:'camera'});
+    if(!st._w){st._w=1;st.onchange=()=>{if(st.state==='granted'&&$('s-help').style.display!=='none'&&$('m-scan').classList.contains('on'))openScan()}}
+    return st.state}}catch(e){}
+  return 'inconnu';
+}
+function camEnv(){
+  const ua=navigator.userAgent,ios=/iPad|iPhone|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  const inst=matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches||navigator.standalone;
+  return {ios,inst,samsung:/SamsungBrowser/.test(ua),android:/Android/.test(ua),site:location.hostname||'ce site'};
+}
+function hideCamHelp(){$('s-help').style.display='none';$('s-box').style.display='';$('s-msg').style.display=''}
+function showCamHelp(state){
+  const E=camEnv(),site='<b>'+esc(E.site)+'</b>';let steps;
+  if(E.ios)steps=[
+    'Ouvre l\'appli <b>Réglages</b> ⚙️ de l\'iPhone / iPad.',
+    'Descends et touche <b>Safari</b> (sur les iOS récents : <b>Apps</b> → <b>Safari</b>).',
+    'Touche <b>Appareil photo</b> et choisis <b>Demander</b> ou <b>Autoriser</b>.',
+    'Reviens ici et touche <b>🔄 Réessayer</b>.'];
+  else if(E.samsung)steps=[
+    E.inst?'Ouvre l\'appli <b>Samsung Internet</b>.':'Touche le <b>cadenas 🔒</b> à gauche de l\'adresse, puis <b>Autorisations</b> → <b>Appareil photo</b> → <b>Autoriser</b>. Sinon :',
+    'Menu <b>≡</b> (en bas à droite) → <b>Paramètres</b> → <b>Sites et téléchargements</b> → <b>Autorisations des sites</b> → <b>Appareil photo</b>.',
+    'Trouve '+site+' et choisis <b>Autoriser</b>.',
+    'Toujours bloqué ? <b>Paramètres</b> du téléphone → <b>Applications</b> → <b>Samsung Internet</b> → <b>Autorisations</b> → <b>Appareil photo</b> → <b>Autoriser</b>.',
+    'Reviens ici et touche <b>🔄 Réessayer</b>.'];
+  else if(E.android)steps=[
+    E.inst?'Ouvre l\'appli <b>Chrome</b>.':'Touche le petit symbole <b>⚙️ / 🔒</b> à gauche de l\'adresse → <b>Autorisations</b> → <b>Appareil photo</b> → <b>Autoriser</b>. Sinon :',
+    'Menu <b>⋮</b> (en haut à droite) → <b>Paramètres</b> → <b>Paramètres des sites</b> → <b>Appareil photo</b>.',
+    'Dans <b>Bloqués</b>, touche '+site+' et choisis <b>Autoriser</b>.',
+    'Toujours bloqué ? <b>Paramètres</b> du téléphone → <b>Applications</b> → <b>Chrome</b> → <b>Autorisations</b> → <b>Appareil photo</b> → <b>Autoriser</b>.',
+    'Reviens ici et touche <b>🔄 Réessayer</b>.'];
+  else steps=[
+    'Clique sur le <b>cadenas 🔒</b> (ou ⚙️) à gauche de l\'adresse.',
+    'Mets <b>Caméra</b> sur <b>Autoriser</b>.',
+    'Sur Windows, vérifie aussi : <b>Paramètres</b> → <b>Confidentialité</b> → <b>Caméra</b> → autoriser les applis.',
+    'Reviens ici et clique sur <b>🔄 Réessayer</b>.'];
+  $('s-box').style.display='none';
+  const h=$('s-help');h.style.display='block';
+  h.innerHTML=`<h3>🔒 La caméra est bloquée</h3>
+    ${state==='prompt'||state==='inconnu'?'<button class="btn green" style="font-size:19px;padding:12px" onclick="openScan()">🔓 Autoriser la caméra</button><div class="alt" style="margin:0 0 6px">Si le téléphone demande, touche « Autoriser ». S\'il ne demande rien, suis les étapes :</div>':''}
+    <ol>${steps.map(x=>'<li>'+x+'</li>').join('')}</ol>
+    <button class="btn blue" style="font-size:18px;padding:11px;margin:8px 0 2px" onclick="openScan()">🔄 Réessayer</button>
+    <div class="alt">Sans attendre : « 📸 Prendre une photo du code » marche même quand la caméra est bloquée ici.</div>`;
+  $('s-msg').textContent='';$('s-msg').style.display='none';
+}
 async function openScan(){
   lastView=document.querySelector('.view.on').id.slice(2);
   $('s-man').value='';$('m-scan').classList.add('on');$('s-cam').style.display='none';
@@ -1016,11 +1074,15 @@ async function openScan(){
   if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.isSecureContext){
     msg.textContent='La caméra en direct ne marche que si l\'appli est ouverte depuis un lien https:// . Ici, utilise « 📸 Prendre une photo du code » ou tape les chiffres.';return;
   }
+  hideCamHelp();
+  const pst=await camPermState();
+  if(pst==='denied'){showCamHelp(pst);return}
+  if(pst==='prompt')msg.textContent='📷 Le téléphone va te demander la caméra : touche « Autoriser » 👍';
   scanTried=new Set();scanUserCam=false;
   const saved=load('mp_cam','');
   try{
     try{await startCam(saved||null)}catch(e){if(!saved)throw e;await startCam(null)}
-  }catch(e){msg.textContent=camErrText(e);return}
+  }catch(e){if(/NotAllowed|Security|Permission/i.test(e&&e.name||'')){showCamHelp(await camPermState());return}msg.textContent=camErrText(e);return}
   await listCams(); // les noms des caméras ne sont connus qu'après l'autorisation
   const v=$('s-video');
   scanning=true;scanFrames=0;scanDark=0;
@@ -1621,7 +1683,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-07.3';
+const APP_VERSION='2026-12-07.4';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);
