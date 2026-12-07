@@ -301,6 +301,7 @@ body.compact .total .big{font-size:clamp(36px,7vh,52px)}
   <h2>📷 Scanner</h2>
   <div class="scanbox"><video id="s-video" playsinline muted autoplay></video><div class="aim"></div></div>
   <div id="s-msg">Place le code-barres bien droit dans le cadre.</div>
+  <button class="btn ghost" id="s-cam" style="display:none;font-size:16px;padding:9px;margin-bottom:6px" onclick="switchCam()">🔄 Autre caméra</button>
   <input type="file" id="s-file" accept="image/*" capture="environment" style="display:none" onchange="photoScan(this)">
   <button class="btn blue" style="font-size:18px;padding:12px;margin-bottom:6px" onclick="$('s-file').click()">📸 Prendre une photo du code</button>
   <label>Ou tape les chiffres du code-barres</label>
@@ -966,32 +967,84 @@ function stopScan(){
 }
 function closeScan(){stopScan();closeM('m-scan')}
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&scanning)closeScan()});
+/* Caméra : certains téléphones (souvent Samsung à plusieurs objectifs) donnent une image NOIRE avec l'objectif choisi
+ par défaut. L'appli le détecte et essaie alors les autres caméras arrière ; on peut aussi changer à la main.
+ La caméra qui marche est gardée pour la fois suivante. */
+let scanCams=[],scanCamIdx=-1,scanTried=new Set();
+function camErrText(e){
+  const n=e&&e.name||'';
+  if(/NotAllowed|Security|Permission/i.test(n))return '🔒 La caméra n\'est pas autorisée.\n• Touche le petit symbole à gauche de l\'adresse (ou ⋮ → Paramètres → Paramètres des sites → Caméra) et choisis « Autoriser ».\n• Vérifie aussi : Paramètres du téléphone → Applications → Chrome (ou Samsung Internet) → Autorisations → Appareil photo → Autoriser.\nEn attendant : « 📸 Prendre une photo » ou tape les chiffres.';
+  if(/NotReadable|TrackStart|Abort/i.test(n))return '📷 La caméra est déjà utilisée par une autre appli (appareil photo, visio…). Ferme-la et réessaie, ou utilise « 📸 Prendre une photo ».';
+  if(/NotFound|Overconstrained/i.test(n))return 'Pas de caméra trouvée. Utilise « 📸 Prendre une photo » ou tape les chiffres.';
+  return 'La caméra ne démarre pas ('+(n||'erreur')+'). Utilise « 📸 Prendre une photo » ou tape les chiffres.';
+}
+async function listCams(){
+  try{
+    const all=(await navigator.mediaDevices.enumerateDevices()).filter(d=>d.kind==='videoinput');
+    const back=d=>/back|rear|arri[eè]re|environment|world/i.test(d.label);
+    scanCams=[...all.filter(back),...all.filter(d=>!back(d))];
+  }catch(e){scanCams=[]}
+  $('s-cam').style.display=scanCams.length>1?'block':'none';
+}
+async function startCam(deviceId){
+  if(scanStream){scanStream.getTracks().forEach(t=>t.stop());scanStream=null}
+  const size={width:{ideal:1280},height:{ideal:720}};
+  const c=deviceId?{deviceId:{exact:deviceId},...size}:{facingMode:{ideal:'environment'},...size};
+  try{scanStream=await navigator.mediaDevices.getUserMedia({video:c,audio:false})}
+  catch(e){if(!deviceId||!/Overconstrained|NotReadable/i.test(e&&e.name||''))throw e;
+    scanStream=await navigator.mediaDevices.getUserMedia({video:{deviceId:{exact:deviceId}},audio:false})}
+  const tr=scanStream.getVideoTracks()[0],id=tr&&tr.getSettings&&tr.getSettings().deviceId||deviceId||'';
+  scanCamIdx=scanCams.findIndex(d=>d.deviceId===id);if(id)scanTried.add(id);
+  const v=$('s-video');v.muted=true;v.setAttribute('playsinline','');v.srcObject=scanStream;
+  try{await v.play()}catch(e){}
+  return id;
+}
+async function nextCam(auto){
+  if(!scanCams.length)await listCams();
+  if(scanCams.length<2)return false;
+  let i=scanCamIdx;
+  for(let k=0;k<scanCams.length;k++){i=(i+1)%scanCams.length;if(!auto||!scanTried.has(scanCams[i].deviceId))break;if(k===scanCams.length-1)return false}
+  $('s-msg').textContent=(auto?'Image noire : j\'essaie une autre caméra… ':'Caméra ')+(i+1)+'/'+scanCams.length;
+  try{await startCam(scanCams[i].deviceId);scanFrames=0;scanDark=0;return true}catch(e){$('s-msg').textContent=camErrText(e);return false}
+}
+async function switchCam(){if(scanning){scanUserCam=true;await nextCam(false)}}
+let scanFrames=0,scanDark=0,scanUserCam=false;
 async function openScan(){
   lastView=document.querySelector('.view.on').id.slice(2);
-  $('s-man').value='';$('m-scan').classList.add('on');
-  const msg=$('s-msg');msg.textContent='Je démarre la caméra…';
+  $('s-man').value='';$('m-scan').classList.add('on');$('s-cam').style.display='none';
+  const msg=$('s-msg');msg.style.whiteSpace='pre-line';msg.textContent='Je démarre la caméra…';
   if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.isSecureContext){
     msg.textContent='La caméra en direct ne marche que si l\'appli est ouverte depuis un lien https:// . Ici, utilise « 📸 Prendre une photo du code » ou tape les chiffres.';return;
   }
+  scanTried=new Set();scanUserCam=false;
+  const saved=load('mp_cam','');
   try{
-    scanStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'},width:{ideal:1280},height:{ideal:720}},audio:false});
-  }catch(e){msg.textContent='La caméra est bloquée ('+(e&&e.name||'erreur')+'). Autorise-la dans les réglages du navigateur, ou utilise « 📸 Prendre une photo » / tape le code.';return}
-  const v=$('s-video');v.muted=true;v.setAttribute('playsinline','');v.srcObject=scanStream;
-  try{await v.play()}catch(e){}
-  scanning=true;
-  let n=0;
+    try{await startCam(saved||null)}catch(e){if(!saved)throw e;await startCam(null)}
+  }catch(e){msg.textContent=camErrText(e);return}
+  await listCams(); // les noms des caméras ne sont connus qu'après l'autorisation
+  const v=$('s-video');
+  scanning=true;scanFrames=0;scanDark=0;
   const native='BarcodeDetector' in window;
   let det=null;
   if(native){try{det=new BarcodeDetector({formats:['ean_13','ean_8','upc_a','upc_e']})}catch(e){try{det=new BarcodeDetector()}catch(e2){det=null}}}
   const cv=document.createElement('canvas'),cx=cv.getContext('2d',{willReadFrequently:true});
+  const lum=document.createElement('canvas');lum.width=32;lum.height=18;const lx=lum.getContext('2d',{willReadFrequently:true});
   const loop=async()=>{
     if(!scanning)return;
-    n++;
+    scanFrames++;
     if(!v.videoWidth){
-      if(n>15)msg.textContent='La caméra ne s\'affiche pas. Utilise « 📸 Prendre une photo du code » ou tape les chiffres.';
+      if(scanFrames===12&&!scanUserCam&&await nextCam(true)){scanTimer=setTimeout(loop,250);return}
+      if(scanFrames>16)msg.textContent='La caméra ne s\'affiche pas. Touche « 🔄 Autre caméra », ou utilise « 📸 Prendre une photo du code » / tape les chiffres.';
       scanTimer=setTimeout(loop,250);return;
     }
-    if(n===1||n%8===0)msg.textContent='Place le code-barres bien droit dans le cadre 📦 ('+v.videoWidth+'×'+v.videoHeight+(det?' · lecteur du téléphone':' · lecteur intégré')+')';
+    // image noire ? (moyenne de luminosité très basse pendant ~2 s)
+    if(scanFrames%5===0){
+      try{lx.drawImage(v,0,0,32,18);const d=lx.getImageData(0,0,32,18).data;let s=0;for(let i=0;i<d.length;i+=4)s+=d[i]+d[i+1]+d[i+2];
+        if(s/(d.length/4*3)<6)scanDark++;else{scanDark=0;const tr=scanStream&&scanStream.getVideoTracks()[0],id=tr&&tr.getSettings&&tr.getSettings().deviceId;if(id&&scanFrames>10)save('mp_cam',id)}}catch(e){}
+      if(scanDark>=2&&!scanUserCam){scanDark=0;if(await nextCam(true)){scanTimer=setTimeout(loop,250);return}
+        msg.textContent='L\'image reste noire. Essaie « 🔄 Autre caméra », vérifie que rien ne cache l\'objectif, ou utilise « 📸 Prendre une photo ».'}
+    }
+    if(scanFrames===1||scanFrames%8===0&&!scanDark)msg.textContent='Place le code-barres bien droit dans le cadre 📦'+(scanCams.length>1&&scanCamIdx>=0?' (caméra '+(scanCamIdx+1)+'/'+scanCams.length+')':'');
     try{
       if(det){const r=await det.detect(v);if(r.length){gotCode(r[0].rawValue);return}}
       const sc=Math.min(1,960/v.videoWidth);cv.width=Math.round(v.videoWidth*sc);cv.height=Math.round(v.videoHeight*sc);
@@ -1568,7 +1621,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-07.2';
+const APP_VERSION='2026-12-07.3';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);
