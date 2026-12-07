@@ -1460,7 +1460,7 @@ const QR=(()=>{
 
 /* ---------- CONTACT ----------
  Adresse écrite en deux morceaux pour limiter les robots qui ramassent les adresses mail. */
-const CONTACT=['vincent.ferrand','gmail.com'].join('@');
+const CONTACT=['monassiette.contact','gmail.com'].join('@');
 function contactDiag(){
   const E=camEnv(),ua=navigator.userAgent;
   const nav=E.samsung?'Samsung Internet':/Edg\//.test(ua)?'Edge':/Firefox\//.test(ua)?'Firefox':/CriOS|Chrome\//.test(ua)?'Chrome':/Safari\//.test(ua)?'Safari':'autre';
@@ -1715,7 +1715,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-07.5';
+const APP_VERSION='2026-12-07.6';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);
