@@ -99,6 +99,12 @@ h1{margin:0;font-size:clamp(19px,5vw,26px);flex:1;line-height:1.15}
 .box label{display:block;text-align:left;font-size:14px;color:#567;margin:8px 0 2px;font-weight:600}
 .box input.t{width:100%;font-size:20px;border:2px solid #cfe3d6;border-radius:14px;padding:10px;text-align:left}
 .two{display:flex;gap:10px;margin-top:10px}
+.shqr{background:#fff;border-radius:18px;padding:6px;margin:6px auto;width:min(240px,62vw);box-shadow:0 2px 0 #cfe3d6}
+.shqr svg{display:block;width:100%;height:auto}
+.shurl{font-size:12px;color:#678;word-break:break-all;margin:2px 0 10px}
+.shgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:8px}
+.shgrid a{display:block;text-decoration:none;background:#fff;border-radius:16px;padding:8px 4px;font-size:14px;font-weight:700;color:#233;box-shadow:0 3px 0 #d5e7db}
+.shgrid a span{display:block;font-size:28px}
 .two .btn{flex:1;width:auto;min-width:0;font-size:19px;padding:14px 8px;margin:0}
 .btn.grey{background:#d6dfda;color:#345;box-shadow:0 5px 0 #aebbb4}
 .btn.red{background:#e85a5a;box-shadow:0 5px 0 #b13a3a}
@@ -187,6 +193,7 @@ body.compact .total .big{font-size:clamp(36px,7vh,52px)}
   .prog,.gdots i{background:#2e4238}
   .hdet{border-color:#2e4238}
   .modal{background:rgba(0,0,0,.65)}
+  .shgrid a{background:#1b2a23;color:#e3ece7;box-shadow:0 2px 0 #0a120e}
   #fam-box div[style*="monospace"]{background:#0f1a15!important}
   a{color:#7fb6ff}
 }
@@ -305,6 +312,7 @@ body.compact .total .big{font-size:clamp(36px,7vh,52px)}
 <div class="modal" id="m-set"><div class="box">
   <h2>⚙️ Réglages</h2>
   <button class="btn ghost" onclick="closeSettings();openGuide()">❓ Comment ça marche</button>
+  <button class="btn ghost" onclick="closeSettings();openShare()">📤 Partager l'appli</button>
   <div id="set-parent"></div>
   <div id="fam-box" style="text-align:left;background:#f3f8f5;border-radius:16px;padding:10px 12px;margin:10px 0"></div>
   <p id="st-info" style="margin-top:14px"></p>
@@ -315,6 +323,21 @@ body.compact .total .big{font-size:clamp(36px,7vh,52px)}
   <div id="st-errs" style="text-align:left;font-size:12px;color:#789;margin:6px 0"></div>
   <div class="two"><button class="btn grey" onclick="closeSettings()">Fermer</button></div>
   <p style="font-size:12px;color:#789">Les produits se mettent à jour tout seuls quand l'appli est ouverte avec internet. Données : <a href="https://openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a> (licence ODbL) et table Ciqual de l'Anses (Licence Ouverte). Valeurs indicatives, à vérifier sur l'étiquette.</p>
+</div></div>
+<!-- MODAL PARTAGER L'APPLI -->
+<div class="modal" id="m-share"><div class="box">
+  <h2>📤 Partager l'appli</h2>
+  <p style="margin:0">Montre ce code : l'autre personne le scanne avec l'appareil photo de son téléphone.</p>
+  <div class="shqr" id="sh-qr"></div>
+  <div class="shurl" id="sh-url"></div>
+  <button class="btn green" id="sh-native" style="font-size:19px;padding:13px" onclick="shareNative()">📤 Envoyer le lien…</button>
+  <div class="shgrid">
+    <a id="sh-wa" target="_blank" rel="noopener"><span>💬</span>WhatsApp</a>
+    <a id="sh-sms"><span>✉️</span>Message</a>
+    <a id="sh-mail"><span>📧</span>Mail</a>
+  </div>
+  <button class="btn ghost" onclick="shareCopy()">📋 Copier le lien</button>
+  <div class="two"><button class="btn grey" onclick="closeM('m-share')">Fermer</button></div>
 </div></div>
 <div class="modal" id="m-title"><div class="box">
   <h2>✏️ Titre de l'appli</h2>
@@ -1235,6 +1258,83 @@ function famJoin(code){
 }
 function famRename(v){if(!fam)return;fam.nom=v.trim()||'Appareil';save('mp_fam',fam);pushPlate(true)}
 function famLeave(){ask('Quitter la famille sur cet appareil ? (les repas déjà notés restent ici)',()=>{stopSync();FB=null;fam=null;save('mp_fam',null);hist.forEach(m=>{delete m.sync});save('mp_hist',hist);syncState='off';syncUI();renderLiveHint()})}
+/* ---------- QR CODE (fait dans l'appli, marche sans internet) ----------
+ Encodeur QR standard : mode octets (UTF-8), correction M, versions 1 à 10 (jusqu'à ~210 caractères). */
+const QR=(()=>{
+  const ECC=[0,10,16,26,18,24,16,18,22,22,26],NB=[0,1,1,1,2,2,4,4,4,5,5];
+  const mul=(x,y)=>{let z=0;for(let i=7;i>=0;i--){z=(z<<1)^((z>>>7)*0x11D);z^=((y>>>i)&1)*x}return z&255};
+  function rsDiv(d){const r=new Array(d).fill(0);r[d-1]=1;let root=1;for(let i=0;i<d;i++){for(let j=0;j<d;j++){r[j]=mul(r[j],root);if(j+1<d)r[j]^=r[j+1]}root=mul(root,2)}return r}
+  function rsRem(data,div){const r=new Array(div.length).fill(0);for(const b of data){const f=b^r.shift();r.push(0);div.forEach((c,i)=>r[i]^=mul(c,f))}return r}
+  function rawMods(v){let r=(16*v+128)*v+64;if(v>=2){const n=Math.floor(v/7)+2;r-=(25*n-10)*n-55;if(v>=7)r-=36}return r}
+  function alignPos(v){if(v===1)return[];const n=Math.floor(v/7)+2,size=v*4+17,step=Math.ceil((v*4+4)/(n*2-2))*2,r=[6];for(let p=size-7;r.length<n;p-=step)r.splice(1,0,p);return r}
+  function make(text){
+    const bytes=[...new TextEncoder().encode(text)];
+    let v=1;for(;v<=10;v++){if(4+(v<10?8:16)+bytes.length*8<=(Math.floor(rawMods(v)/8)-ECC[v]*NB[v])*8)break}
+    if(v>10)throw new Error('Lien trop long pour le QR code');
+    const size=v*4+17,cap=(Math.floor(rawMods(v)/8)-ECC[v]*NB[v])*8;
+    // bits de données
+    const bits=[];const put=(val,n)=>{for(let i=n-1;i>=0;i--)bits.push((val>>>i)&1)};
+    put(4,4);put(bytes.length,v<10?8:16);bytes.forEach(b=>put(b,8));
+    put(0,Math.min(4,cap-bits.length));put(0,(8-bits.length%8)%8);
+    for(let p=0xEC;bits.length<cap;p^=0xEC^0x11)put(p,8);
+    const data=[];for(let i=0;i<bits.length;i+=8)data.push(parseInt(bits.slice(i,i+8).join(''),2));
+    // blocs + correction d'erreurs, entrelacés
+    const nb=NB[v],el=ECC[v],raw=Math.floor(rawMods(v)/8),nShort=nb-raw%nb,sLen=Math.floor(raw/nb),div=rsDiv(el),blocks=[];
+    for(let i=0,k=0;i<nb;i++){const d=data.slice(k,k+sLen-el+(i<nShort?0:1));k+=d.length;const e=rsRem(d,div);if(i<nShort)d.push(0);blocks.push(d.concat(e))}
+    const cw=[];for(let i=0;i<blocks[0].length;i++)for(let j=0;j<nb;j++)if(i!==sLen-el||j>=nShort)cw.push(blocks[j][i]);
+    // motifs fixes
+    const M=[...Array(size)].map(()=>Array(size).fill(false)),F=[...Array(size)].map(()=>Array(size).fill(false));
+    const set=(x,y,d)=>{M[y][x]=d;F[y][x]=true};
+    for(let i=0;i<size;i++){set(6,i,i%2===0);set(i,6,i%2===0)}
+    for(const [cx,cy] of [[3,3],[size-4,3],[3,size-4]])for(let dy=-4;dy<=4;dy++)for(let dx=-4;dx<=4;dx++){const x=cx+dx,y=cy+dy,d=Math.max(Math.abs(dx),Math.abs(dy));if(x>=0&&x<size&&y>=0&&y<size)set(x,y,d!==2&&d!==4)}
+    const ap=alignPos(v),L=ap.length-1;
+    ap.forEach((a,i)=>ap.forEach((b,j)=>{if((i===0&&j===0)||(i===0&&j===L)||(i===L&&j===0))return;for(let dy=-2;dy<=2;dy++)for(let dx=-2;dx<=2;dx++)set(a+dx,b+dy,Math.max(Math.abs(dx),Math.abs(dy))!==1)}));
+    function fmt(mask){const d=mask;let r=d;for(let i=0;i<10;i++)r=(r<<1)^((r>>>9)*0x537);const b=((d<<10)|r)^0x5412,g=i=>((b>>>i)&1)===1; // correction M = 00
+      for(let i=0;i<=5;i++)set(8,i,g(i));set(8,7,g(6));set(8,8,g(7));set(7,8,g(8));for(let i=9;i<15;i++)set(14-i,8,g(i));
+      for(let i=0;i<8;i++)set(size-1-i,8,g(i));for(let i=8;i<15;i++)set(8,size-15+i,g(i));set(8,size-8,true)}
+    fmt(0);
+    if(v>=7){let r=v;for(let i=0;i<12;i++)r=(r<<1)^((r>>>11)*0x1F25);const b=(v<<12)|r;for(let i=0;i<18;i++){const d=((b>>>i)&1)===1,a=size-11+i%3,c=Math.floor(i/3);set(a,c,d);set(c,a,d)}}
+    // placement en zigzag
+    let k=0;for(let right=size-1;right>=1;right-=2){if(right===6)right=5;for(let vert=0;vert<size;vert++)for(let j=0;j<2;j++){const x=right-j,up=((right+1)&2)===0,y=up?size-1-vert:vert;if(!F[y][x]&&k<cw.length*8){M[y][x]=((cw[k>>>3]>>>(7-(k&7)))&1)===1;k++}}}
+    // masque : on garde celui qui se lit le mieux
+    const MF=[(x,y)=>(x+y)%2===0,(x,y)=>y%2===0,(x,y)=>x%3===0,(x,y)=>(x+y)%3===0,(x,y)=>(Math.floor(x/3)+Math.floor(y/2))%2===0,(x,y)=>x*y%2+x*y%3===0,(x,y)=>(x*y%2+x*y%3)%2===0,(x,y)=>((x+y)%2+x*y%3)%2===0];
+    const apply=m=>{for(let y=0;y<size;y++)for(let x=0;x<size;x++)if(!F[y][x]&&MF[m](x,y))M[y][x]=!M[y][x]};
+    const pat=[1,0,1,1,1,0,1,0,0,0,0],tap=pat.slice().reverse();
+    function score(){let s=0,dark=0;
+      const line=get=>{let run=1;for(let i=1;i<size;i++){if(get(i)===get(i-1)){run++;if(run===5)s+=3;else if(run>5)s++}else run=1}
+        for(let i=0;i+11<=size;i++){let a=true,b=true;for(let t=0;t<11;t++){const c=get(i+t)?1:0;if(c!==pat[t])a=false;if(c!==tap[t])b=false}if(a)s+=40;if(b)s+=40}};
+      for(let y=0;y<size;y++)line(i=>M[y][i]);for(let x=0;x<size;x++)line(i=>M[i][x]);
+      for(let y=0;y<size-1;y++)for(let x=0;x<size-1;x++){const c=M[y][x];if(c===M[y][x+1]&&c===M[y+1][x]&&c===M[y+1][x+1])s+=3}
+      M.forEach(r=>r.forEach(c=>{if(c)dark++}));const tot=size*size;s+=Math.max(0,Math.ceil(Math.abs(dark*20-tot*10)/tot)-1)*10;return s}
+    let best=0,bestS=Infinity;for(let m=0;m<8;m++){apply(m);fmt(m);const s=score();if(s<bestS){bestS=s;best=m}apply(m)}
+    apply(best);fmt(best);
+    return M;
+  }
+  function svg(text){
+    const M=make(text),n=M.length,q=4;let d='';
+    M.forEach((r,y)=>r.forEach((c,x)=>{if(c)d+=`M${x+q} ${y+q}h1v1h-1z`}));
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n+2*q} ${n+2*q}" shape-rendering="crispEdges" role="img" aria-label="QR code"><rect width="100%" height="100%" fill="#fff"/><path d="${d}" fill="#000"/></svg>`;
+  }
+  return {make,svg};
+})();
+
+/* ---------- PARTAGER L'APPLI ----------
+ Seulement l'adresse de l'appli : jamais le code de la famille ni les repas. */
+const APP_URL='https://vincentferrand-alt.github.io/assiette-sienna/';
+function shareUrl(){return /^https?:$/.test(location.protocol)&&!/^(localhost|127\.)/.test(location.hostname)?location.origin+location.pathname.replace(/index\.html$/,''):APP_URL}
+function shareText(){return 'Une appli simple pour compter les glucides de chaque repas (téléphone, tablette ou ordinateur) : '+shareUrl()}
+function openShare(){
+  const u=shareUrl(),t=shareText(),e=encodeURIComponent;
+  try{$('sh-qr').innerHTML=QR.svg(u)}catch(x){$('sh-qr').textContent=''}
+  $('sh-url').textContent=u;
+  $('sh-native').style.display=navigator.share?'block':'none';
+  $('sh-wa').href='https://wa.me/?text='+e(t);
+  $('sh-sms').href=(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)?'sms:&body=':'sms:?body=')+e(t);
+  $('sh-mail').href='mailto:?subject='+e('Appli pour compter les glucides')+'&body='+e(t);
+  $('m-share').classList.add('on');
+}
+async function shareNative(){try{await navigator.share({title:'Mon assiette',text:shareText().replace(' : '+shareUrl(),'.'),url:shareUrl()})}catch(e){}}
+async function shareCopy(){try{await navigator.clipboard.writeText(shareUrl());toast('📋 Lien copié',2500)}catch(e){info('Le lien de l\'appli',shareUrl())}}
 async function famInvite(){
   const url=location.origin+location.pathname+'?famille='+fam.id;
   const txt='Rejoins la famille dans l\'appli des glucides : '+url;
