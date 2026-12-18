@@ -460,7 +460,12 @@ L.T={
 "Repas à ajouter : {n}. Rien n'est effacé sur cet appareil.":"Comidas que se añadirán: {n}. No se borra nada en este dispositivo.",
 "Restaurer":"Restaurar",
 "C'est fait":"Listo",
-"Repas ajoutés : {n}.":"Comidas añadidas: {n}."
+"Repas ajoutés : {n}.":"Comidas añadidas: {n}.",
+"La dernière fois ({d}) : {q}":"La última vez ({d}): {q}",
+"Quitter l'application ?":"¿Salir de la aplicación?",
+"Refais le geste de retour pour quitter.":"Vuelve atrás otra vez para salir.",
+"Ton assiette est gardée.":"Tu plato queda guardado.",
+"Rester":"Quedarme"
 };
 /* Unités (toujours enregistrées en français) */
 L.U={"portion":"ración","unité":"unidad","pomme":"manzana","banane":"plátano","orange":"naranja","clémentine":"mandarina","fraise":"fresa","grain":"uva","poire":"pera","pêche":"melocotón","nectarine":"nectarina","kiwi":"kiwi","cerise":"cereza","abricot":"albaricoque","prune":"ciruela","tranche":"rebanada","tronçon 10 cm":"trozo de 10 cm","biscotte":"biscote","croissant":"cruasán","pain au chocolat":"napolitana","crêpe":"crepe","gaufre":"gofre","galette":"tortita","pain":"panecillo","pot":"tarrina","carré":"onza","barre":"barrita","biscuit":"galleta","part":"porción","donut":"dónut","cuillère à café":"cucharadita","cuillère à soupe":"cucharada","bonbon":"gominola","morceau":"terrón","verre":"vaso","canette":"lata","brique":"brik","tasse":"taza","croque":"sándwich","pièce":"pieza","bouteille":"botella","paquet":"paquete","boîte":"caja","boite":"caja","sachet":"sobre","boule":"bola","gâteau":"pastel","bâtonnet":"palito","gourde":"bolsita","saucisse":"salchicha","rouleau":"rollo","œuf":"huevo","bol":"bol","gaufrette":"barquillo","tablette":"tableta","bloc":"bloque","yaourt":"yogur","barquette":"bandeja","assiette":"plato","glace":"helado","plat":"plato","cornet":"cucurucho","tartelette":"tartaleta","chips":"patata frita"};

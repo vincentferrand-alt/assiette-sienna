@@ -156,7 +156,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .pkbar span{flex:1}.pkbar b{font-size:20px;font-weight:800}
 @media (prefers-color-scheme:dark){.st-adulte .cat.on{color:#0c1238}}
 /* ---------- PESER ---------- */
-.winfo{flex:none;text-align:center;color:var(--onsub);font-size:15px;margin:0 0 4px}
+.winfo{flex:none;text-align:center;color:var(--onsub);font-size:15px;margin:0 0 4px}.winfo span{display:block}.winfo .df{color:var(--on);font-weight:700;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lay2 .winfo span{display:inline-block;margin:0 8px;vertical-align:top;max-width:100%}
 .warn{flex:none;background:#fff;color:#0c1238;box-shadow:inset 0 0 0 3px #e8602c;border-radius:14px;padding:8px 12px;font-size:14.5px;font-weight:600;margin:4px 0;text-align:center;line-height:1.3}
 .seg{flex:none;display:flex;gap:4px;margin:4px 0;background:var(--sec);border-radius:var(--rb);padding:4px}
 .seg button{flex:1;color:var(--sect);border-radius:calc(var(--rb) - 4px);padding:10px 6px;font-size:17px;font-weight:700}
@@ -370,7 +370,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .lay2 .tool{min-height:54px}
 .lay2 #v-label{overflow-y:auto}.lay2 #v-label .emojis{min-height:62px}
 /* écrans bas : petits téléphones, téléphone couché */
-@media (max-height:700px){body:not(.gros) .winfo,body:not(.gros) .numbtn i{display:none}body:not(.gros) .seg button{padding:7px}body:not(.gros) .fine button{min-height:40px}body:not(.gros) .acts .btn{min-height:54px}body:not(.gros) .btn{margin-bottom:7px}}
+@media (max-height:700px){body:not(.gros) .winfo .i,body:not(.gros) .numbtn i{display:none}body:not(.gros) .seg button{padding:7px}body:not(.gros) .fine button{min-height:40px}body:not(.gros) .acts .btn{min-height:54px}body:not(.gros) .btn{margin-bottom:7px}}
 @media (max-height:480px){#v-label{overflow-y:auto}.top{margin-bottom:4px;min-height:44px}.ib{width:44px;height:44px}.view{padding-top:max(8px,env(safe-area-inset-top));padding-bottom:max(8px,env(safe-area-inset-bottom))}.under{margin-top:4px;font-size:13px}.st-adulte .acts #p-add{width:54px;height:54px}.st-adulte .acts{padding-top:4px}.pkbar{padding:6px 14px}}
 @media (prefers-reduced-motion:reduce){.t,.blk.new{animation:none}}
 </style>
@@ -1506,7 +1506,7 @@ function poudreWarn(f){if(f.src!=='off'||!(f.c>=2&&f.c<35))return false;const n=
 function srcName(s){return s==='off'?'Open Food Facts':s==='label'?T('Étiquette du paquet'):s==='perso'?T('Mon aliment'):T('Table Ciqual')}
 function openWeight(o){
   $('w-n').textContent=fN(cur);$('w-del').style.display=editIdx>=0?'block':'none';drawW.drag=null;
-  $('w-i').textContent=T('{n} g de glucides pour 100 g',{n:fr(cur.c)})+' · '+srcName(cur.src);
+  $('w-i').innerHTML='<span class="i">'+esc(T('{n} g de glucides pour 100 g',{n:fr(cur.c)})+' · '+srcName(cur.src))+'</span>'+(dfTxt(cur)?'<span class="df">'+esc(dfTxt(cur))+'</span>':'');
   const w=$('w-warn');
   if((cur.src==='off'||cur.src==='label')&&rawWarn(cur.n)){w.style.display='block';w.textContent=L.cruTxt?L.cruTxt(cur.c):'⚠️ Valeur du produit CRU (non cuit). Pèse-le avant la cuisson, ou choisis « cuit » dans les féculents.'}
   else if(poudreWarn(cur)){w.style.display='block';w.textContent=T('⚠️ Poudre ou sirop ? Cette valeur semble être pour la boisson ou le plat déjà PRÉPARÉ. Si tu pèses la poudre ou le sirop, utilise « Étiquette ».')}
@@ -2262,7 +2262,7 @@ async function famInvite(){
 }
 function famFromUrl(){
   const m=location.search.match(/[?&]famille=([A-Za-z0-9-]+)/);if(!m)return;
-  history.replaceState(null,'',location.pathname);
+  history.replaceState(history.state,'',location.pathname);
   const c=cleanCode(m[1]);if(fam&&fam.id===c){toast(T('✅ Déjà dans cette famille'),3000);return}
   if(!syncConfigured())return;
   if(!role){window._pendingInvite=c;return} // d'abord « Qui utilise cet appareil ? »
@@ -2475,7 +2475,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-19.5';
+const APP_VERSION='2026-12-19.6';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);
@@ -2565,6 +2565,59 @@ async function autoUpdateBase(force){
     if(force){$('st-bar').style.width='0';msg(e.message==='format'?T('Le fichier des produits n\'a pas le bon format.'):T('Pas de connexion au site pour l\'instant ({e}).',{e:e.message}))}
   }finally{updRunning=false;renderSettings()}
 }
+
+/* ---------- LA DERNIÈRE FOIS : rappel de la quantité servie au repas précédent ----------
+ Simple information : le poids n'est jamais rempli tout seul. On regarde d'abord les repas de cet appareil
+ (ou de l'appareil pour lequel on ajoute), sinon ceux de la famille avec le nom de l'appareil. */
+function derniereFois(f){
+  if(!f||f.src==='direct')return null;
+  const moi=remoteTarget?remoteTarget.dev:DEV,memo=x=>x.src!=='direct'&&(f.k?x.k===f.k:x.n===f.n);
+  let autre=null;
+  for(const m of hist){const x=m.items.find(memo);if(!x)continue;if(!m.dev&&!remoteTarget||m.dev===moi)return {x,m};autre=autre||{x,m,nom:m.appareil||''}}
+  return autre;
+}
+function dfTxt(f){
+  const d=derniereFois(f);if(!d)return '';
+  const j=new Date(d.m.t).toLocaleDateString(LOC,{day:'numeric',month:'short'});
+  return T('La dernière fois ({d}) : {q}',{d:j+(d.nom?', '+d.nom:''),q:qtx0(entier(d.x))});
+}
+
+/* ---------- GESTE DE RETOUR ----------
+ Le navigateur ferme l'appli quand il n'a plus de page en arrière. On garde donc quelques étapes d'avance dans son
+ historique ; chaque retour ferme la fenêtre ouverte ou revient à l'écran d'avant. Sur l'accueil : un message, et un
+ deuxième retour quitte vraiment (une page web n'a pas le droit de se fermer toute seule avec un bouton).
+ Les étapes ne sont ajoutées qu'après un appui : Chrome ignore celles ajoutées sans action de la personne. */
+let RI=(history.state&&history.state.r)|0,RIGN=false;
+const iOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const accueil=()=>role==='suiveur'?'hist':'plate';
+function retGarde(){
+  if(RIGN||$('m-ask').dataset.quit)return;
+  const n=document.querySelectorAll('.modal.on').length+(viewOn(accueil())?0:2)+2;
+  try{while(RI<n)history.pushState({r:++RI},'')}catch(e){}
+}
+const FERME={'m-key':()=>{closeM('m-key');resetPad()},'m-scan':()=>closeScan(),'m-set':()=>closeSettings(),'m-photo':()=>phFerme(),'m-style':()=>closeStyle(),'m-guide':()=>{closeM('m-guide');save('mp_guide_vu',1)},
+  'm-ask':()=>{const b=[...$('a-b').children],x=b.find(e=>e.classList.contains('grey'))||(b.length===1?b[0]:null);x?x.click():closeM('m-ask')}};
+function retour(){ // false = on est déjà à l'accueil
+  const on=[...document.querySelectorAll('.modal.on')].filter(e=>e.id!=='m-role');
+  if(on.length){const m=on.find(e=>e.id==='m-ask')||on.find(e=>e.id==='m-key')||on[on.length-1];(FERME[m.id]||(()=>closeM(m.id)))();return true}
+  if(viewOn(accueil()))return false;
+  if(viewOn('plate'))openHist();else document.querySelector('.view.on .top button').click();
+  return true;
+}
+function quitter(){
+  if(iOS){retGarde();return} // sur iPhone et iPad, le geste ne ferme pas l'appli
+  if(RI>0){RIGN=true;history.go(-RI);setTimeout(()=>{RIGN=false},400)}
+  info(T('Quitter l\'application ?'),T('Refais le geste de retour pour quitter.')+(plate.length?' '+T('Ton assiette est gardée.'):''),[{t:T('Rester'),c:'green'}]);
+  $('m-ask').dataset.quit='1';
+}
+window.addEventListener('popstate',e=>{
+  const n=(e.state&&e.state.r)|0,avant=RI;RI=n;
+  if(RIGN){RIGN=false;return}
+  if(n>=avant)return;
+  if(retour())retGarde();else quitter();
+});
+['click','keyup'].forEach(t=>document.addEventListener(t,()=>setTimeout(()=>{if(!$('m-ask').classList.contains('on'))delete $('m-ask').dataset.quit;retGarde()},0),true));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&$('m-ask').dataset.quit){closeM('m-ask');delete $('m-ask').dataset.quit}}); // rouverte après être sortie
 
 registerSW();
 if(standalone())$('fs-btn').style.display='none';

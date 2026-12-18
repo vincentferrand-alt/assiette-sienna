@@ -460,7 +460,12 @@ L.T={
 "Repas à ajouter : {n}. Rien n'est effacé sur cet appareil.":"Pasti da aggiungere: {n}. Su questo dispositivo non viene eliminato nulla.",
 "Restaurer":"Ripristina",
 "C'est fait":"Fatto",
-"Repas ajoutés : {n}.":"Pasti aggiunti: {n}."
+"Repas ajoutés : {n}.":"Pasti aggiunti: {n}.",
+"La dernière fois ({d}) : {q}":"L'ultima volta ({d}): {q}",
+"Quitter l'application ?":"Uscire dall'app?",
+"Refais le geste de retour pour quitter.":"Torna indietro un'altra volta per uscire.",
+"Ton assiette est gardée.":"Il tuo piatto resta salvato.",
+"Rester":"Resta"
 };
 /* Unités (toujours enregistrées en français) */
 L.U={"portion":"porzione","unité":"pezzo","pomme":"mela","banane":"banana","orange":"arancia","clémentine":"clementina","fraise":"fragola","grain":"chicco","poire":"pera","pêche":"pesca","nectarine":"nettarina","kiwi":"kiwi","cerise":"ciliegia","abricot":"albicocca","prune":"prugna","tranche":"fetta","tronçon 10 cm":"pezzo da 10 cm","biscotte":"fetta biscottata","croissant":"cornetto","pain au chocolat":"saccottino","crêpe":"crêpe","gaufre":"waffle","galette":"piadina","pain":"panino","pot":"vasetto","carré":"quadratino","barre":"barretta","biscuit":"biscotto","part":"fetta","donut":"ciambella","cuillère à café":"cucchiaino","cuillère à soupe":"cucchiaio","bonbon":"caramella","morceau":"zolletta","verre":"bicchiere","canette":"lattina","brique":"brick","tasse":"tazza","croque":"toast","pièce":"pezzo","bouteille":"bottiglia","paquet":"confezione","boîte":"scatola","boite":"scatola","sachet":"bustina","boule":"pallina","gâteau":"torta","bâtonnet":"bastoncino","gourde":"pouch","saucisse":"salsiccia","rouleau":"rotolo","œuf":"uovo","bol":"ciotola","gaufrette":"wafer","tablette":"tavoletta","bloc":"blocco","yaourt":"yogurt","barquette":"vaschetta","assiette":"piatto","glace":"gelato","plat":"piatto","cornet":"cono","tartelette":"tartelletta","chips":"patatina","biscotto":"biscotto","fetta":"fetta","porzione":"porzione","slices":"fetta"};

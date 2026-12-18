@@ -460,7 +460,12 @@ L.T={
 "Repas à ajouter : {n}. Rien n'est effacé sur cet appareil.":"Meals to add: {n}. Nothing is deleted on this device.",
 "Restaurer":"Restore",
 "C'est fait":"Done",
-"Repas ajoutés : {n}.":"Meals added: {n}."
+"Repas ajoutés : {n}.":"Meals added: {n}.",
+"La dernière fois ({d}) : {q}":"Last time ({d}): {q}",
+"Quitter l'application ?":"Leave the app?",
+"Refais le geste de retour pour quitter.":"Go back again to leave.",
+"Ton assiette est gardée.":"Your plate is saved.",
+"Rester":"Stay"
 };
 /* Unités (toujours enregistrées en français) */
 L.U={"portion":"portion","unité":"unit","pomme":"apple","banane":"banana","orange":"orange","clémentine":"clementine","fraise":"strawberry","grain":"grape","poire":"pear","pêche":"peach","nectarine":"nectarine","kiwi":"kiwi","cerise":"cherry","abricot":"apricot","prune":"plum","tranche":"slice","tronçon 10 cm":"10 cm piece","biscotte":"rusk","croissant":"croissant","pain au chocolat":"chocolate croissant","crêpe":"pancake","crepe":"pancake","gaufre":"waffle","galette":"piece","pain":"bun","pot":"pot","carré":"square","barre":"bar","part":"slice","donut":"doughnut","cuillère à café":"teaspoon","cuillère à soupe":"tablespoon","bonbon":"sweet","morceau":"piece","verre":"glass","canette":"can","brique":"carton","tasse":"cup","croque":"toastie","pièce":"piece","bouteille":"bottle","paquet":"packet","boîte":"box","boite":"box","sachet":"bag","boule":"ball","gâteau":"cake","bâtonnet":"stick","gourde":"pouch","saucisse":"sausage","rouleau":"roll","œuf":"egg","bol":"bowl","gaufrette":"wafer","tablette":"bar","bloc":"block","yaourt":"yoghurt","barquette":"tray","assiette":"plate","glace":"ice cream","plat":"dish","cornet":"cone","tartelette":"small tart","chips":"crisp"};
