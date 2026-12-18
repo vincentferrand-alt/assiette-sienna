@@ -1,0 +1,345 @@
+Carboidrati diretti
+Carne / pesce / uovo
+Preferiti
+Più usati
+Pasta e riso
+Pane
+Frutta
+Verdure
+Latticini
+Dolci
+Bevande
+Piatti
+I miei cibi
+No
+Sì
+⛶ Schermo
+Questo browser non permette lo schermo intero diretto. Su iPhone/iPad: tocca “Condividi”, poi “Aggiungi a schermata Home”. Su Android: menu ⋮, poi “Aggiungi a schermata Home”. L'app si aprirà senza la barra.
+scritto a mano
+da {n}
+tocca per cambiare
+Il piatto è vuoto.<br>Tocca “Aggiungi un cibo”!
+Togliere {n}?
+Svuotare il piatto senza salvarlo?
+Colazione
+Pranzo
+Merenda
+Cena
+⚠️ Questo pasto ha {t} g di carboidrati, più del solito (massimo {m} g). È tutto giusto?
+Salvare questo pasto ({t} g di carboidrati) e svuotare il piatto?
+✅ Sì
+{n} volte
+⭐ La mia lista
+🛒 Prodotti del supermercato
+{n} trovati, aggiungi una parola per restringere
+⏳ Cerco anche online…
+⚠️ Open Food Facts non risponde in questo momento.
+🔄 Riprova
+Nessun prodotto trovato. Prova a scansionarlo, o usa “Etichetta”.
+🔎 Cerca anche online (Open Food Facts)
+📚 Alimenti di base (tabella Ciqual)
+Mostra altri alimenti di base ({n})
+Crea il mio cibo
+⭐ Ancora nessun preferito.<br>Quando scegli un cibo, tocca “☆ Preferito” in alto a destra.
+🔥 Qui appariranno i cibi che usi più spesso.
+Ops
+Scrivi un nome, e i carboidrati tra 0 e 100 per 100 g.
+Etichetta
+Il mio cibo
+Tabella Ciqual
+{n} g di carboidrati per 100 g
+✅ Salva
+📤 Invia a {n}
+✅ Metti nel piatto
+🔢 Unità
+(scritto a mano)
+(dalla confezione)
+(media)
+⏳ Unità
+⚖️ Quanti grammi pesa <u>1</u> {u}?
+(1 biscotto, 1 fetta…)
+In grammi. Guarda sulla confezione (es. “1 biscotto = 17 g”) o pesalo.
+⭐ Preferito
+☆ Preferito
+⚖️ Peso in grammi
+🔢 Quanti? ({u})
+⚠️ Controlla
+1 {u} = {n} g? È molto leggero! Servono i grammi per 1 {u}, non quanti ne hai.
+✏️ Correggi
+Sì, è giusto
+🔒 La fotocamera non è autorizzata.\n• Tocca il piccolo simbolo a sinistra dell'indirizzo (o ⋮ → Impostazioni → Impostazioni sito → Fotocamera) e scegli “Consenti”.\n• Controlla anche: Impostazioni del telefono → App → Chrome (o Samsung Internet) → Autorizzazioni → Fotocamera → Consenti.\nIntanto: “📸 Scatta una foto” o scrivi i numeri.
+📷 Un'altra app sta già usando la fotocamera (fotocamera, videochiamata…). Chiudila e riprova, o usa “📸 Scatta una foto”.
+Nessuna fotocamera trovata. Usa “📸 Scatta una foto” o scrivi i numeri.
+La fotocamera non parte ({e}). Usa “📸 Scatta una foto” o scrivi i numeri.
+Immagine nera: provo un'altra fotocamera…
+Fotocamera
+questo sito
+Apri l'app <b>Impostazioni</b> ⚙️ dell'iPhone / iPad.
+Scorri e tocca <b>Safari</b> (sugli iOS recenti: <b>App</b> → <b>Safari</b>).
+Tocca <b>Fotocamera</b> e scegli <b>Chiedi</b> o <b>Consenti</b>.
+Torna qui e tocca <b>🔄 Riprova</b>.
+Apri l'app <b>Samsung Internet</b>.
+Tocca il <b>lucchetto 🔒</b> a sinistra dell'indirizzo, poi <b>Autorizzazioni</b> → <b>Fotocamera</b> → <b>Consenti</b>. Altrimenti:
+Menu <b>≡</b> (in basso a destra) → <b>Impostazioni</b> → <b>Siti e download</b> → <b>Autorizzazioni sito</b> → <b>Fotocamera</b>.
+Trova {site} e scegli <b>Consenti</b>.
+Ancora bloccata? <b>Impostazioni</b> del telefono → <b>App</b> → <b>Samsung Internet</b> → <b>Autorizzazioni</b> → <b>Fotocamera</b> → <b>Consenti</b>.
+Apri l'app <b>Chrome</b>.
+Tocca il piccolo simbolo <b>⚙️ / 🔒</b> a sinistra dell'indirizzo → <b>Autorizzazioni</b> → <b>Fotocamera</b> → <b>Consenti</b>. Altrimenti:
+Menu <b>⋮</b> (in alto a destra) → <b>Impostazioni</b> → <b>Impostazioni sito</b> → <b>Fotocamera</b>.
+In <b>Bloccati</b>, tocca {site} e scegli <b>Consenti</b>.
+Ancora bloccata? <b>Impostazioni</b> del telefono → <b>App</b> → <b>Chrome</b> → <b>Autorizzazioni</b> → <b>Fotocamera</b> → <b>Consenti</b>.
+Clicca sul <b>lucchetto 🔒</b> (o ⚙️) a sinistra dell'indirizzo.
+Metti <b>Fotocamera</b> su <b>Consenti</b>.
+Su Windows, controlla anche: <b>Impostazioni</b> → <b>Privacy</b> → <b>Fotocamera</b> → consenti alle app.
+Torna qui e clicca su <b>🔄 Riprova</b>.
+🔒 La fotocamera è bloccata
+🔓 Consenti la fotocamera
+Se il telefono lo chiede, tocca “Consenti”. Se non chiede niente, segui questi passi:
+Senza aspettare: “📸 Scatta una foto del codice” funziona anche quando la fotocamera è bloccata qui.
+Avvio la fotocamera…
+La fotocamera dal vivo funziona solo se l'app è aperta da un link https:// . Qui, usa “📸 Scatta una foto del codice” o scrivi i numeri.
+📷 Il telefono ti chiederà di usare la fotocamera: tocca “Consenti” 👍
+La fotocamera non si vede. Tocca “🔄 Altra fotocamera”, usa “📸 Scatta una foto del codice” o scrivi i numeri.
+L'immagine resta nera. Prova “🔄 Altra fotocamera”, controlla che niente copra l'obiettivo, o usa “📸 Scatta una foto”.
+Metti il codice a barre ben dritto nel riquadro 📦
+(fotocamera {n})
+Leggo la foto…
+Non riesco a leggere il codice nella foto. Avvicinati, evita i riflessi, o scrivi i numeri.
+Foto illeggibile. Scrivi i numeri del codice a barre.
+Servono almeno 8 numeri.
+🔎 Cerco…
+Annulla
+😕 Nessuna connessione
+Non riesco a raggiungere Open Food Facts. Riprova, o usa “Etichetta”.
+Etichetta
+Prodotto non trovato
+Questo prodotto non è in Open Food Facts, o mancano i suoi carboidrati. Usa “Etichetta”.
+Confezione {a} g/{b} g
+Manca qualcosa
+Scrivi prima i carboidrati della confezione.
+Oggi
+{n} pasto
+{n} pasti
+{n} g di carboidrati
+Ancora nessun pasto salvato.<br>Tocca “Pasto finito” per tenerne uno qui.
+↩️ Rimetti nel piatto
+Aggiungere questo pasto a quello che c'è già nel piatto?
+Sì, aggiungi
+Cancellare questo pasto dalla cronologia?
+Accesso negato: controlla le regole Firestore.
+Connessione rifiutata: attiva l'accesso “Anonimo” in Firebase.
+Nessuna connessione in questo momento.
+Errore Firebase.
+un genitore
+➕ {p} ha aggiunto {a}
+proprio ora
+{n} min fa
+{n} h fa
+Dispositivo
+➕ Aggiungi un cibo per {n}
+piatto vuoto
+In questo momento
+{n} cibi
+{n} cibo
+📖 Cronologia
+👨‍👩‍👧 Condivisione famiglia
+Non ancora attiva: bisogna incollare la configurazione Firebase nell'app (vedi la guida).
+Per vedere i pasti su più dispositivi (bambino, genitori).
+Nome di questo dispositivo
+Es.: iPad della cucina
+➕ Crea una famiglia
+O il codice di un altro dispositivo
+🔗 Unisciti
+✅ Sincronizzato
+⏳ Connessione…
+Codice della famiglia
+📨 Invita un altro dispositivo
+Unisciti a un'altra famiglia con il suo codice
+🔁 Cambia famiglia
+🚪 Lascia la famiglia su questo dispositivo
+Codice incompleto
+Il codice ha 20 lettere e numeri (i trattini non contano).
+Lasciare la famiglia su questo dispositivo? (i pasti già salvati restano qui)
+altro
+— Informazioni per aiutare (niente di personale) —
+Browser
+(app installata)
+(nel browser)
+Schermo
+famiglia collegata
+Il mio piatto – domanda / idea
+Buongiorno,
+Il mio piatto – problema
+Cosa non funziona:
+Cosa stavo facendo in quel momento:
+📋 Indirizzo copiato
+Il mio indirizzo email
+Un'app semplice per contare i carboidrati di ogni pasto (telefono, tablet o computer)
+App per contare i carboidrati
+Il mio piatto
+📋 Link copiato
+Il link dell'app
+Unisciti alla famiglia nell'app dei carboidrati:
+Invito
+Incollalo in un messaggio (WhatsApp, SMS…) e aprilo sull'altro dispositivo.
+Link d'invito
+✅ Già in questa famiglia
+Già in questa famiglia
+Lasciare la famiglia {a}… e unirsi alla famiglia {b}…?
+Sì, cambia
+🔁 Nuova famiglia collegata
+👨‍👩‍👧 Invito
+Scrivi il nome di questo dispositivo (es.: “Telefono di papà”), poi tocca “🔗 Unisciti”.
+Nessuna connessione
+Impossibile inviare in questo momento.
+Un genitore
+📤 Inviato a {n}: {a}
+📤 Per il piatto di {n}
+Per {n}
+Quale cibo?
+🔢 Quanti grammi di carboidrati?
+Quando conosci già i carboidrati (es.: 50 g di pane = 25 g di carboidrati).
+🔄 Piccolo problema di sincronizzazione, riavvio…
+🐞 Ultimi errori
+Cancella
+Bambino
+Segna i suoi pasti. Impostazioni protette dal codice genitore.
+Adulto
+Segna i suoi pasti. Impostazioni libere.
+Osservatore
+Segue a distanza i pasti di un bambino.
+🔒 Codice genitore
+Codice dimenticato? Cambialo dal dispositivo di un genitore della famiglia (Osservatore o Adulto).
+Codice sbagliato
+Non è il codice genitore giusto.
+🔒 Scegli un codice genitore
+4 numeri o più, da non dare al bambino.
+Codice troppo corto
+Servono almeno 4 numeri.
+🔒 Scrivi di nuovo il codice
+I due codici sono diversi
+Ricomincia.
+👀 Segui
+📖 I miei pasti
+🍽️ Conta
+← Indietro
+🔒 Impostazioni genitore
+📱 Questo dispositivo è usato da
+⚠️ Avvisi quando è più del solito
+Peso di un cibo
+Carboidrati di un cibo
+Carboidrati di un pasto
+L'app chiede “Hai controllato bene?” e l'avviso ⚠️ appare agli Osservatori.
+✅ Codice genitore salvato
+🔒 Cambia il codice genitore
+🔒 Crea il codice genitore
+✏️ Cambia il titolo e l'icona
+{n} g è più del solito (massimo {m} g).
+{n} g di carboidrati per un solo cibo (massimo {m} g).
+⚠️ Controlla bene
+Hai pesato bene?
+1. Aggiungi i tuoi cibi
+Tocca “➕ Aggiungi un cibo”, poi tocca l'immagine di quello che mangi. Puoi anche cercare il nome o scansionare il codice a barre 📷.
+2. Scegli il peso
+Gira la ruota, o tocca il numero grande per scrivere il peso della bilancia. Niente bilancia? Scegli “🔢 Unità” (es.: 2 biscotti).
+Totale carboidrati
+3. Pasto finito
+Il totale dei carboidrati appare in alto. Alla fine del pasto, tocca “✅ Pasto finito” per tenerlo nella cronologia.
+Un dubbio?
+4. Se hai un dubbio, controlla
+I valori sono indicativi. Confrontali con l'etichetta della confezione. Se un numero ti sembra strano, chiedi a un adulto prima di continuare.
+👀 In questo momento
+1. In diretta
+La schermata Segui mostra quello che il bambino sta mettendo nel piatto, con il totale dei carboidrati.
+2. I pasti di oggi
+Ogni pasto finito si aggiunge, con il totale della giornata. Tocca un pasto per vedere i dettagli.
+⚠️ Più del solito
+3. Gli avvisi
+Se un peso o i carboidrati superano i limiti scelti in ⚙️ Impostazioni, il bambino deve confermare e qui appare un ⚠️.
+I valori sono indicativi. Se un numero sembra strano, confrontalo con l'etichetta della confezione.
+Si parte!
+Avanti →
+Un genitore può creare adesso un codice per proteggere le impostazioni (limiti, chi usa il dispositivo). Si può fare anche più tardi in ⚙️ Impostazioni.
+Più tardi
+Crea il codice
+nuova versione pronta:
+aggiornata
+Aggiornamento
+Questa copia dell'app è un file sul dispositivo: apri l'app dal suo indirizzo internet per avere gli aggiornamenti.
+⬆️ Aggiornamento…
+Niente internet
+Collegati al Wi-Fi o alla rete, poi riprova.
+🛒 <b>{n}</b> prodotti del supermercato
+(aggiornati il {d})
+🛒 I prodotti del supermercato non sono ancora caricati.
+In tutto: {n} prodotti (compresi quelli scansionati o cercati online).
+Scaricamento… {n} MB
+Aggiornamento possibile solo dal sito online.
+Controllo…
+I prodotti sono già aggiornati ✅
+📦 Aggiornamento dei prodotti…
+Salvo i prodotti…
+Fatto ✅ {n} prodotti.
+✅ {n} prodotti aggiornati
+Il file dei prodotti non ha il formato giusto.
+Nessuna connessione al sito in questo momento ({e}).
+Valori della tabella Ciqual (ANSES, Francia) e di Open Food Facts: indicativi. <b>Se hai un dubbio, controlla l'etichetta o chiedi a un adulto.</b>
+Pasta, riso, couscous, lenticchie…: l'etichetta è quasi sempre per il prodotto <b>crudo</b>. Allora pesalo prima della cottura.
+I prodotti si aggiornano da soli quando l'app è aperta con internet. Dati: <a href="https://openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a> (licenza ODbL) e tabella Ciqual dell'Anses (Licenza Aperta). Valori indicativi, da controllare sull'etichetta. L'app non sostituisce il parere di un professionista sanitario.
+🔍 Cerca (mela, pasta, Nutella…)
+Nome (facoltativo): Torta della nonna
+Es.: Torta della nonna
+Es.: 45
+Es.: 80
+Il piatto di…
+🍽️ Il mio piatto
+⚙️ Impostazioni
+➕ Aggiungi un cibo
+✅ Pasto finito
+🗑️ Svuota senza salvare
+Scansiona
+⚖️ Grammi
+✏️ tocca per scrivere
+Carboidrati
+✖️ L'etichetta
+Copia la confezione, poi scrivi il tuo peso.
+📦 Peso sulla confezione
+📦 Carboidrati (confezione)
+g di carboidrati
+⚖️ Il mio peso (bilancia)
+🍽️ I miei carboidrati
+🎡 Peso con la ruota
+OK
+✏️ Il mio cibo
+Nome
+Carboidrati per 100 g
+Peso abituale (g)
+Salva
+📷 Scansiona
+Metti il codice a barre ben dritto nel riquadro.
+🔄 Altra fotocamera
+📸 Scatta una foto del codice
+O scrivi i numeri del codice a barre
+Chiudi
+❓ Come funziona
+📤 Condividi l'app
+✉️ Contatto / la mia opinione
+🔄 Aggiorna i prodotti adesso
+⬆️ Aggiorna l'app
+✉️ Contatto
+Una domanda, un problema o un'idea per migliorare l'app? Scrivimi, ogni commento mi aiuta.
+📧 Scrivi un'email
+🐞 Segnala un problema
+L'email “problema” contiene già la versione dell'app e il modello del dispositivo, per aiutarmi a capire. Nessun pasto né dato sulla salute viene inviato.
+📋 Copia l'indirizzo
+Mostra questo codice: l'altra persona lo scansiona con la fotocamera del telefono.
+📤 Invia il link…
+WhatsApp
+Messaggio
+Email
+📋 Copia il link
+✏️ Titolo dell'app
+Salta
+👋 Benvenuto!
+Chi usa questo dispositivo?
+🆕 Nuova versione: tocca qui

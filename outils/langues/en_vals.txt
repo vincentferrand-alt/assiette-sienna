@@ -1,0 +1,345 @@
+Direct carbs
+Meat / fish / egg
+Favourites
+Most used
+Pasta & rice
+Breads
+Fruit
+Vegetables
+Dairy
+Sweet things
+Drinks
+Meals
+My foods
+No
+Yes
+⛶ Full screen
+This browser can't go full screen directly. On iPhone/iPad: tap “Share”, then “Add to Home Screen”. On Android: menu ⋮, then “Add to Home screen”. The app will then open without the browser bar.
+typed in
+by {n}
+tap to change
+Your plate is empty.<br>Tap “Add a food”!
+Remove {n}?
+Empty the plate without saving it?
+Breakfast
+Lunch
+Snack
+Dinner
+⚠️ This meal has {t} g of carbs, more than usual (maximum {m} g). Is everything right?
+Save this meal ({t} g of carbs) and empty the plate?
+✅ Yes
+{n} times
+⭐ My list
+🛒 Shop products
+{n} found, add a word to narrow it down
+⏳ Searching online too…
+⚠️ Open Food Facts is not answering right now.
+🔄 Try again
+No product found. Try scanning it, or use “Food label”.
+🔎 Search online too (Open Food Facts)
+📚 Basic foods (Ciqual table)
+Show more basic foods ({n})
+Create my own food
+⭐ No favourites yet.<br>When you choose a food, tap “☆ Favourite” at the top right.
+🔥 The foods you use most will appear here.
+Oops
+Enter a name, and carbs between 0 and 100 per 100 g.
+Food label
+My food
+Ciqual table
+{n} g of carbs per 100 g
+✅ Save
+📤 Send to {n}
+✅ Put on my plate
+🔢 Units
+(typed in by hand)
+(from the packet)
+(average)
+⏳ Units
+⚖️ How many grams does <u>1</u> {u} weigh?
+(1 biscuit, 1 slice…)
+In grams. Look on the packet (e.g. “1 biscuit = 17 g”) or weigh it.
+⭐ Favourite
+☆ Favourite
+⚖️ Weight in grams
+🔢 How many? ({u})
+⚠️ Check this
+1 {u} = {n} g? That's very light! We need the grams for 1 {u}, not how many there are.
+✏️ Fix it
+Yes, it's right
+🔒 The camera is not allowed.\n• Tap the small symbol to the left of the address (or ⋮ → Settings → Site settings → Camera) and choose “Allow”.\n• Also check: phone Settings → Apps → Chrome (or Samsung Internet) → Permissions → Camera → Allow.\nMeanwhile: “📸 Take a photo” or type the numbers.
+📷 Another app is already using the camera (camera app, video call…). Close it and try again, or use “📸 Take a photo”.
+No camera found. Use “📸 Take a photo” or type the numbers.
+The camera won't start ({e}). Use “📸 Take a photo” or type the numbers.
+Black picture: trying another camera…
+Camera
+this site
+Open the <b>Settings</b> app ⚙️ on the iPhone / iPad.
+Scroll down and tap <b>Safari</b> (on recent iOS: <b>Apps</b> → <b>Safari</b>).
+Tap <b>Camera</b> and choose <b>Ask</b> or <b>Allow</b>.
+Come back here and tap <b>🔄 Try again</b>.
+Open the <b>Samsung Internet</b> app.
+Tap the <b>padlock 🔒</b> to the left of the address, then <b>Permissions</b> → <b>Camera</b> → <b>Allow</b>. If not:
+Menu <b>≡</b> (bottom right) → <b>Settings</b> → <b>Sites and downloads</b> → <b>Site permissions</b> → <b>Camera</b>.
+Find {site} and choose <b>Allow</b>.
+Still blocked? Phone <b>Settings</b> → <b>Apps</b> → <b>Samsung Internet</b> → <b>Permissions</b> → <b>Camera</b> → <b>Allow</b>.
+Open the <b>Chrome</b> app.
+Tap the small <b>⚙️ / 🔒</b> symbol to the left of the address → <b>Permissions</b> → <b>Camera</b> → <b>Allow</b>. If not:
+Menu <b>⋮</b> (top right) → <b>Settings</b> → <b>Site settings</b> → <b>Camera</b>.
+Under <b>Blocked</b>, tap {site} and choose <b>Allow</b>.
+Still blocked? Phone <b>Settings</b> → <b>Apps</b> → <b>Chrome</b> → <b>Permissions</b> → <b>Camera</b> → <b>Allow</b>.
+Click the <b>padlock 🔒</b> (or ⚙️) to the left of the address.
+Set <b>Camera</b> to <b>Allow</b>.
+On Windows, also check: <b>Settings</b> → <b>Privacy</b> → <b>Camera</b> → let apps use it.
+Come back here and click <b>🔄 Try again</b>.
+🔒 The camera is blocked
+🔓 Allow the camera
+If the phone asks, tap “Allow”. If it doesn't ask, follow these steps:
+No need to wait: “📸 Take a photo of the code” works even when the camera is blocked here.
+Starting the camera…
+The live camera only works when the app is opened from an https:// link. Here, use “📸 Take a photo of the code” or type the numbers.
+📷 The phone will ask to use the camera: tap “Allow” 👍
+The camera isn't showing. Tap “🔄 Other camera”, use “📸 Take a photo of the code”, or type the numbers.
+The picture stays black. Try “🔄 Other camera”, check nothing is covering the lens, or use “📸 Take a photo”.
+Hold the barcode straight inside the frame 📦
+(camera {n})
+Reading the photo…
+I can't read the code in the photo. Move closer, avoid reflections, or type the numbers.
+I can't read this photo. Type the barcode numbers.
+You need at least 8 numbers.
+🔎 Searching…
+Cancel
+😕 No connection
+Can't reach Open Food Facts. Try again, or use “Food label”.
+Food label
+Product not found
+This product is not in Open Food Facts, or its carbs are missing. Use “Food label”.
+Packet {a} g/{b} g
+Something is missing
+First type the carbs from the packet.
+Today
+{n} meal
+{n} meals
+{n} g of carbs
+No meals saved yet.<br>Tap “Meal finished” to keep one here.
+↩️ Put back on my plate
+Add this meal to what's already on the plate?
+Yes, add it
+Delete this meal from the history?
+Access denied: check the Firestore rules.
+Connection refused: turn on “Anonymous” sign-in in Firebase.
+No connection right now.
+Firebase error.
+a parent
+➕ {p} added {a}
+just now
+{n} min ago
+{n} h ago
+Device
+➕ Add a food for {n}
+empty plate
+Right now
+{n} foods
+{n} food
+📖 History
+👨‍👩‍👧 Family sharing
+Not switched on yet: the Firebase configuration must be pasted into the app (see the guide).
+To see the meals on several devices (child, parents).
+Name of this device
+E.g. Kitchen iPad
+➕ Create a family
+Or a code from another device
+🔗 Join
+✅ Synced
+⏳ Connecting…
+Family code
+📨 Invite another device
+Join another family with its code
+🔁 Change family
+🚪 Leave the family on this device
+Code not complete
+The code has 20 letters and numbers (the dashes don't count).
+Leave the family on this device? (meals already saved stay here)
+other
+— Info to help us (nothing personal) —
+Browser
+(app installed)
+(in the browser)
+Screen
+linked to a family
+My Carb Plate – question / idea
+Hello,
+My Carb Plate – problem
+What isn't working:
+What I was doing at the time:
+📋 Address copied
+My email address
+A simple app to count the carbs in each meal (phone, tablet or computer)
+App to count carbs
+My Carb Plate
+📋 Link copied
+The link to the app
+Join the family in the carbs app:
+Invitation
+Paste it into a message (WhatsApp, text…) and open it on the other device.
+Invitation link
+✅ Already in this family
+Already in this family
+Leave family {a}… and join family {b}…?
+Yes, change
+🔁 Joined the new family
+👨‍👩‍👧 Invitation
+Type the name of this device (e.g. “Dad's phone”), then tap “🔗 Join”.
+No connection
+Can't send it right now.
+A parent
+📤 Sent to {n}: {a}
+📤 For {n}'s plate
+For {n}
+Which food?
+🔢 How many grams of carbs?
+When you already know the carbs (e.g. 50 g of bread = 25 g of carbs).
+🔄 Small sync problem, restarting…
+🐞 Latest errors
+Clear
+Child
+Records their meals. Settings protected by the parent code.
+Adult
+Records their meals. All settings open.
+Follower
+Follows a child's meals from another device.
+🔒 Parent code
+Forgot the code? Change it from a parent's device in the family (Follower or Adult).
+Wrong code
+That's not the right parent code.
+🔒 Choose a parent code
+4 numbers or more. Don't give it to the child.
+Code too short
+You need at least 4 numbers.
+🔒 Type the code again
+The two codes are different
+Start again.
+👀 Follow
+📖 My meals
+🍽️ Count
+← Back
+🔒 Parent settings
+📱 This device is used by
+⚠️ Alerts when it's more than usual
+Weight of one food
+Carbs in one food
+Carbs in one meal
+The app asks “Did you check?” and the ⚠️ alert shows on Followers' devices.
+✅ Parent code saved
+🔒 Change the parent code
+🔒 Create the parent code
+✏️ Change the title and icon
+{n} g is more than usual (maximum {m} g).
+{n} g of carbs for just one food (maximum {m} g).
+⚠️ Check carefully
+Did you weigh it properly?
+1. Add your foods
+Tap “➕ Add a food”, then tap the picture of what you're eating. You can also search for its name or scan the barcode 📷.
+2. Choose the weight
+Turn the wheel, or tap the big number to type the weight from the scales. No scales? Choose “🔢 Units” (e.g. 2 biscuits).
+Total carbs
+3. Meal finished
+The total carbs show at the top. At the end of the meal, tap “✅ Meal finished” to keep it in the history.
+Not sure?
+4. If in doubt, check
+The values are a guide only. Compare them with the label on the packet. If a number looks strange, ask an adult before you go on.
+👀 Right now
+1. Live
+The Follow screen shows what the child is putting on their plate, with the total carbs.
+2. Today's meals
+Each finished meal is added, with the total for the day. Tap a meal to see the details.
+⚠️ More than usual
+3. Alerts
+If a weight or the carbs go over the limits set in ⚙️ Settings, the child has to confirm, and a ⚠️ shows here.
+The values are a guide only. If a number looks strange, compare it with the label on the packet.
+Let's go!
+Next →
+A parent can create a code now to protect the settings (limits, who uses the device). You can also do it later in ⚙️ Settings.
+Later
+Create the code
+new version ready:
+up to date
+Update
+This copy of the app is a file on the device: open the app from its web address to get updates.
+⬆️ Updating…
+No internet
+Connect to Wi-Fi or mobile data, then try again.
+🛒 <b>{n}</b> shop products
+(updated on {d})
+🛒 The shop products are not loaded yet.
+In total: {n} products (including the ones scanned or searched online).
+Downloading… {n} MB
+Updates are only possible from the online site.
+Checking…
+The products are already up to date ✅
+📦 Updating the products…
+Saving the products…
+Done ✅ {n} products.
+✅ {n} products up to date
+The products file is not in the right format.
+Can't connect to the site right now ({e}).
+Values from the Ciqual table (ANSES, France) and Open Food Facts: a guide only. <b>If in doubt, check the label or ask an adult.</b>
+Pasta, rice, couscous, lentils…: read the packet carefully. Is the number for the <b>raw (dry)</b> food or the <b>cooked</b> food? Weigh it the same way.
+The products update by themselves when the app is opened with internet. Data: <a href="https://openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a> (ODbL licence) and the Ciqual table from Anses (Open Licence). Values are a guide only: check them on the label. The app does not replace advice from a health professional.
+🔍 Search (apple, pasta, Nutella…)
+Name (optional): Grandma's cakes
+E.g. Grandma's cake
+E.g. 45
+E.g. 80
+The plate of…
+🍽️ My Carb Plate
+⚙️ Settings
+➕ Add a food
+✅ Meal finished
+🗑️ Empty without saving
+Scan
+⚖️ Grams
+✏️ tap to type
+Carbs
+✖️ Food label
+Copy the packet, then type your weight.
+📦 Weight on the packet
+📦 Carbs on the packet
+g of carbs
+⚖️ My weight (scales)
+🍽️ My carbs
+🎡 Use the weight wheel
+OK
+✏️ My food
+Name
+Carbs per 100 g
+Usual weight (g)
+Save
+📷 Scan
+Hold the barcode straight inside the frame.
+🔄 Other camera
+📸 Take a photo of the code
+Or type the barcode numbers
+Close
+❓ How it works
+📤 Share the app
+✉️ Contact / give feedback
+🔄 Update the products now
+⬆️ Update the app
+✉️ Contact
+A question, a problem or an idea to make the app better? Write to me, all feedback helps.
+📧 Write an email
+🐞 Report a problem
+The “problem” email already includes the app version and the device model, to help me understand. No meals or health data are sent.
+📋 Copy the address
+Show this code: the other person scans it with their phone's camera.
+📤 Send the link…
+WhatsApp
+Text message
+Email
+📋 Copy the link
+✏️ App title
+Skip
+👋 Welcome!
+Who uses this device?
+🆕 New version: tap here

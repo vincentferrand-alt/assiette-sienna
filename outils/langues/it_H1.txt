@@ -1,0 +1,651 @@
+Dessert
+Insalata di muso di maiale
+Insalata di cervelas
+Insalata di sedano rapa in salsa rémoulade
+Insalata di tonno e verdure
+Insalata mista con carne o pesce
+Funghi alla greca
+Insalata di patate
+Tabulè o insalata di couscous con verdure
+Insalata di patate alla piemontese
+Insalata di muso di manzo
+Insalata di riso
+Insalata di pasta con formaggio e verdure
+Insalata di pasta con verdure e pesce o carne
+Insalata russa (macedonia di verdure)
+Insalata Caesar con pollo (insalata verde, formaggio, crostini, salsa)
+Insalata vegetariana a base di bulgur e/o quinoa e verdure
+Insalata di sedano rapa e carote in salsa rémoulade
+Insalata di patate e tonno
+Insalata di patate e salsiccia
+Insalata mista di verdure crude
+Insalata mista di verdure crude e prodotti del mare
+Insalata mista di verdure crude e pollo
+Insalata di carote grattugiate
+Insalata di barbabietola
+Insalata di cavolo e carote (coleslaw)
+Insalata di cetrioli con panna/formaggio bianco
+Insalata di lenticchie e salsiccia affumicata
+Insalata greca
+Insalata di riso con tonno e verdure
+Tabulè o insalata di couscous con pollo
+Insalata di pasta con surimi
+Insalata Alaska con surimi
+Insalata di pasta con pollo
+Insalata di pasta con pollo
+Insalata di cavolo rosso
+Insalata di pasta con pollo e verdure crude
+=Soupe aux lentilles
+Zuppa di lenticchie
+Zuppa di pollame e verdure
+Minestra di verdure miste
+Zuppa di pesce e/o crostacei
+Zuppa di porri e patate
+Minestra di pollame con vermicelli
+Brodo di carne e verdure tipo pot-au-feu
+Zuppa di cipolle
+Zuppa di funghi
+Zuppa di carote
+Zuppa di pomodoro
+Zuppa chorba frik
+Minestrone
+Zuppa al pistou (basilico)
+Zuppa marocchina
+Brodo di manzo
+Zuppa di asparagi
+Minestra di pomodoro con vermicelli
+Zuppa di cereali e verdure
+Zuppa di zucca
+Brodo di pollame
+Brodo vegetale
+Zuppa asiatica
+Zuppa di crescione
+Zuppa di verdure con formaggio
+Zuppa di verdure verdi
+Zuppa di piselli spezzati
+Zuppa fredda tipo gazpacho
+Zuppa
+Zuppa di miso
+Minestra di verdure con vermicelli
+=Nuggets ou croquette panée de poulet (contenant du soja)
+Nuggets o crocchette impanate di pollo (con soia)
+Trippa alla moda di Caen (stomaco e piede di manzo, carote…)
+Trippa al pomodoro o alla provenzale
+Spezzatino di vitello in salsa bianca (blanquette)
+Manzo alla borgognona
+Anatra in salsa (pepe verde, cacciatora, ecc.)
+Coniglio alla senape
+Cordon bleu di pollame
+Pollo al vino rosso (coq au vin)
+Involtino di vitello
+Involtino di pollame
+Polpette di manzo
+Carne in salsa
+Cotoletta impanata
+Pollo al curry e latte di cocco
+Polpette di maiale e manzo (alla svedese)
+Polpette di manzo e agnello (tipo kefta)
+Paletta di maiale alla senape
+Lingua di manzo in salsa al madera
+Maiale al caramello
+Spiedino di pollame
+Spiedino di manzo
+Spiedino misto di carne
+Nuggets o crocchette impanate di pollame
+Carpaccio di manzo
+Spiedino di agnello
+Yakitori (spiedini giapponesi grigliati in salsa)
+Spiedino di maiale
+Nuggets o crocchette impanate di pollo
+Pollo
+Pasticcio di carne e purè di patate
+Couscous con montone
+Couscous con carne o pollo
+Padellata di patate prefritte
+Couscous royal (con più carni)
+Couscous con pollo
+Couscous con carne
+Pasticcio di anatra e purè di patate
+Cassoulet (stufato di fagioli bianchi e carne)
+Choucroute (crauti con carne)
+Carne di maiale salata o salsiccia con lenticchie
+Pot-au-feu (bollito di carne e verdure)
+Manzo con carote
+Stufato di cavolo e maiale all'alverniate
+Cassoulet con maiale (fagioli bianchi)
+Cassoulet con anatra o oca (fagioli bianchi)
+Pomodoro ripieno
+Cavolo ripieno
+Chili con carne
+Moussaka
+Stufato di agnello con verdure
+Tajine di montone
+Ossobuco di vitello alla milanese (stinco, verdure, vino bianco)
+Mulukhiyah
+Pollo alla basca
+Tajine di pollo
+Chop suey (maiale o pollo, verdure)
+Verdure ripiene (tranne pomodoro)
+=Moules marinières
+Cozze alla marinara (cipolle e vino bianco)
+Cozze ripiene (grassi, aglio e prezzemolo…)
+Pesce bianco in salsa
+Gratin di pesce e/o frutti di mare
+Salmone in salsa all'acetosa
+Pesce bianco alla bordolese (pangrattato, olio…)
+Pesce bianco alla provenzale o alla nizzarda (salsa di pomodoro)
+Pesce bianco alla fiorentina (salsa agli spinaci)
+Pesce bianco alla marinara (salsa con cipolle, vino bianco, cozze)
+Pesce bianco in salsa di senape
+Pesce bianco alla parigina (salsa ai funghi)
+Pesce bianco al dragoncello
+Pesce bianco in salsa all'acetosa
+Salmone ripieno
+Spiedino di pesce
+Spiedino di gamberetti
+Pesce cotto
+Pesce bianco
+Paella
+Couscous con pesce
+Gratin di pesce e purè o brandade con patate
+Paella (pollo, frutti di mare, chorizo, merluzzo)
+Sushi o maki con prodotti del mare
+Terrina o mousse di verdure
+Sformato di verdure con uova
+Fagioli bianchi in salsa di pomodoro
+Piperade alla basca (peperoni e pomodori)
+Padellata di verdure condite senza funghi
+Padellata di verdure all'asiatica o wok di verdure
+Padellata di verdure condite alla griglia
+Padellata di verdure condite con funghi
+Ratatouille cucinata
+Spinaci alla panna
+Gratin di melanzane
+Gratin di patate alla panna (dauphinois)
+Indivia con prosciutto
+Gratin di cavolfiore
+Gratin di verdure
+Melanzane in umido (melanzane, pomodori, cipolle)
+Medaglione o tortino di verdure
+Crauti cucinati con pancetta
+Pomodoro alla provenzale
+Frittella di verdure
+Falafel o polpetta di ceci e/o fave
+Gratin di verdure in salsa bianca tipo besciamella
+=Blé dur précuit
+Grano duro precotto
+Noodles asiatici cucinati (manzo, pollo, verdure…) non istantanei
+Ravioli di manzo
+Lasagne o cannelloni di carne (bolognese)
+Pasta alla bolognese (spaghetti, tagliatelle…)
+Riso alla cantonese
+Ravioli cinesi al vapore con gamberetti
+Gratin di pasta con prosciutto
+Lasagne o cannelloni di verdure
+Pasta alla carbonara (spaghetti, tagliatelle…)
+Lasagne o cannelloni di pesce
+Pasta fresca ripiena (es. ravioli, tortellini, raviole del Delfinato)
+Couscous di verdure
+Pasta fresca ripiena (es. ravioli, tortellini)
+Noodles con gamberetti
+Risotto
+Ravioli di verdure
+Pasta in salsa ai formaggi (spaghetti, tagliatelle…)
+Foglia di vite ripiena di riso (dolmas)
+Lasagne o cannelloni con verdure e formaggio di capra
+Noodles asiatici istantanei
+Lasagne o cannelloni con formaggio e spinaci
+Aligot (purè di patate con formaggio tomme fresco)
+Formaggio di capra impanato da dorare
+Soufflé al formaggio
+Tartiflette (patate, formaggio reblochon, pancetta…)
+Gougère (bignè al formaggio)
+Preparato di formaggi per fonduta savoiarda
+Formaggio impanato con prosciutto
+=Galette ou pavé au soja
+Burger o medaglione di soia
+Bocconcini o straccetti vegetali di soia e grano (adatti ai vegani)
+Bocconcini o straccetti di soia e grano (non adatti ai vegani)
+Nuggets o crocchette impanate di grano (senza soia)
+Nuggets o crocchette impanate di soia e grano (non adatti ai vegani)
+Nuggets o crocchette impanate di soia e grano (adatti ai vegani)
+Impanato di soia e grano (non adatto ai vegani)
+Bastoncino impanato di soia e grano (adatto ai vegani)
+Impanato di soia
+Ravioli di tofu
+Burger di cereali e formaggio (senza soia)
+Burger di cereali e verdure (senza soia)
+Polpetta vegetale di soia e/o grano
+Burger o medaglione di lenticchie
+Burger o medaglione di grano (seitan) e verdure
+Burger o medaglione di grano e soia (adatto ai vegani)
+Burger o medaglione di grano e soia (non adatto ai vegani)
+Burger o medaglione di soia e formaggio
+Burger o medaglione di soia e verdure
+Macinato vegetale a base di soia
+=Pizza au fromage ou pizza margherita
+Pizza al formaggio o pizza margherita
+Quiche lorraine
+Crêpe con besciamella e prosciutto
+Crêpe con besciamella
+Crêpe con besciamella e funghi
+Torta salata alle verdure
+Pizza prosciutto e formaggio
+Torta salata al formaggio
+Torta salata alla provenzale
+Pizza con carne
+Burrito di manzo
+Fajita di pollo
+Pizza con chorizo o salame
+Pizza ai frutti di mare
+Pizza al salmone
+Pizza con formaggio di capra e pancetta
+Pizza alle verdure o pizza quattro stagioni
+Pizza funghi e formaggio
+Pizza ai formaggi
+Pizza
+Pissaladière (focaccia con cipolle e acciughe)
+Torta salata di cipolle
+Pizza prosciutto, formaggio e funghi
+Crêpe con besciamella e formaggio
+Flammkuchen o tarte flambée con pancetta
+Torta salata di porri
+Torta salata al salmone
+Torta salata al riesling (maiale, riesling, funghi)
+Torta salata al pomodoro
+Crêpe o galette completa (uovo, prosciutto, formaggio)
+Torta salata con capesante
+Pastilla di pollo
+Pizza con pancetta
+Crêpe con capesante
+Torta salata o quiche
+Torta salata al formaggio maroilles
+Crêpe con pesce e/o frutti di mare
+Crêpe con formaggio di capra
+Pizza con formaggio di capra
+Crêpe alla piccarda (prosciutto, funghi, besciamella)
+Torta salata spinaci e formaggio di capra
+Tielle di Sète (torta di polpo)
+Pizza al tonno
+Pizza kebab
+Pizza con pollo
+Pizza tipo raclette o tartiflette
+Pizza con speck o prosciutto crudo
+Focaccia
+Fougasse
+Hot dog
+Hamburger
+Cheeseburger
+Doppio cheeseburger
+Burger di pesce
+Panino con kebab
+Panino baguette
+Panino grigliato
+Burger di pollo
+Pan bagnat (panino nizzardo con tonno)
+Panino
+Tartine o canapè salati
+Croque-madame (toast con uovo)
+Croque-monsieur (toast prosciutto e formaggio)
+Tramezzino di pane in cassetta integrale
+Wrap vegetariano con formaggio e verdure crude
+Wrap con pollo e verdure crude
+Wrap con prosciutto e verdure crude
+Panino con pane al latte (viennese)
+Panino con pane svedese (polar)
+Plumcake salato (ripieno: formaggio, verdure, carne, pesce, pollame, ecc.)
+Samosa o brick ripieno
+Sfogliatina con pesce e/o frutti di mare
+Specialità cinese tipo raviolo al vapore
+Sfogliatina prosciutto e formaggio
+Sfogliatina al formaggio
+Sfogliatina alle lumache
+Sfogliatina alla carne
+Vol-au-vent ripieno
+Croissant prosciutto e formaggio
+Involtino primavera fresco (non fritto)
+Samosa o brick ripieno
+Frittella di carne
+Brick con uovo
+Samosa o brick con manzo
+Brick con patate
+Sfogliatina salata
+Involtino fritto (nem)
+=Avocat
+Avocado
+Chayote (zucchina spinosa)
+Germogli di erba medica
+Bietola
+Carota
+Fungo
+Insalata riccia o cicoria riccia
+Cavolo rosso
+Cavolfiore
+Cetriolo
+Zucchina
+Crescione d'acqua
+Sedano
+Indivia belga
+Finocchio
+Lattuga
+Cipolla
+Tarassaco
+Porro
+Peperone
+Zucca
+Ravanello rosso
+Carciofo
+Melanzana
+Cardo
+Sedano rapa
+Fungo champignon
+Broccolo
+Cavoletto di Bruxelles
+Spinaci
+Rapa
+Cavolo rapa
+Cavolo verza
+Spinaci
+Peperone verde
+Peperone rosso
+Ravanello nero
+Scarola
+Barbabietola rossa
+Scalogno
+Valerianella (songino)
+Verdure
+Mais dolce
+Acetosa
+Cavolo cappuccio bianco
+Pomodoro verde
+Lattuga batavia
+Zucca moscata
+Zucca hokkaido grande (potimarron)
+Zucca hokkaido
+Zucca melonnette della Vandea
+Zucca butternut
+Zucca
+Zucca spaghetti
+Peperoncino
+Radicchio rosso
+Cicoria verde
+Zucca gialla
+Cavolo cinese pe-tsai
+Peperone giallo
+Lattuga romana
+Pomodoro ciliegino
+Pastinaca
+Pomodoro costoluto o cuore di bue
+Scorzonera nera
+Bambù
+Crescione inglese
+Lattuga iceberg
+Rutabaga
+Rucola
+Cavolo riccio
+Crosne (tuberina)
+Scorzobianca
+Cipolla rossa
+Cipolla gialla
+Verdure per minestrone
+Verdure a julienne o a cubetti
+Verdure per ratatouille
+Misticanza o insalata mista
+Pomodoro tondo
+Asparago
+Cavolo romanesco o broccolo romanesco
+Salicornia (Salicornia sp.)
+Lattuga sucrine
+Lattuga foglia di quercia
+Cavolo cinese pak choi (foglie verdi simili alla bietola)
+Pomodoro marmande
+Pomodoro nero di Crimea
+Pomodoro allungato
+Cavolo kale
+Moringa
+Pomodoro, tipo non precisato
+Pomodoro a grappolo
+Insalata verde
+Verdure crude
+Platano (banana da cuocere)
+Gombo (okra)
+Cuore di palma
+Germogli di fagiolo mungo ("germogli di soia")
+Fagiolini
+Piselli
+=Tomate
+Pomodoro
+Macedonia di verdure
+Fagiolini gialli
+Piselli e carote
+Tetragonia
+Taccole
+Taccole
+Fagiolini
+Verdure (misto di 3-4 tipi)
+Asparago bianco
+Asparago verde
+Sedano rapa
+Cipolla bianca o gialla
+Cipollotto
+Verdure per couscous
+Verdura cotta
+Frutto dell'albero del pane
+Patata
+Patatine in sacchetto, al naturale o aromatizzate
+Patata novella
+Patata al vapore
+Patata in padella
+Purè di patate
+Crocchette di patate dauphine
+Spicchi di patate speziati (wedges)
+Patata saltata in padella
+Patata da conservazione
+Patatine fritte
+Patate duchessa
+Patate noisette
+Patata saltata in padella nel grasso d'anatra
+Rösti o frittella di patate
+Patata dolce
+Topinambur
+Taro
+Igname
+Manioca
+Fagiolo bianco coco
+Lenticchia
+Fava
+Fagiolo bianco
+Fagiolo rosso
+Pisello spezzato
+Ceci
+Fagiolo flageolet
+Fagiolo mungo
+Lenticchia verde
+Lenticchia bionda
+Lenticchia rossa decorticata
+Legume secco
+=Abricot
+Albicocca
+Ananas
+Banana
+Ribes nero
+Ciliegia
+Limone
+Mela cotogna
+Fico
+Fragola
+Lampone
+Frutto della passione (maracuja)
+Melagrana
+Ribes
+Uva spina
+Kiwi
+Litchi
+Clementina o mandarino
+Mango
+Melone cantalupo (es. Charentais)
+Prugna mirabella
+Mirtillo
+Mora di rovo
+Arancia
+Papaya
+Anguria
+Pera
+Mela
+Pompelmo
+Prugna regina claudia
+Pesca
+Uva bianca
+Uva nera
+Rabarbaro
+Carambola
+Acerola
+Anona (cherimoya)
+Feijoa
+Fico d'India
+Cachi
+Lime
+Mora di gelso
+Rambutan
+Tamarindo
+Guava
+Mela renetta del Canada
+Mela Golden
+Prugna
+Uva Chasselas
+Amarena
+Mirtillo rosso (cranberry)
+Mela Granny Smith
+Sambuco
+Macedonia di frutta
+Nettarina
+Pompelmo giallo
+Pompelmo rosa
+Pera Conference
+Pera Williams
+Mela Chantecler
+Mela Gala
+Mela Pink Lady
+Pesca bianca
+Pesca gialla
+Uva cruda
+Giaca (jackfruit)
+Dattero del deserto
+Durian
+Cachi della savana
+Kumquat
+Longan
+Nespola del Giappone
+Prugna viola
+Pomelo (pompelmo cinese)
+Uva nera Moscato
+Melone honeydew
+Frutti rossi
+Frutta cruda
+=Compote de pomme
+Composta di mele
+Composta
+Dessert di frutta
+Purea di frutta
+Specialità di frutta
+Composta o simile
+Purea di mele
+Composta di pesche
+Composta di albicocche
+Composta di rabarbaro
+Specialità di frutta mista
+Albicocche allo sciroppo (tipo non precisato)
+Macedonia o cocktail di frutta
+Albicocche allo sciroppo leggero
+Albicocche allo sciroppo
+Ananas al succo d'ananas
+Ananas allo sciroppo leggero
+Pere allo sciroppo leggero
+Dattero
+Prugna secca
+Uvetta (uva secca)
+Misto aperitivo di frutta esotica
+Bacca di goji
+Frutta secca (essiccata)
+Mandorla
+Arachide
+Nocciola
+Noce
+Noce di cocco
+Noce del Brasile
+Pistacchio
+Sesamo
+Girasole
+Purea di castagne
+Misto aperitivo di semi salati e frutta essiccata
+Misto aperitivo di semi salati e uvetta
+Anacardo
+Castagna
+Pinolo
+Noce pecan
+Noce di macadamia
+Erba medica
+Nocciola tostata
+Lino
+Castagna o marrone
+Chia
+Misto aperitivo di semi e frutta essiccata
+Misto aperitivo di semi e uvetta
+Misto aperitivo di semi tostati
+Canapa
+Frutta a guscio e arachidi
+Burro di arachidi
+Tahina (crema di sesamo)
+Soia
+=Blé dur (grains entiers)
+Grano duro (chicchi interi)
+Riso integrale
+Riso bianco
+Riso bianco parboiled
+Riso rosso
+Riso selvaggio
+Riso semintegrale
+Riso thai
+Riso basmati
+Fiocchi d'avena cotti in acqua
+Orzo perlato
+Miglio
+Quinoa
+Polenta o semola di mais
+Semola o couscous
+Semola o couscous integrale
+Semola o couscous semintegrale
+Bulgur di grano
+Pasta secca
+Pasta fresca
+Vermicelli di riso
+Vermicelli di soia
+Gnocchi di patate
+Frik (grano duro immaturo spezzato)
+Pane
+Pane bianco (es. baguette, boule…)
+Pane a lievitazione naturale
+Pane di tradizione francese (es. baguette, boule…)
+Pane bianco precotto
+Pane semintegrale (farina T80 o T110)
+Pane senza glutine precotto
+Pane ai cereali e/o ai semi
+Pane casereccio
+Pane integrale di segale
+Pane ai semi senza glutine
+Pane in cassetta integrale
+Pane integrale (farina T150)
+Pane in cassetta ai cereali e/o semi
+Pane azzimo
+Pane alla crusca
+Pane in cassetta bianco senza glutine
+Pane in cassetta bianco
+Pane di segale e frumento
+Pane senza glutine
+Pane bianco
+Pane per panini
+Pane pita
+Pane in cassetta tipo brioche
+Pane ai cereali e/o semi
+Muffin inglese integrale
+Muffin inglese

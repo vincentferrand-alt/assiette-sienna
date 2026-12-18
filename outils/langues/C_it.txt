@@ -1,0 +1,123 @@
+9811|Pasta cotta
+9871|Pasta integrale cotta
+9104|Riso bianco cotto
+9103|Riso integrale cotto
+9125|Riso basmati cotto
+9683|Couscous cotto
+9081|Grano cotto (tipo Ebly)
+9691|Bulgur cotto
+9341|Quinoa cotta
+4003|Patate lesse
+4002|Patate al forno
+4047|Purè di patate
+4032|Patatine fritte
+4102|Patata dolce cotta
+20587|Lenticchie cotte
+20507|Ceci cotti
+20502|Fagioli bianchi cotti
+20503|Fagioli rossi cotti
+20066|Mais in scatola
+25510|Gnocchi cotti
+9615|Polenta cotta
+7001|Pane bianco / baguette
+7200|Pane in cassetta
+7110|Pane integrale
+7259|Pane per hamburger
+7603|Cornetto / croissant
+7730|Saccottino al cioccolato
+7746|Brioche
+7300|Fetta biscottata
+23799|Crêpe semplice
+23851|Waffle
+7815|Piadina / tortilla / wrap
+32003|Cereali per la colazione
+13039|Mela
+13005|Banana (senza buccia)
+13034|Arancia (senza buccia)
+13024|Clementina / mandarino (senza buccia)
+13014|Fragole
+13395|Uva
+13397|Pera
+13398|Pesca (senza nocciolo)
+13399|Nettarina
+13021|Kiwi (senza buccia)
+13002|Ananas
+13026|Melone (senza buccia)
+13036|Anguria (senza buccia)
+13008|Ciliegie
+13000|Albicocca (senza nocciolo)
+13025|Mango (senza buccia)
+13015|Lamponi
+13028|Mirtilli
+13100|Prugna / susina
+13038|Composta di mele (zuccherata)
+13187|Purea di mele (senza zuccheri aggiunti)
+13046|Uvetta
+20352|Carote cotte
+20320|Fagiolini cotti
+20326|Piselli cotti
+20350|Broccoli cotti
+20021|Zucchina cotta
+20276|Pomodoro
+20003|Barbabietola cotta
+20044|Zucca
+25604|Insalata verde
+20019|Cetriolo
+20049|Pannocchia di mais cotta
+25903|Minestra di verdure
+19041|Latte parzialmente scremato
+19016|Latte intero
+19593|Yogurt bianco
+19587|Yogurt alla frutta (zuccherato)
+19575|Yogurt aromatizzato (zuccherato)
+19646|Formaggio bianco (tipo quark)
+19664|Petit suisse bianco
+19719|Petit suisse alla frutta
+39230|Budino / crema dessert
+39212|Riso al latte (budino di riso)
+39206|Mousse al cioccolato
+12115|Emmental
+12007|Camembert
+31004|Cioccolato al latte
+31005|Cioccolato fondente
+31000|Barretta al cioccolato
+24000|Biscotto secco
+24684|Cookie al cioccolato
+23000|Torta (media)
+23081|Plumcake / quattro quarti
+24632|Madeleine
+23952|Muffin al cioccolato
+23880|Ciambella / donut
+30999|Marmellata
+31008|Miele
+31032|Crema spalmabile al cioccolato
+31060|Caramelle gommose
+39523|Gelato (coppetta)
+31016|Zucchero
+2070|Succo d'arancia
+2074|Succo di mela
+2016|Succo d'uva
+18018|Cola (zuccherata)
+18010|Gazzosa (zuccherata)
+18048|Bibita gassata alla frutta
+18058|Sciroppo diluito (menta, fragola…)
+19118|Latte al cioccolato
+18104|Cioccolata calda
+2500|Smoothie
+18430|Acqua
+18020|Tè senza zucchero
+25404|Pizza
+36027|Nuggets di pollo
+25413|Hamburger
+25414|Cheeseburger
+25517|Panino al prosciutto (con burro)
+25547|Toast prosciutto e formaggio
+25647|Wrap pollo e verdure
+25405|Quiche lorraine
+25085|Pasta al ragù (piatto)
+25081|Lasagne
+25019|Ravioli al pomodoro
+25088|Riso alla cantonese
+25608|Tabulè
+25456|Sushi / maki
+11008|Ketchup

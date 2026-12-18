@@ -1,0 +1,123 @@
+9811|Pasta, cooked
+9871|Wholewheat pasta, cooked
+9104|White rice, cooked
+9103|Brown rice, cooked
+9125|Basmati rice, cooked
+9683|Couscous, cooked
+9081|Wheat grains, cooked (Ebly type)
+9691|Bulgur wheat, cooked
+9341|Quinoa, cooked
+4003|Boiled potatoes
+4002|Baked / roast potatoes (no skin)
+4047|Mashed potatoes
+4032|Chips / fries (cooked)
+4102|Sweet potato, cooked
+20587|Lentils, cooked
+20507|Chickpeas, cooked
+20502|Haricot beans, cooked (no sauce)
+20503|Kidney beans, cooked
+20066|Sweetcorn (tinned)
+25510|Gnocchi, cooked
+9615|Polenta, cooked
+7001|Baguette / crusty white bread
+7200|Sliced white bread
+7110|Wholemeal bread
+7259|Burger bun
+7603|Croissant
+7730|Chocolate croissant (pain au chocolat)
+7746|Brioche
+7300|French toast biscuit (rusk)
+23799|Pancake (thin, plain)
+23851|Waffle
+7815|Tortilla / wrap (plain)
+32003|Breakfast cereal
+13039|Apple
+13005|Banana (no skin)
+13034|Orange (no skin)
+13024|Clementine / satsuma (no skin)
+13014|Strawberries
+13395|Grapes
+13397|Pear
+13398|Peach (no stone)
+13399|Nectarine
+13021|Kiwi (no skin)
+13002|Pineapple
+13026|Melon (no skin)
+13036|Watermelon (no skin)
+13008|Cherries
+13000|Apricot (no stone)
+13025|Mango (no skin)
+13015|Raspberries
+13028|Blueberries
+13100|Plum
+13038|Stewed apple (with sugar)
+13187|Stewed apple (no added sugar)
+13046|Raisins
+20352|Carrots, cooked
+20320|Green beans, cooked
+20326|Garden peas, cooked
+20350|Broccoli, cooked
+20021|Courgette, cooked
+20276|Tomato
+20003|Beetroot, cooked
+20044|Pumpkin / squash
+25604|Green salad
+20019|Cucumber
+20049|Corn on the cob, cooked
+25903|Vegetable soup
+19041|Semi-skimmed milk
+19016|Whole milk
+19593|Plain yoghurt
+19587|Fruit yoghurt (with sugar)
+19575|Flavoured yoghurt (with sugar)
+19646|Fromage frais / quark, plain
+19664|Petit-suisse, plain
+19719|Petit-suisse with fruit
+39230|Custard dessert pot
+39212|Rice pudding
+39206|Chocolate mousse
+12115|Emmental cheese
+12007|Camembert cheese
+31004|Milk chocolate
+31005|Dark chocolate
+31000|Chocolate biscuit bar
+24000|Plain biscuit
+24684|Chocolate cookie
+23000|Cake (average)
+23081|Pound cake (like Madeira cake)
+24632|Madeleine cake
+23952|Chocolate muffin
+23880|Doughnut
+30999|Jam
+31008|Honey
+31032|Chocolate spread
+31060|Jelly sweets
+39523|Ice cream (small tub)
+31016|Sugar
+2070|Orange juice
+2074|Apple juice
+2016|Grape juice
+18018|Cola (with sugar)
+18010|Fizzy lemonade (with sugar)
+18048|Fizzy fruit drink (with sugar)
+18058|Squash / cordial with sugar (mixed with water)
+19118|Chocolate milk
+18104|Hot chocolate
+2500|Smoothie
+18430|Water
+18020|Tea, no sugar
+25404|Pizza
+36027|Chicken nuggets
+25413|Hamburger
+25414|Cheeseburger
+25517|Ham sandwich (buttered baguette)
+25547|Ham and cheese toastie
+25647|Chicken salad wrap
+25405|Quiche Lorraine
+25085|Spaghetti bolognese
+25081|Lasagne
+25019|Ravioli in tomato sauce
+25088|Cantonese fried rice
+25608|Tabbouleh
+25456|Sushi / maki
+11008|Ketchup

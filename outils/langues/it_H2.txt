@@ -1,0 +1,626 @@
+Bagel
+Pane per hamburger o hot dog
+Pane per hamburger o hot dog integrale
+Bretzel
+Tortilla morbida (da farcire)
+Blinis
+Fetta biscottata classica
+Fetta biscottata dolce tipo brioche
+Fetta biscottata al germe di grano
+Fetta biscottata
+Fetta biscottata ai cereali
+Fetta biscottata integrale
+Cracker da tavola ai semi
+Cracker da tavola al formaggio e semi
+Cracker da tavola integrali
+Cracker da tavola al frumento
+Galletta di riso integrale soffiato
+Galletta di cereali soffiati
+Galletta di mais soffiato
+Galletta di cereali soffiati
+Fetta croccante di segale
+Pane tostato tipo brioche all'uvetta
+Pane tostato al frumento
+Pane tostato integrale
+Pane tostato tipo brioche
+Panino tostato svedese al frumento
+Panino tostato svedese ai cereali e semi
+Fetta croccante estrusa
+Fetta croccante estrusa
+Panino tostato svedese integrale
+Panino tostato svedese alla frutta
+Panino tostato svedese tipo brioche
+Pane tostato ai cereali
+Crostini
+Crostini al naturale
+Pangrattato
+Grissino
+Popcorn
+Patatine in sacchetto
+Chips di mais o tortilla chips
+Snack salato o cracker da aperitivo
+Snack salato da aperitivo
+Arachidi ricoperte di biscotto salato o aromatizzato
+Fecola di patate
+Farina di grano tenero T110 (semintegrale)
+Farina di grano tenero T150 (integrale)
+Farina di grano tenero T65
+Farina di grano tenero T55 (per pane)
+Farina di grano tenero con lievito incorporato
+Farina di grano tenero T45 (per dolci)
+Farina di grano tenero T80
+Farina di farro (spelta)
+Amido di mais
+Farina di riso
+Farina di segale T170
+Farina di segale T85
+Farina di segale T130
+Farina di grano saraceno
+Farina di mais
+Farina d'orzo
+Farina di miglio
+Farina di castagne
+Farina di ceci
+Farina di soia integrale
+Amido di riso
+Pasta brisée
+Pasta per pizza sottile
+Pasta sfoglia
+Foglio di pasta brick
+Pasta frolla
+Pasta fillo
+Pasta per pizza
+=Viande blanche
+Carne bianca
+Carne rossa
+Carne cotta
+Pollame
+Manzo
+Manzo brasato
+Vitello
+Maiale
+Tacchino
+Montone
+Agnello
+Capriolo
+Cinghiale
+Cervo
+Selvaggina da pelo
+Fagiano
+Selvaggina da penna
+Cavallo
+Capretto
+Coniglio
+Coniglio selvatico
+Cappone
+Quaglia
+Anatra
+Oca
+Piccione
+Struzzo
+Cervello
+Cuore
+Fegato
+Lingua
+Animelle
+Rognone
+Frattaglie
+Ventriglio
+Gallina
+Pollo bianco
+Pollo ruspante
+Pollo eviscerato senza frattaglie
+Lepre
+Faraona
+Trippa
+Sangue
+Salumi
+Prosciutto al prezzemolo in gelatina
+Prosciutto di maiale da cuocere o da arrostire
+Filetto di bacon
+Prosciutto cotto
+Prosciutto con osso brasato
+Spalla di maiale
+Medaglione di prosciutto cotto
+Dadini
+Prosciuttino di stinco
+Fesa di pollo a fette
+Fesa di tacchino a fette
+Fesa di pollame
+Prosciutto crudo
+Prosciutto crudo affumicato
+Prosciutto di Bayonne
+Prosciutto stagionato
+Prosciutto di Parma
+Prosciutto Serrano
+Coppa
+Pancetta arrotolata stagionata
+=Saucisson sec
+Salame stagionato
+Salame stagionato puro maiale
+Salame rosette o fuseau
+Salame stagionato di Lione puro maiale
+Salsiccia secca
+Salame stagionato con noci e/o nocciole
+Salame stagionato a ridotto contenuto di grassi
+Salsiccia chipolata cotta
+Salsiccia di Tolosa cotta
+Impasto per salsiccia crudo
+Impasto per salsiccia
+Ripieno di maiale e manzo crudo
+Salsiccia di Morteau
+Salsiccia di Montbéliard
+Salsiccia di Morteau bollita
+Salsiccia di Tolosa cruda
+Salsiccia chipolata cruda
+Salsiccia di pollame tipo macellaio
+Würstel di pollame
+Würstel di Francoforte
+Salsiccia merguez cruda
+Salsiccia merguez
+Salsiccia di fegato
+Würstel di Strasburgo
+Würstel cocktail
+Salsiccia di prosciutto puro maiale
+Salsiccia
+Confit di fegato di maiale
+Confit di fegato di pollame
+Pâté al pepe verde
+Pâté di prosciutto
+Pâté o terrina di campagna
+Pâté bretone
+Terrina di anatra
+Pâté di coniglio
+Terrina di coniglio
+Pâté di selvaggina
+Pâté o terrina ai funghi
+Pâté di fegato di maiale
+Mousse di fegato di maiale superiore o crema di fegato
+Mousse di fegato di maiale
+Mousse di anatra
+Pâté di fegato di pollame
+Pâté di fegato d'oca
+Pâté
+Pâté in crosta
+Rillettes tradizionali di maiale
+Rillettes puro maiale
+Rillettes superiori di maiale
+Rillettes di Tours (maiale)
+Rillettes di Le Mans (maiale)
+Rillettes pura oca
+Rillettes di anatra
+Rillettes d'oca
+Rillettes di pollo
+Quenelle di vitello in salsa
+Quenelle di pollame
+Quenelle di pollame in salsa
+Quenelle di pesce in salsa
+Quenelle di pesce
+Quenelle al naturale
+Confit di anatra
+Foie gras
+Galantina
+Rotolo di maiale al pistacchio
+Prosciutto in crosta
+Testa in cassetta
+Muso di manzo
+Andouille (salame di trippa)
+Andouille di Guéméné
+Andouille di Vire
+Andouillette (salsiccia di trippa)
+Andouillette di Troyes
+Sanguinaccio
+Boudin (sanguinaccio)
+Sanguinaccio delle Antille
+Boudin bianco (salsiccia bianca)
+Boudin bianco al tartufo
+Pancetta a cubetti al naturale
+Pancetta di maiale salata
+Bresaola
+Corned beef
+Orecchio di maiale semisalato
+Piede di maiale semisalato
+Pancetta di maiale semisalata
+Pancetta a cubetti affumicata
+Pancetta a cubetti
+Carne dei Grigioni
+Macinato di pollame
+Arrosto di pollame salato
+Pavé al pepe (salume)
+Chorizo
+Chorizo superiore
+Salame
+Salame puro maiale
+Salame tipo danese
+Salame cotto all'aglio
+Salame cotto puro maiale
+Salame cotto in crosta di brioche
+Cervelas
+Cervelas di Obernai
+Cervelas all'aglio
+Mortadella
+Mortadella al pistacchio puro maiale
+Salame di cavallo tipo cervelas
+Fette sottili vegetali
+Specialità vegetale tipo pâté
+Salsiccia vegetale di tofu (adatta ai vegani)
+Quenelle di tofu (non adatta ai vegani)
+Salsiccia vegetale di grano o seitan
+Macinato a base di manzo e soia
+Würstel di pollame (con soia)
+=Mahi-mahi
+Lampuga (mahi-mahi)
+Salmone
+Merluzzo
+Platessa
+Eglefino
+Aringa
+Merluzzo carbonaro
+Sogliola limanda
+Sgombro
+Merlano
+Baccalà
+Cefalo
+Razza
+Gattuccio
+Tonno
+Sogliola
+Rana pescatrice (coda di rospo)
+Pesce spada
+Rombo
+Nasello
+Sardina
+Dentice (lutiano)
+Scorfano
+Merluzzo giallo
+Tanuta (orata grigia)
+Molva
+Ippoglosso nero (halibut della Groenlandia)
+Trota salmonata
+Anguilla
+Luccio
+Carpa
+Pesce persico
+Trota
+Trota fario
+Trota iridea
+Pangasio
+Branzino (spigola)
+Orata
+Persico spigola
+Merluzzo d'Alaska
+Halibut dell'Atlantico
+Limanda
+Tonno pinna gialla
+Tonnetto striato
+Tonno rosso
+Lupo di mare dell'Atlantico
+Tonno bianco (alalunga)
+Acciuga
+Eperlano
+Rombo giallo
+Triglia di scoglio
+Trota di mare
+Tanuta (orata grigia)
+Boga
+Palamita
+Sgombro lanzardo
+Dentice
+Pesce San Pietro
+Gallinella
+Corvina
+Capelin
+Pagello
+Salpa
+Suro
+Merluzzo del Pacifico
+Grongo
+Granatiere (di roccia)
+Merluzzetto bruno
+Fegato di merluzzo
+Pesce sciabola
+Carango
+Sugarello tropicale
+Squalo
+Aguglia
+Ciclottero (lompo)
+Abramide
+Salmerino alpino
+Lupo di mare maculato
+Spratto
+Coregone (lavarello)
+Cernia
+Molva azzurra
+Sogliola tropicale
+Branzino (spigola, Mediterraneo)
+Rana pescatrice rossa
+Sebaste (scorfano atlantico)
+Merluzzo hoki
+Merluzzo hoki della Nuova Zelanda
+Gallinella perlone
+Salmone argentato del Pacifico (coho)
+Nasello del Capo
+Suro magro
+Suro grasso
+Aringa magra
+Aringa grassa
+Latterini (pesciolini interi) per frittura
+Pesce specchio atlantico
+Triglia
+Storione europeo
+Tilapia
+Bottatrice
+Lucioperca (sandra)
+Persico del Nilo
+=Bigorneau
+Littorina (chiocciola di mare)
+Capasanta
+Gamberetto grigio
+Gamberetto
+Astice
+Cozza
+Buccino
+Aragosta
+Granchio
+Vongola clam
+Gambero di fiume
+Gamberetto rosa
+Cuore di mare (cardio)
+Calamaro
+Frutti di mare
+Scampo
+Granseola
+Mazzancolla tropicale bianca (rosa)
+Gambero tropicale (tigrato)
+Gambero tropicale (rosa)
+Polpo
+Gamberetti
+Gamberi di fiume
+Gamberetti grigi
+Lumaca
+Gamberetto selvatico
+Rana
+Ostrica
+Cozza comune
+Seppia
+Cozza del Mediterraneo
+Ostrica concava
+Ostrica piatta
+Granchio
+Orecchia di mare (abalone)
+Pettine americano
+Pettine del Perù (canestrello)
+Rillettes di granchio
+Rillettes di pesce
+Rillettes di salmone
+Rillettes di tonno
+Rillettes di sgombro
+Taramasalata
+Terrina di pesce
+Terrina di frutti di mare (es. capesante)
+Frittella di gamberetti
+Cozze
+Lumaca in salsa al burro e prezzemolo
+Cozze in salsa catalana o escabeche (pomodoro)
+Accra di pesce (frittella)
+Carpaccio di salmone marinato
+Salmone affumicato
+Aringa affumicata
+Uova di lompo
+Caviale
+Aringa marinata (rollmops)
+Pilchard (sardina)
+Nuggets o crocchette impanate di pesce
+Pesce impanato
+Surimi
+Uova di merluzzo
+Haddock (eglefino affumicato)
+Uova di trota
+Tonno all'olio di girasole
+Tonno al pomodoro
+Uova di salmone del Pacifico
+=Oeuf
+Uovo
+Uovo sodo
+Uovo in camicia
+Uovo alla coque
+Uova strapazzate
+Uovo al tegamino
+Uovo crudo
+Uovo di quaglia
+Uovo d'anatra
+Uovo d'oca
+Uovo di tacchina
+Omelette al naturale
+Omelette al formaggio
+Omelette con pancetta
+Omelette ai funghi
+Omelette all'erba cipollina
+Tortilla spagnola con cipolle (frittata di patate e cipolle)
+Omelette
+Latte di massa
+Latte intero
+Latte parzialmente scremato
+Latte 1
+Latte
+Latte scremato
+Latte parzialmente scremato (o con un po' meno grassi)
+Latte di capra
+Latte di giumenta
+Latte di pecora
+Latte di bufala
+Latte in polvere
+Latte concentrato senza zuccheri aggiunti
+Latte concentrato zuccherato
+Latte fermentato da bere
+Latte fermentato o yogurt da bere
+Latte fermentato tipo yogurt al bifidus
+Latte fermentato tipo yogurt con steroli
+Yogurt greco bianco
+Yogurt greco su letto di frutta
+Yogurt di latte di pecora
+Yogurt di latte di capra
+Yogurt o latte fermentato
+Specialità a base di latte ricca di proteine
+Latte fermentato da bere (latticello)
+Yogurt greco aromatizzato
+Kefir di latte
+Formaggio bianco (tipo quark)
+Formaggio fresco tipo petit suisse
+Faisselle (formaggio fresco) con coulis di frutta
+Faisselle (formaggio fresco)
+Formaggio bianco e panna montata
+Formaggio bianco o specialità a base di latte
+Mousse di formaggio bianco su letto di frutta
+Budino cremoso (crème dessert)
+Budino di uova
+Latte cagliato aromatizzato
+Latte gelificato aromatizzato
+Coppa con panna montata (cioccolato, caffè, caramello o vaniglia)
+Crema cotta di uova e latte
+Panna cotta
+Specialità a base di latte o dessert al latte
+Dolce di semolino con uvetta e caramello
+Dolce di riso al caramello
+Milkshake
+Budino cremoso al cioccolato
+Mousse al cioccolato (a base di latte)
+Crème caramel
+Crema di uova (vasetto al cioccolato, vaniglia, ecc.)
+Budino di riso alla vaniglia
+Crème brûlée
+Budino cremoso alla vaniglia
+Île flottante (meringa su crema)
+Semolino al latte
+Mousse con panna montata (cioccolato, caffè, caramello o vaniglia)
+Budino cremoso al caffè
+Budino cremoso al caramello
+Mousse alla frutta
+Budino di riso (riso al latte)
+Mousse al cioccolato o al caffè
+Budino cremoso al cioccolato con palline di cereali al cioccolato
+Tiramisù al caffè
+Tiramisù alla frutta
+Mousse alla crema di marroni
+Profiteroles (crema pasticcera e salsa al cioccolato)
+Mousse al cioccolato tradizionale
+Clafoutis alla frutta
+Coppa di frutta con panna montata
+Tortino al cioccolato fondente con crema inglese
+Torta al cioccolato
+French toast (pane dolce fritto con uova e latte)
+Zabaione al latte (eggnog)
+Crema pasticcera istantanea
+Dessert alla soia
+Dessert vegetale senza soia (mandorla, avena, canapa, cocco, riso)
+Dessert vegetale senza soia (cocco, riso)
+Dessert vegetale senza soia
+Mousse al cioccolato vegetale
+=Mélange de fromages râpés
+Misto di formaggi grattugiati (es. per gratin, pasta, pizza…)
+Formaggio
+Camembert
+Formaggio a pasta molle e crosta fiorita
+Camembert di latte crudo o termizzato
+Camembert di latte pastorizzato
+Coulommiers
+Formaggio a pasta molle a forma quadrata o di mattonella
+Brie
+Brie de Meaux
+Brie de Melun
+Carré de l'Est
+Chaource
+Maroilles
+Neufchâtel
+Formaggio a pasta molle
+Formaggio a pasta molle e crosta lavata
+Livarot
+Époisses
+Munster
+Langres
+Pont-l'Évêque
+Reblochon
+Saint-Marcellin
+Formaggio a pasta molle e crosta mista (lavata e fiorita) colorata
+Mont d'Or o vacherin (Francia o Svizzera)
+Saint-Félicien
+Formaggio per tartiflette (pasta molle e crosta mista)
+Boulette d'Avesnes
+Formaggio di pecora corso a pasta molle
+Formaggio di capra lattico stagionato
+Sainte-Maure de Touraine (formaggio di capra)
+Formaggio di capra semistagionato
+Formaggio di capra a tronchetto
+Formaggio di capra a pasta molle e crosta naturale
+Formaggio di capra secco
+Formaggio di capra a pasta molle e crosta fiorita (tipo camembert, cabécou)
+Formaggio di pecora a pasta molle e crosta fiorita
+Chabichou (formaggio di capra)
+Pélardon (formaggio di capra)
+Crottin di capra
+Crottin de Chavignol (formaggio di capra)
+Picodon (formaggio di capra)
+Pouligny Saint-Pierre (formaggio di capra)
+Sainte-Maure (formaggio di capra)
+Selles-sur-Cher (formaggio di capra)
+Chevrot (formaggio di capra)
+Rocamadour (formaggio di capra)
+Valençay (formaggio di capra)
+Roquefort (formaggio di pecora)
+Fourme de Montbrison
+Formaggio erborinato di latte di vacca
+Bleu d'Auvergne (formaggio erborinato)
+Fourme d'Ambert
+Bleu des Causses (formaggio erborinato)
+Gorgonzola
+Bleu de Gex (formaggio erborinato)
+Emmental di Savoia
+Formaggio a pasta pressata cotta
+Beaufort
+Cantal giovane
+Comté
+Abondance
+Gruyère IGP Francia
+Gruyère (groviera)
+Emmental
+Formaggio a pasta pressata cotta tipo emmental
+Ossau-Iraty (formaggio di pecora)
+Parmigiano
+Fontina
+Pecorino (formaggio di pecora)
+Grana Padano
+Formaggio a pasta pressata non cotta tipo maasdam
+Provolone
+Formaggio a pasta pressata non cotta
+Cantal semistagionato
+Cantal
+Salers
+Cheddar
+Edam
+Mimolette giovane (meno di 6 mesi)
+Gouda
+Mimolette semistagionata (min. 6 mesi)
+Mimolette stagionata (min. 12 mesi)
+Mimolette
+Mimolette extra stagionata (min. 18 mesi)
+Morbier
+Formaggio di pecora dei Pirenei a pasta pressata non cotta
+Saint-Nectaire
+Raclette (formaggio)
+Saint-Paulin (formaggio a pasta pressata non cotta)
+Tomme di vacca
+Tomme
+Asiago
+Tome des Bauges
+Tête de Moine
+Raclette (formaggio) affumicata
+Gouda al cumino
+Tomme di Savoia
+Tomme dei Pirenei
+Raclette di Savoia (formaggio)
+Formaggio a pasta pressata semicotta
+Formaggio di capra a pasta pressata non cotta
+Formaggio fuso a fette (sottilette)
+Specialità di formaggio fuso aromatizzato in cubetti per aperitivo
+Formaggio fuso in porzioni (triangolo)
+Formaggio fuso

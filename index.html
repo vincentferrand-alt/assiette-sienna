@@ -15,7 +15,7 @@
 <script>
 /* LANGUE : choix enregistré, sinon langue du téléphone (anglais si elle n'existe pas ici).
  Le français est dans cette page ; les autres langues sont dans lang/<code>.js (textes) et lang/<code>-aliments.js (noms des aliments). */
-var LANGS={fr:['🇫🇷','Français'],en:['🇬🇧','English']},L={};
+var LANGS={fr:['🇫🇷','Français'],en:['🇬🇧','English'],it:['🇮🇹','Italiano']},L={};
 var LANG=(function(){
   var s='';try{s=JSON.parse(localStorage.getItem('mp_lang'))||''}catch(e){}
   if(!LANGS[s]){
@@ -40,7 +40,7 @@ h1{margin:0;font-size:clamp(19px,5vw,26px);flex:1;line-height:1.15}
 .top{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex:none}
 .back{background:#fff;border-radius:16px;padding:11px 16px;font-size:19px;font-weight:700;box-shadow:0 2px 0 #cfe3d6;white-space:nowrap}
 .hbar{display:flex;gap:8px;margin-bottom:10px;flex:none}
-.hbtn{flex:1;background:#fff;border-radius:16px;padding:9px 6px;font-size:15px;font-weight:700;box-shadow:0 2px 0 #cfe3d6;white-space:nowrap}
+.hbtn{flex:1 1 auto;min-width:0;background:#fff;border-radius:16px;padding:9px 6px;font-size:clamp(11.5px,3.7vw,15px);font-weight:700;box-shadow:0 2px 0 #cfe3d6;white-space:nowrap}
 .total{flex:none;background:linear-gradient(135deg,#2f9e6e,#43c189);color:#fff;border-radius:26px;padding:10px 14px;text-align:center;box-shadow:0 4px 0 #1f7a53}
 .total small{font-size:19px;opacity:.95}
 .total .big{font-size:clamp(42px,9vh,68px);font-weight:800;line-height:1.05}
@@ -657,8 +657,10 @@ function makeMatcher(raw){
   // autres langues : pluriel et synonymes (« fries » trouve aussi « chips »)
   const alt=w=>{const b=L.racine?L.racine(w):w;return [...new Set([b,...(L.SYN&&(L.SYN[w]||L.SYN[b])||[])])]};
   const un=w=>{if(w.length<3){const re=new RegExp('(^|[^a-z0-9])'+w+'($|[^a-z0-9])');return s=>re.test(s)}if(L.debutMot){const re=new RegExp('(^|[^a-z0-9])'+w);return s=>s.includes(w)&&re.test(s)}return s=>s.includes(w)};
-  const tests=words.map(w=>{const t=alt(w).map(un);return t.length===1?t[0]:s=>t.some(f=>f(s))});
-  return {words,first:alt(words[0])[0],test:s=>{for(const t of tests)if(!t(s))return false;return true}};
+  const tests=words.map(w=>{const t=alt(w).map(un),m=L.motif&&L.motif(w);
+    if(m){const re=new RegExp('(^|[^a-z0-9])'+m[1]);t.push(s=>s.includes(m[0])&&re.test(s))}
+    return t.length===1?t[0]:s=>t.some(f=>f(s))});
+  return {words,first:(L.motif&&L.motif(words[0])||alt(words[0]))[0],test:s=>{for(const t of tests)if(!t(s))return false;return true}};
 }
 function searchBase(m,limit){
   const hits=[];
@@ -1765,7 +1767,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-18.1';
+const APP_VERSION='2026-12-18.2';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);
