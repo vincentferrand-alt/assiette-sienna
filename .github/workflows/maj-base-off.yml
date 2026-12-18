@@ -43,9 +43,10 @@ jobs:
       - name: Préparer le site
         run: |
           mkdir -p _site
-          for f in index.html sw.js manifest.webmanifest icon-192.png icon-512.png produits-off.json; do
+          for f in index.html sw.js manifest.webmanifest icon-192.png icon-512.png produits-off*.json; do
             if [ -f "$f" ]; then cp "$f" _site/; fi
           done
+          cp -r lang _site/
 
       - uses: actions/upload-pages-artifact@v3
         with:

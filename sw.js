@@ -1,9 +1,10 @@
 /* Service worker : l'appli s'ouvre même sans internet.
    - la page : réseau d'abord (pour recevoir les nouvelles versions), sinon la copie gardée sur l'appareil ;
    - les modules Firebase : gardés sur l'appareil après le premier chargement ;
-   - produits-off.json : géré par l'appli elle-même (IndexedDB), pas ici. */
-const V = 'assiette-v2';
-const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+   - produits-off….json : gérés par l'appli elle-même (IndexedDB), pas ici. */
+const V = 'assiette-v3';
+const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
+  './lang/en.js', './lang/en-aliments.js'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).catch(() => {}).then(() => self.skipWaiting()));
 });
@@ -32,7 +33,7 @@ self.addEventListener('fetch', e => {
   if (r.method !== 'GET') return;
   const u = new URL(r.url);
   if (u.origin === location.origin) {
-    if (u.pathname.endsWith('produits-off.json')) return;
+    if (/\/produits-off[^/]*\.json$/.test(u.pathname)) return;
     e.respondWith(networkFirst(r));
   } else if (u.hostname === 'www.gstatic.com' && u.pathname.startsWith('/firebasejs/')) {
     e.respondWith(caches.match(r).then(m => m || fetch(r).then(res => {
