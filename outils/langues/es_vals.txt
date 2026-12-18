@@ -1,0 +1,346 @@
+Hidratos directos
+Carne / pescado / huevo
+Favoritos
+Más usados
+Pasta y arroz
+Panes
+Fruta
+Verduras
+Lácteos
+Dulces
+Bebidas
+Platos
+Mis alimentos
+No
+Sí
+⛶ Pantalla
+Este navegador no permite la pantalla completa directa. En iPhone/iPad: toca «Compartir» y luego «Añadir a pantalla de inicio». En Android: menú ⋮ y luego «Añadir a pantalla de inicio». La app se abrirá sin la barra.
+escrito a mano
+de {n}
+toca para cambiar
+El plato está vacío.<br>¡Toca «Añadir un alimento»!
+¿Quitar {n}?
+¿Vaciar el plato sin guardarlo?
+Desayuno
+Comida
+Merienda
+Cena
+⚠️ Esta comida tiene {t} g de hidratos, más de lo habitual (máximo {m} g). ¿Está todo bien?
+¿Guardar esta comida ({t} g de hidratos) y vaciar el plato?
+✅ Sí
+{n} veces
+⭐ Mi lista
+🛒 Productos del supermercado
+{n} encontrados, añade una palabra para afinar
+⏳ Busco también en línea…
+⚠️ Open Food Facts no responde en este momento.
+🔄 Reintentar
+No se ha encontrado ningún producto. Prueba a escanearlo, o usa «Etiqueta».
+🔎 Buscar también en línea (Open Food Facts)
+📚 Alimentos básicos (tabla Ciqual)
+Ver más alimentos básicos ({n})
+Crear mi alimento
+⭐ Aún no hay favoritos.<br>Cuando elijas un alimento, toca «☆ Favorito» arriba a la derecha.
+🔥 Aquí aparecerán los alimentos que más usas.
+¡Vaya!
+Pon un nombre, y los hidratos entre 0 y 100 por 100 g.
+Etiqueta
+Mi alimento
+Tabla Ciqual
+{n} g de hidratos por 100 g
+⚠️ ¿Polvo o sirope? Este valor parece ser el de la bebida o el plato ya PREPARADO. Si pesas el polvo o el sirope, usa «Etiqueta».
+✅ Guardar
+📤 Enviar a {n}
+✅ Poner en el plato
+🔢 Unidades
+(escrito a mano)
+(del paquete)
+(media)
+⏳ Unidades
+⚖️ ¿Cuántos gramos pesa <u>1</u> {u}?
+(1 galleta, 1 rebanada…)
+En gramos. Mira el paquete (ej. «1 galleta = 17 g») o pésalo.
+⭐ Favorito
+☆ Favorito
+⚖️ Peso en gramos
+🔢 ¿Cuántos? ({u})
+⚠️ Comprueba
+¿1 {u} = {n} g? ¡Es muy ligero! Hacen falta los gramos de 1 {u}, no cuántos hay.
+✏️ Corregir
+Sí, está bien
+🔒 La cámara no está autorizada.\n• Toca el símbolo pequeño a la izquierda de la dirección (o ⋮ → Configuración → Configuración de sitios → Cámara) y elige «Permitir».\n• Comprueba también: Ajustes del teléfono → Aplicaciones → Chrome (o Samsung Internet) → Permisos → Cámara → Permitir.\nMientras tanto: «📸 Hacer una foto» o escribe los números.
+📷 Otra app ya está usando la cámara (cámara, videollamada…). Ciérrala y vuelve a intentarlo, o usa «📸 Hacer una foto».
+No se ha encontrado ninguna cámara. Usa «📸 Hacer una foto» o escribe los números.
+La cámara no arranca ({e}). Usa «📸 Hacer una foto» o escribe los números.
+Imagen negra: pruebo otra cámara…
+Cámara
+este sitio
+Abre la app <b>Ajustes</b> ⚙️ del iPhone / iPad.
+Baja y toca <b>Safari</b> (en los iOS recientes: <b>Apps</b> → <b>Safari</b>).
+Toca <b>Cámara</b> y elige <b>Preguntar</b> o <b>Permitir</b>.
+Vuelve aquí y toca <b>🔄 Reintentar</b>.
+Abre la app <b>Samsung Internet</b>.
+Toca el <b>candado 🔒</b> a la izquierda de la dirección, luego <b>Permisos</b> → <b>Cámara</b> → <b>Permitir</b>. Si no:
+Menú <b>≡</b> (abajo a la derecha) → <b>Ajustes</b> → <b>Sitios y descargas</b> → <b>Permisos de sitios</b> → <b>Cámara</b>.
+Busca {site} y elige <b>Permitir</b>.
+¿Sigue bloqueada? <b>Ajustes</b> del teléfono → <b>Aplicaciones</b> → <b>Samsung Internet</b> → <b>Permisos</b> → <b>Cámara</b> → <b>Permitir</b>.
+Abre la app <b>Chrome</b>.
+Toca el símbolo pequeño <b>⚙️ / 🔒</b> a la izquierda de la dirección → <b>Permisos</b> → <b>Cámara</b> → <b>Permitir</b>. Si no:
+Menú <b>⋮</b> (arriba a la derecha) → <b>Configuración</b> → <b>Configuración de sitios</b> → <b>Cámara</b>.
+En <b>Bloqueados</b>, toca {site} y elige <b>Permitir</b>.
+¿Sigue bloqueada? <b>Ajustes</b> del teléfono → <b>Aplicaciones</b> → <b>Chrome</b> → <b>Permisos</b> → <b>Cámara</b> → <b>Permitir</b>.
+Haz clic en el <b>candado 🔒</b> (o ⚙️) a la izquierda de la dirección.
+Pon <b>Cámara</b> en <b>Permitir</b>.
+En Windows, comprueba también: <b>Configuración</b> → <b>Privacidad</b> → <b>Cámara</b> → permitir a las aplicaciones.
+Vuelve aquí y haz clic en <b>🔄 Reintentar</b>.
+🔒 La cámara está bloqueada
+🔓 Permitir la cámara
+Si el teléfono pregunta, toca «Permitir». Si no pregunta nada, sigue estos pasos:
+Sin esperar: «📸 Hacer una foto del código» funciona aunque la cámara esté bloqueada aquí.
+Arranco la cámara…
+La cámara en directo solo funciona si la app se abre desde un enlace https:// . Aquí, usa «📸 Hacer una foto del código» o escribe los números.
+📷 El teléfono te va a pedir usar la cámara: toca «Permitir» 👍
+La cámara no se ve. Toca «🔄 Otra cámara», usa «📸 Hacer una foto del código» o escribe los números.
+La imagen sigue negra. Prueba «🔄 Otra cámara», comprueba que nada tape el objetivo, o usa «📸 Hacer una foto».
+Pon el código de barras bien recto en el recuadro 📦
+(cámara {n})
+Leo la foto…
+No consigo leer el código en la foto. Acércate, evita los reflejos, o escribe los números.
+Foto ilegible. Escribe los números del código de barras.
+Hacen falta al menos 8 números.
+🔎 Busco…
+Cancelar
+😕 Sin conexión
+No se puede conectar con Open Food Facts. Reinténtalo, o usa «Etiqueta».
+Etiqueta
+Producto no encontrado
+Este producto no está en Open Food Facts, o faltan sus hidratos. Usa «Etiqueta».
+Paquete {a} g/{b} g
+Falta algo
+Escribe primero los hidratos del paquete.
+Hoy
+{n} comida
+{n} comidas
+{n} g de hidratos
+Aún no hay comidas guardadas.<br>Toca «Comida terminada» para guardar una aquí.
+↩️ Volver a poner en el plato
+¿Añadir esta comida a lo que ya hay en el plato?
+Sí, añadir
+¿Borrar esta comida del historial?
+Acceso denegado: comprueba las reglas de Firestore.
+Conexión rechazada: activa el acceso «Anónimo» en Firebase.
+Sin conexión en este momento.
+Error de Firebase.
+un padre o una madre
+➕ {p} ha añadido {a}
+ahora mismo
+hace {n} min
+hace {n} h
+Dispositivo
+➕ Añadir un alimento para {n}
+plato vacío
+Ahora mismo
+{n} alimentos
+{n} alimento
+📖 Historial
+👨‍👩‍👧 Compartir en familia
+Aún no está activado: hay que pegar la configuración de Firebase en la app (ver la guía).
+Para ver las comidas en varios dispositivos (niño, padres).
+Nombre de este dispositivo
+Ej.: iPad de la cocina
+➕ Crear una familia
+O el código de otro dispositivo
+🔗 Unirse
+✅ Sincronizado
+⏳ Conectando…
+Código de la familia
+📨 Invitar a otro dispositivo
+Unirse a otra familia con su código
+🔁 Cambiar de familia
+🚪 Salir de la familia en este dispositivo
+Código incompleto
+El código tiene 20 letras y números (los guiones no cuentan).
+¿Salir de la familia en este dispositivo? (las comidas ya guardadas se quedan aquí)
+otro
+— Información para ayudar (nada personal) —
+Navegador
+(app instalada)
+(en el navegador)
+Pantalla
+familia conectada
+Mi plato – pregunta / idea
+Hola:
+Mi plato – problema
+Lo que no funciona:
+Lo que estaba haciendo en ese momento:
+📋 Dirección copiada
+Mi dirección de correo
+Una app sencilla para contar los hidratos de cada comida (teléfono, tableta u ordenador)
+App para contar hidratos
+Mi plato
+📋 Enlace copiado
+El enlace de la app
+Únete a la familia en la app de los hidratos:
+Invitación
+Pégalo en un mensaje (WhatsApp, SMS…) y ábrelo en el otro dispositivo.
+Enlace de invitación
+✅ Ya está en esta familia
+Ya está en esta familia
+¿Salir de la familia {a}… y unirse a la familia {b}…?
+Sí, cambiar
+🔁 Nueva familia conectada
+👨‍👩‍👧 Invitación
+Escribe el nombre de este dispositivo (ej.: «Teléfono de papá») y toca «🔗 Unirse».
+Sin conexión
+No se puede enviar en este momento.
+Un padre o una madre
+📤 Enviado a {n}: {a}
+📤 Para el plato de {n}
+Para {n}
+¿Qué alimento?
+🔢 ¿Cuántos gramos de hidratos?
+Cuando ya sabes los hidratos (ej.: 50 g de pan = 25 g de hidratos).
+🔄 Pequeño problema de sincronización, reinicio…
+🐞 Últimos errores
+Borrar
+Niño
+Apunta sus comidas. Ajustes protegidos con el código parental.
+Adulto
+Apunta sus comidas. Ajustes libres.
+Seguidor
+Sigue a distancia las comidas de un niño.
+🔒 Código parental
+¿Código olvidado? Cámbialo desde el dispositivo de un adulto de la familia (Seguidor o Adulto).
+Código incorrecto
+No es el código parental correcto.
+🔒 Elige un código parental
+4 números o más. No se lo des al niño.
+Código demasiado corto
+Hacen falta al menos 4 números.
+🔒 Escribe otra vez el código
+Los dos códigos son distintos
+Empieza de nuevo.
+👀 Seguimiento
+📖 Mis comidas
+🍽️ Contar
+← Volver
+🔒 Ajustes de padres
+📱 Este dispositivo lo usa
+⚠️ Avisos cuando es más de lo habitual
+Peso de un alimento
+Hidratos de un alimento
+Hidratos de una comida
+La app pregunta «¿Lo has comprobado bien?» y el aviso ⚠️ aparece en los Seguidores.
+✅ Código parental guardado
+🔒 Cambiar el código parental
+🔒 Crear el código parental
+✏️ Cambiar el título y el icono
+{n} g es más de lo habitual (máximo {m} g).
+{n} g de hidratos en un solo alimento (máximo {m} g).
+⚠️ Compruébalo bien
+¿Lo has pesado bien?
+1. Añade tus alimentos
+Toca «➕ Añadir un alimento» y luego la imagen de lo que comes. También puedes buscar su nombre o escanear el código de barras 📷.
+2. Elige el peso
+Gira la rueda, o toca el número grande para escribir el peso de la báscula. ¿No tienes báscula? Elige «🔢 Unidades» (ej.: 2 galletas).
+Total de hidratos
+3. Comida terminada
+El total de hidratos aparece arriba. Al final de la comida, toca «✅ Comida terminada» para guardarla en el historial.
+¿Dudas?
+4. Si dudas, comprueba
+Los valores son orientativos. Compáralos con la etiqueta del paquete. Si un número te parece raro, pregunta a un adulto antes de seguir.
+👀 Ahora mismo
+1. En directo
+La pantalla Seguimiento muestra lo que el niño está poniendo en su plato, con el total de hidratos.
+2. Las comidas de hoy
+Cada comida terminada se añade, con el total del día. Toca una comida para ver los detalles.
+⚠️ Más de lo habitual
+3. Los avisos
+Si un peso o los hidratos superan los límites elegidos en ⚙️ Ajustes, el niño tiene que confirmar y aquí aparece un ⚠️.
+Los valores son orientativos. Si un número parece raro, compáralo con la etiqueta del paquete.
+¡Vamos!
+Siguiente →
+Un adulto puede crear ahora un código para proteger los ajustes (límites, quién usa el dispositivo). También se puede hacer más tarde en ⚙️ Ajustes.
+Más tarde
+Crear el código
+nueva versión lista:
+actualizada
+Actualización
+Esta copia de la app es un archivo en el dispositivo: abre la app desde su dirección de internet para tener las actualizaciones.
+⬆️ Actualizando…
+Sin internet
+Conéctate al wifi o a la red y vuelve a intentarlo.
+🛒 <b>{n}</b> productos del supermercado
+(actualizados el {d})
+🛒 Los productos del supermercado aún no están cargados.
+En total: {n} productos (incluidos los escaneados o buscados en línea).
+Descargando… {n} MB
+Solo se puede actualizar desde el sitio en línea.
+Comprobando…
+Los productos ya están actualizados ✅
+📦 Actualizando los productos…
+Guardo los productos…
+Listo ✅ {n} productos.
+✅ {n} productos actualizados
+El archivo de productos no tiene el formato correcto.
+Sin conexión con el sitio en este momento ({e}).
+Valores de la tabla Ciqual (ANSES, Francia) y de Open Food Facts: orientativos. <b>Si dudas, comprueba la etiqueta o pregunta a un adulto.</b>
+Pasta, arroz, cuscús, lentejas…: la etiqueta casi siempre es para el producto <b>crudo</b>. Pésalo entonces antes de cocinarlo.
+Los productos se actualizan solos cuando la app está abierta con internet. Datos: <a href="https://openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a> (licencia ODbL) y tabla Ciqual de Anses (Licencia Abierta). Valores orientativos, a comprobar en la etiqueta. La app no sustituye la opinión de un profesional sanitario.
+🔍 Buscar (manzana, pasta, Nutella…)
+Nombre (opcional): Bizcocho casero
+Ej.: Bizcocho de la abuela
+Ej.: 45
+Ej.: 80
+El plato de…
+🍽️ Mi plato
+⚙️ Ajustes
+➕ Añadir un alimento
+✅ Comida terminada
+🗑️ Vaciar sin guardar
+Escanear
+⚖️ Gramos
+✏️ toca para escribir
+Hidratos
+✖️ La etiqueta
+Copia el paquete y luego escribe tu peso.
+📦 Peso en el paquete
+📦 Hidratos del paquete
+g de hidratos
+⚖️ Mi peso (báscula)
+🍽️ Mis hidratos
+🎡 Peso con la rueda
+OK
+✏️ Mi alimento
+Nombre
+Hidratos por 100 g
+Peso habitual (g)
+Guardar
+📷 Escanear
+Pon el código de barras bien recto en el recuadro.
+🔄 Otra cámara
+📸 Hacer una foto del código
+O escribe los números del código de barras
+Cerrar
+❓ Cómo funciona
+📤 Compartir la app
+✉️ Contacto / dar mi opinión
+🔄 Actualizar los productos ahora
+⬆️ Actualizar la app
+✉️ Contacto
+¿Una pregunta, un problema o una idea para mejorar la app? Escríbeme, todas las opiniones me ayudan.
+📧 Escribir un correo
+🐞 Informar de un problema
+El correo «problema» ya incluye la versión de la app y el modelo del dispositivo, para ayudarme a entender. No se envía ninguna comida ni dato de salud.
+📋 Copiar la dirección
+Enseña este código: la otra persona lo escanea con la cámara de su teléfono.
+📤 Enviar el enlace…
+WhatsApp
+Mensaje
+Correo
+📋 Copiar el enlace
+✏️ Título de la app
+Saltar
+👋 ¡Hola!
+¿Quién usa este dispositivo?
+🆕 Nueva versión: toca aquí

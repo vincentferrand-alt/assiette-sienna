@@ -206,10 +206,10 @@ collo brasato o bollito
 collo crudo
 =concentré
 concentrat*
-candit*
+confit
 coulis
 croccant~
-croccant~
+al dente
 crottin o tronchetto
 crud*
 crud* (Thailandia, Vietnam, Senegal…)
@@ -370,7 +370,7 @@ controfiletto alla griglia/in padella
 controfiletto al forno
 =fermenté
 fermentat*
-ruspante
+di fattoria
 foglia
 sfogliato (flûte, torciglioni, palmier…)
 fichi e noci
@@ -396,7 +396,7 @@ fluid*
 fluid* o dens*
 fondo
 fondent~
-fondent~
+ben cotta
 ripien* di formaggio fresco
 ripien* di frutta (es. arancia, ciliegia…)
 ripien* di frutta, tipo occhio di bue
@@ -497,7 +497,7 @@ germogli per insalata
 guancia
 guancia cruda
 label rouge
-di latte
+di caseificio
 coniglio
 pancetta a cubetti
 pancetta a cubetti o pollo
@@ -520,7 +520,7 @@ marinat* all'olio
 marinat* all'orientale (olio, peperoncino…)
 grassi vegetali
 merguez, ketchup e senape
-briciole
+in pezzetti
 pezzetti e/o chele sgusciate
 mini pretzel o stick
 mini cono
@@ -551,7 +551,7 @@ al naturale o alla frutta
 al naturale o zuccherat*
 =noir et blanc
 bianco e nero
-noci
+polpa senza corallo
 noce e corallo
 noce alla griglia/in padella
 noce al forno
@@ -832,7 +832,7 @@ crema spalmabile di formaggio fresco ai peperoni rossi
 fesa cruda
 fesa alla griglia/in padella
 fesa al forno
-morbid*
+facile da spalmare
 tonno e verdure crude
 tonno, verdure crude e maionese
 tonno, mais e verdure crude

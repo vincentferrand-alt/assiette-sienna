@@ -48,6 +48,7 @@ Food label
 My food
 Ciqual table
 {n} g of carbs per 100 g
+⚠️ Powder or syrup? This value looks like the drink or dish once it is PREPARED. If you weigh the powder or syrup, use “Food label”.
 ✅ Save
 📤 Send to {n}
 ✅ Put on my plate

@@ -53,6 +53,7 @@ L.T={
 "Mon aliment":"My food",
 "Table Ciqual":"Ciqual table",
 "{n} g de glucides pour 100 g":"{n} g of carbs per 100 g",
+"⚠️ Poudre ou sirop ? Cette valeur semble être pour la boisson ou le plat déjà PRÉPARÉ. Si tu pèses la poudre ou le sirop, utilise « Étiquette ».":"⚠️ Powder or syrup? This value looks like the drink or dish once it is PREPARED. If you weigh the powder or syrup, use “Food label”.",
 "✅ Enregistrer":"✅ Save",
 "📤 Envoyer à {n}":"📤 Send to {n}",
 "✅ Mettre dans l'assiette":"✅ Put on my plate",

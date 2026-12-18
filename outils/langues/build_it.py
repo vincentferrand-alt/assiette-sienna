@@ -16,8 +16,9 @@ assert set(C)=={c[3] for c in D['C']},set(C)^{c[3] for c in D['C']}
 NUT=('Mandorla','Nocciola','Arachid','Anacardo','Pistacchio','Noce','Sesamo','Girasole','Pinolo','Castagna','Frutta a guscio')
 def fin(q):
     n=nom(q[0],q[1])
-    if n.startswith(NUT): n=re.sub(r'alla griglia','tostat'+('o' if n.split(',')[0].endswith('o') else 'a'),n)
+    if n.startswith(NUT): n=re.sub(r'alla griglia','tostat'+('i' if n.startswith('Arachidi') else 'o' if n.split(',')[0].split()[0] in('Anacardo','Pistacchio','Sesamo','Girasole','Pinolo') else 'a'),n)
     if n.startswith('Pasta secca') and 'cott' in n: n=n.replace('Pasta secca','Pasta',1)
+    if n.startswith('Girasole, semi'): n=n.replace('tostato','tostati').replace('salato','salati')
     if n.startswith('Biscotto'): n=n.replace('medaglione o tortino','tondo')
     return n
 Qn={q[0]:fin(q) for q in D['Q']}

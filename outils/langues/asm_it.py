@@ -32,6 +32,7 @@ def acc(m,k):
         return st+'oaie'[i]
     return re.sub(r"([A-Za-zàèéìòù]+)([*#~])",f,m)
 g('fs','specialità millefoglie'); g('ms','purè medaglione vol-au-vent caffellatte bombolone brick ribes girasole flammkuchen rösti piede sebaste clafoutis profiterole'); g('mp','würstel fagioli'); g('fp','fette'); G['crème']='fs'
+G['samosa']='ms'
 OV={'19038':'Latte 1,2% di grassi, UHT, arricchito con vitamine','20044':'Zucca (potiron), cruda','6106':'Manzo, rotolo di girello crudo'}
 manq=collections.Counter()
 def nom(code,fr):
@@ -41,6 +42,8 @@ def nom(code,fr):
     r=', '.join([h]+[acc(M[y],k) for y in x[1:]]); r=re.sub(r'\bdolc[ei]\b(?=,|$)',lambda m:m.group(0),r)
     if re.match('Yogurt|Latte ferm|Formaggio bianco|Formaggio fresco|Faisselle|Specialità a base di latte',r): r=r.replace('al naturale','bianco')
     if re.match('Burro|Olio di burro|Grasso',r): r=r.replace('dolce','non salato')
+    if fr.startswith('Hareng'): r=r.replace('dolce','poco salata')
+    if fr.startswith('Veau, noix'): r=r.replace('polpa senza corallo','fesa (taglio noix)')
     return r+(' (valore medio)' if moy else '')
 if __name__=='__main__':
     N={q[0]:nom(q[0],q[1]) for q in D['Q']}

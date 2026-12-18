@@ -15,7 +15,7 @@
 <script>
 /* LANGUE : choix enregistré, sinon langue du téléphone (anglais si elle n'existe pas ici).
  Le français est dans cette page ; les autres langues sont dans lang/<code>.js (textes) et lang/<code>-aliments.js (noms des aliments). */
-var LANGS={fr:['🇫🇷','Français'],en:['🇬🇧','English'],it:['🇮🇹','Italiano']},L={};
+var LANGS={fr:['🇫🇷','Français'],en:['🇬🇧','English'],it:['🇮🇹','Italiano'],es:['🇪🇸','Español']},L={};
 var LANG=(function(){
   var s='';try{s=JSON.parse(localStorage.getItem('mp_lang'))||''}catch(e){}
   if(!LANGS[s]){
@@ -800,12 +800,19 @@ function fitWheel(){
 window.addEventListener('resize',()=>{if($('v-weight').classList.contains('on')){fitWheel();setVal(val,false)}});
 const RAWRE=/ (pates?|spaghettis?|coquillettes?|macaronis?|tagliatelles?|pennes?|fusillis?|farfalles?|torsades?|riz|semoules?|couscous|boulgour|quinoa|lentilles?|pois chiches?|nouilles?|vermicelles?|ble) /;
 function rawWarn(n){if(L.cru)return L.cru(norm(n));const s=' '+norm(n).replace(/[^a-z0-9]+/g,' ')+' ';return RAWRE.test(s)&&!/ (cuit|cuits|cuite|cuites|cuisine|cuisinee|cuisines|sauce|plat|salade|pret|micro|ondes|lait|gateau|biscuit|galette|soufflee?s?)\b/.test(s)}
+/* ---------- ALERTE POUDRE ----------
+ Pour certains produits à diluer (Nesquik, ColaCao, purée en flocons, soupe en sachet…), Open Food Facts donne la valeur
+ du produit PRÉPARÉ (avec du lait ou de l'eau). Si on pèse la poudre, le compte serait beaucoup trop bas. */
+const POUDRE=/cola ?cao|nesquik|banania|ovomaltine|ovaltine|horlicks|grand arome|chocolat (instantane|en poudre)|\b(hot|drinking) chocolate|cacao solubile|cacao soluble|puree en flocons|flocons de puree|flocons de pommes? de terre|instant mash|\bsmash\b|fiocchi di patate|copos de patata|pure en polvo|custard powder|angel delight|gravy (granules|powder)|cup a soup|(soupe|sauce|veloute)s? deshydrate|(milk|drink) powder|lait en poudre|leche en polvo|latte in polvere|^(sirop|sirope|sciroppo|jarabe)\b|\bcordial\b|^(?!.*butternut).*\bsquash\b/;
+const PASPOUDRE=/non sucre|gnocchi|pudding|\bkeks|pronto da bere|latte e cacao|lait aromatise|merenda|sans sucre|amaro|\bpuro?\b|100 ?%|unsweetened|cereal|barr|bisc|galleta|yaourt|yogh?urt|glace|gelato|helado|burger|brownie|cookie|cake|soup\b.*squash|squash.*(soup|ravioli|risotto|curry|pasta)|agave|erable|maple|arce|acero|ready to drink|\bgo!|shake|batido|brique|bottle|\b(1 ?l|200 ?ml)\b/;
+function poudreWarn(f){if(f.src!=='off'||!(f.c>=2&&f.c<35))return false;const n=norm(f.n);return POUDRE.test(n)&&!PASPOUDRE.test(n)}
 function srcName(s){return s==='off'?'Open Food Facts':s==='label'?T('Étiquette du paquet'):s==='perso'?T('Mon aliment'):T('Table Ciqual')}
 function openWeight(o){
   $('w-e').textContent=cur.e||'🍽️';$('w-n').textContent=fN(cur);
   $('w-i').textContent=T('{n} g de glucides pour 100 g',{n:fr(cur.c)})+' · '+srcName(cur.src);
   const w=$('w-warn');
   if((cur.src==='off'||cur.src==='label')&&rawWarn(cur.n)){w.style.display='block';w.textContent=L.cruTxt?L.cruTxt(cur.c):'⚠️ Valeur du produit CRU (non cuit). Pèse-le avant la cuisson, ou choisis « cuit » dans les féculents.'}
+  else if(poudreWarn(cur)){w.style.display='block';w.textContent=T('⚠️ Poudre ou sirop ? Cette valeur semble être pour la boisson ou le plat déjà PRÉPARÉ. Si tu pèses la poudre ou le sirop, utilise « Étiquette ».')}
   else w.style.display='none';
   $('w-ok').textContent=editIdx>=0?T('✅ Enregistrer'):remoteTarget?T('📤 Envoyer à {n}',{n:remoteTarget.nom}):T('✅ Mettre dans l\'assiette');
   uw=cur.u||0;ul=cur.ul||'unité';
@@ -1767,7 +1774,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-18.2';
+const APP_VERSION='2026-12-18.4';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);

@@ -1,0 +1,668 @@
+Queso fresco batido fundido en porciones (cuadrado)
+Queso fresco batido fundido en porciones (cuadrado o barrita)
+Crema de camembert
+Cancoillotte (queso fundido)
+Especialidad de queso cremoso con queso fresco batido y nueces
+Snack infantil de queso fundido con palitos de pan
+Especialidad de queso sin curar en envase rígido
+Brocciu corso
+Queso tipo feta
+Bocaditos de aperitivo de queso de vaca sin curar
+Feta
+Queso fresco o especialidad de queso sin curar
+Brousse (queso fresco de suero de oveja)
+Burrata
+Queso para deshilachar o desenrollar
+Queso de cabra fresco
+Queso de cabra para untar
+Queso de suero de oveja
+Mascarpone
+Ricotta (requesón)
+Mozzarella de leche de vaca
+Mozzarella de búfala
+Especialidad vegetal tipo queso para untar
+Especialidad vegetal tipo queso
+Especialidad vegetal tipo queso en lonchas o rallado
+Nata o especialidad a base de nata ligera
+Nata 30% de grasa
+Nata de Isigny
+Nata montada chantilly
+Nata 12-25% de grasa
+Especialidad a base de nata ligera 4-5% de grasa
+Especialidad a base de nata ligera aprox. 4% de grasa
+Preparado culinario a base de nata y especias 19% de grasa
+Preparado culinario a base de nata ligera y especias 12% de grasa
+Nata 12-20% de grasa
+=Eau minérale
+Agua mineral
+Agua del grifo
+Agua de manantial con o sin gas
+Zumo de piña
+Zumo multifrutas
+Zumo de frutas
+Zumo de zanahoria
+Zumo de limón
+Zumo de naranja
+Zumo de manzana
+Zumo de pomelo
+Zumo de uva
+Zumo de granada
+Zumo de ciruela pasa
+Zumo de mango
+Zumo de maracuyá
+Zumo de tomate
+Zumo de pomelo
+Zumo de lima
+Zumo de clementina o mandarina
+Zumo de acerola
+Zumo de fruta y verdura
+Zumo de verduras
+Zumo de naranja sanguina
+Zumo de arándano rojo (cranberry)
+Smoothie
+Néctar multifrutas
+Néctar de fresa
+Néctar de albaricoque
+Néctar de papaya
+Néctar de pera
+Néctar
+Néctar de manzana
+Néctar de maracuyá
+Néctar de plátano
+Néctar de guayaba
+Néctar de mango
+Néctar de melocotón
+Néctar de piña
+Néctar de naranja
+Bebida con gas aromatizada
+Cóctel o bebida de aperitivo sin alcohol a base de zumos de fruta, sin sirope
+Refresco de lima-limón (tipo limonada con gas)
+Bebida a base de agua mineral o de manantial
+Tónica o bitter
+Bebida de té
+Cola
+Bebida con gas de frutas (fruta >= 10% y < 50%)
+Bebida sin gas de frutas (fruta < 10%)
+Bebida sin gas de frutas (fruta >= 10% y < 50%)
+Kombucha
+Refresco sin alcohol
+Bebida con gas de frutas (fruta < 10%)
+Refresco de lima-limón con sirope (diabolo)
+Bebida con gas de frutas (contenido de zumo sin precisar)
+Bebida preparada con concentrado para diluir, tipo menta
+Bebida preparada con sirope para diluir, tipo menta
+Bebida de frutas con puré de fruta tipo smoothie (fruta >= 50%)
+Bebida sin gas de frutas (fruta >= 50%)
+Limonada
+Bebida de frutas con puré de fruta tipo smoothie (fruta >= 50%)
+Bebida de aloe vera
+Bebida sin gas de frutas (contenido de fruta sin precisar)
+Bebida sin gas de frutas y verduras
+Kéfir de agua y frutas
+Bebida energética
+Bebida preparada con sirope o concentrado para diluir, tipo menta
+Bebida con gas de manzana (fruta >= 50%)
+Bebida de savia de abedul
+Bebida para deportistas
+Bebida de fruta y leche
+Bebida láctea aromatizada con vainilla
+Bebida láctea aromatizada con café
+Bebida láctea aromatizada con chocolate
+Bebida láctea aromatizada (aroma sin precisar)
+Bebida láctea aromatizada con fresa
+Agua de coco
+Bebida de almendra
+Bebida vegetal
+Bebida de soja
+Bebida de avena
+Bebida de arroz
+Bebida de castaña
+Bebida de coco
+Bebida de soja y zumos de fruta concentrados
+Café
+Té en infusión
+Infusión o tisana
+Café descafeinado
+Café expreso
+Chocolate caliente
+Café con leche
+Achicoria y café
+Té negro
+Té verde
+Achicoria
+Sirope para diluir
+Bebida concentrada para diluir
+Té
+Cacao
+Polvo de cacao o chocolate para bebida
+Polvo malteado
+Café con leche o capuchino
+Café con leche o capuchino con chocolate
+Preparado de limón para diluir, para bebidas o cocina
+=Édulcorant à l'aspartame
+Edulcorante con aspartamo
+Fideos de azúcar de colores
+Miel
+Azúcar blanco
+Azúcar moreno
+Sirope de arce
+Azúcar avainillado
+Caramelo líquido
+Edulcorante con sacarina
+Melaza de caña
+Edulcorante a base de azúcar y aspartamo (terrones)
+Fructosa
+Edulcorante a base de extracto de estevia
+Sirope de agave
+Barrita de chocolate con galleta
+Barrita de chocolate recubierta sin galleta
+Barrita de coco
+Chocolate con leche
+Chocolate negro aprox. 50% de cacao
+Chocolate con leche con cereales crujientes
+Chocolate blanco
+Barrita o golosina de chocolate con leche
+Chocolate con leche con frutos secos (avellanas, almendras, pasas, praliné)
+Chocolate con leche sin azúcares añadidos
+Chocolate blanco con frutos secos (avellanas, almendras, pasas, praliné)
+Chocolate negro sin azúcares añadidos
+Crema de cacao y avellanas para untar
+Gragea de chocolate
+Cacahuete recubierto de chocolate, grageado
+Bombón relleno de frutos secos y/o praliné
+Rocher de chocolate relleno de praliné
+Chocolate negro con fruta (naranja, frambuesa, pera)
+Chocolate negro con frutos secos (avellanas, almendras, pasas, praliné)
+Barrita de chocolate con frutos secos
+Chocolate negro relleno de menta
+Pastelito tierno relleno de chocolate y leche
+Chocolate negro aprox. 70% de cacao
+Chocolate negro relleno de praliné
+Chocolate con leche relleno de praliné
+Chocolate negro 40% de cacao o más
+Bombón relleno de barquillo o galleta
+Barrita de chocolate con leche con turrón (nougat)
+Chocolate
+Cacahuetes caramelizados (garrapiñados)
+Pasta de almendra (mazapán)
+Chicle
+Gominola de pasta de fruta
+Cáscara de naranja confitada
+Castaña confitada (marron glacé)
+Fruta confitada
+Caramelo grageado
+Peladilla (almendra)
+Nube de azúcar (marshmallow)
+Almendra garrapiñada
+Caramelo duro y piruleta
+Gominola
+Caramelo blando
+Calisson de Aix-en-Provence
+Caramelo duro
+Gominola de regaliz
+Caramelo duro tipo collar
+Pastilla refrescante
+Turrón blando (nougat)
+Crema de ciruelas pasas
+Crema de castañas o confitura de castaña
+Jalea
+Mermelada (confitura)
+Mermelada de otros cítricos o de cítricos variados (extra o clásica)
+Mermelada de naranja
+Mermelada de mora (extra o clásica)
+Jalea de mora (extra o clásica)
+Mermelada de ruibarbo (extra o clásica)
+Mermelada de melocotón (extra o clásica)
+Mermelada de higo (extra o clásica)
+Mermelada de fresa
+Mermelada de albaricoque
+Mermelada de frambuesa
+Jalea de frambuesa (extra o clásica)
+Confitura o mermelada
+Confitura o mermelada o jalea
+Mermelada de fresa (extra o clásica)
+Mermelada de albaricoque (extra o clásica)
+Mermelada de cereza (extra o clásica)
+Mermelada de naranja (extra o clásica)
+Dulce de leche
+Mermelada de ciruela
+Mermelada de frambuesa (extra o clásica)
+Mermelada de arándanos (extra o clásica)
+Preparado de frutas variadas (por azúcar: mermeladas con menos azúcar < preparados de fruta < mermeladas)
+Jalea de grosella (extra o clásica)
+Preparado de frutas variadas (mín. 35% de fruta, azúcares y otros ingredientes)
+=Pain brioché ou viennois
+Pan tipo brioche o vienés
+Bollería
+Cruasán
+Cruasán corriente
+Cruasán de mantequilla pura
+Cruasán de almendras
+Bollito de leche
+Bollito de leche con pepitas de chocolate
+Panettone (con pasas y piel de naranja confitada)
+Caracola de pasas
+Napolitana de chocolate
+Brioche con pepitas de chocolate o relleno de chocolate
+Brioche relleno de fruta
+Brioche relleno de crema pastelera (tipo "chinois")
+Brioche natural
+Roscón de Reyes (brioche) con fruta confitada
+Brioche de mantequilla pura (ej. gâche de Vendée) natural
+Brioche
+Chouquette (petisú con azúcar perlado)
+Empanadilla dulce de manzana
+Tortita de arroz inflado
+Tostada crujiente
+Macaron seco (tipo amaretti)
+Galleta seca
+Galleta seca natural
+Galleta seca con contenido garantizado en vitaminas
+Galleta seca con contenido garantizado en vitaminas y minerales
+Galleta seca con fruta
+Galleta seca con soja
+Galleta seca rellena de fruta
+Speculoos (galleta de canela)
+Galleta seca de chocolate
+Galleta seca con tableta de chocolate y relleno de leche
+Galleta seca de mantequilla (petit beurre)
+Galleta seca con tableta de chocolate
+Galleta seca de mantequilla con chocolate (tableta o pepitas)
+Galleta seca sin gluten
+Galleta seca con cereales integrales
+Galleta seca de mantequilla integral
+Galleta seca con sésamo
+Galleta seca sin chocolate
+Galleta seca para desayuno
+Galleta seca rellena de pasta o puré de fruta (ej. higo)
+Galleta (tipo bizcocho)
+Galleta seca (tartaleta)
+Florentina (galleta con chocolate y almendras)
+Galleta con merengue rellena (chocolate, avellana, coco…)
+Galleta seca con coco
+Galleta sablé de pastelería
+Galleta de chocolate rellena ("sándwich") sabor vainilla
+Galleta rellena ("sándwich") sabor leche o vainilla
+Galleta rellena ("sándwich") sabor chocolate
+Galleta rellena ("sándwich") sabor fruta
+Barquillo (abanico, cigarrillo…)
+Barquillo relleno y/o recubierto de chocolate
+Barquillo relleno
+Barquillo
+Barquillo fino enrollado (crêpe dentelle) natural
+Barquillo fino enrollado (crêpe dentelle)
+Bizcocho de soletilla
+Merengue
+Galleta seca crujiente con almendras (tipo carquiñol)
+Galleta seca fina o teja
+Galleta seca de avena
+Cookie con arándanos rojos y chocolate blanco
+Galleta seca de hojaldre
+Cookie de chocolate y frutos secos (avellanas, almendras, nueces pecanas…)
+Galleta blanda rellena de naranja y glaseada con azúcar
+Cookie de chocolate
+Cucurucho clásico
+Cookie con pepitas de chocolate y coco
+=Grains de blé soufflés
+Granos de trigo inflados con miel o caramelo
+Cereales de desayuno con chocolate
+Cereales de desayuno
+Muesli
+Copos de maíz naturales
+Arroz inflado natural
+Cereales de desayuno ricos en fibra
+Arroz inflado con chocolate
+Cereales de desayuno rellenos de chocolate o chocolate y avellanas
+Cereales de desayuno rellenos de leche o vainilla
+Copos de cereales con chocolate
+Copos de cereales con fruta
+Copos de cereales con frutos secos de cáscara
+Copos de cereales
+Cereales de desayuno con chocolate y caramelo
+Mezcla de copos de cereales
+Copos de maíz azucarados
+Muesli crujiente con fruta
+Muesli crujiente con chocolate
+Muesli en copos con fruta
+Cereales de desayuno muy ricos en fibra
+Bolitas de maíz infladas con miel
+Trigo khorasan integral inflado
+Muesli enriquecido con vitaminas y minerales
+Copos de avena
+Muesli sin enriquecer con vitaminas ni minerales
+Cereales de desayuno con miel o caramelo
+Muesli crujiente solo con frutos secos de cáscara y/o semillas
+Barrita de cereales de desayuno con leche
+Barrita de cereales "equilibrio" con fruta
+Barrita de cereales "equilibrio" con chocolate
+Barrita de cereales dietética hipocalórica
+Barrita de cereales con chocolate
+Barrita de cereales con fruta
+Barrita de cereales con almendras o avellanas
+Barrita de cereales con chocolate y fruta
+=Baba au rhum
+Baba al ron
+Pastel
+Tarta de queso (cheesecake)
+Paris-Brest (pasta choux y crema de praliné)
+Tarta Selva Negra
+Tarta de mousse de fruta sobre bizcocho
+Postre tipo Ópera
+Tarta de bizcocho con crema y fresas o frambuesas
+Canelé
+Kouign-amann
+Macaron tierno relleno de mermelada o crema
+Tronco de Navidad de pastelería
+Brownie de chocolate con frutos secos de cáscara
+Brownie de chocolate
+Coquito (pastelito de coco)
+Bizcocho de Saboya
+Bizcocho cuatro cuartos (mantequilla, huevos, azúcar, harina)
+Barrita de pastelería
+Bizcocho de limón
+Pastel bretón relleno de crema de ciruelas
+Far bretón con ciruelas
+Kouign-amann
+Pan de especias
+Pan de especias relleno de fruta
+Baklava (dulce oriental de almendras y sirope)
+Cuerno de gacela (dulce oriental de almendras cubierto de azúcar glas)
+Petisú de crema
+Petisú de nata montada
+Petisú de crema pastelera
+Éclair (palo de crema)
+Tarta de fruta y crema pastelera
+Tarta normanda de manzana (harina, huevos, nata, azúcar, calvados)
+Tarta de limón
+Tarta o tartaleta de manzana
+Tarta de fresas
+Crumble de manzana
+Tarta de albaricoques
+Tarta de frutos rojos
+Tarta tatin de manzana
+Tarta de chocolate
+Tarta o tartaleta de fruta
+Flan pastelero de huevo (parisino)
+Carlota de fruta
+Tarta moka o pastel de café
+Pastel de chocolate tipo fondant o coulant
+Bizcocho de yogur
+Bizcocho tierno natural
+Galette des rois (tarta de hojaldre)
+Crepe
+Crepe de trigo sarraceno (galette)
+Pastel vasco con crema pastelera
+Pastel vasco con cerezas
+Crepe relleno de chocolate y bolitas de cereales crujientes
+Crepe relleno de azúcar
+Crepe relleno de mermelada
+Crepe relleno de chocolate o crema de cacao y avellanas
+Tortita (pancake)
+Crepe relleno de chocolate
+Crepe relleno de fresa
+Gofre fino relleno de miel
+Gofre de Bruselas o de Lieja natural
+Gofre tierno (tipo Bruselas o Lieja)
+Gofre crujiente (fino o seco)
+Berlina o dónut tierno
+Berlina o dónut relleno de fruta (tipo mermelada)
+Berlina o dónut relleno o bañado sabor chocolate o chocolate y avellana
+Pastelería
+Bizcocho con fruta (confitada y/o pasas)
+Bizcocho marmolado de chocolate
+Bizcocho tierno natural
+Bizcocho tierno con fruta
+Bizcocho tierno con frutos secos de cáscara
+Bizcocho tierno relleno de chocolate
+Pastelito relleno de fruta tipo mini rollito o mini bizcocho
+Bizcocho tierno con pepitas de chocolate
+Bizcocho tierno relleno y bañado de chocolate
+Muffin
+Magdalena
+Magdalena de chocolate (baño, pepitas o relleno…)
+Magdalena corriente
+Tarta de peras y almendras
+Pastelito de almendras tipo financier
+Milhojas
+Bizcocho tierno sin gluten (bizcocho, magdalena…)
+Bizcocho tierno sin gluten (bizcocho, brownie…)
+=Glace à l'eau ou sorbet ou crème glacée
+Polo, sorbete o helado
+Barrita helada de chocolate
+Helado
+Helado de yogur
+Sorbete
+Polo (helado de hielo)
+Profiterol con helado de vainilla y salsa de chocolate
+Melocotón melba
+Postre helado tipo mystère o vacherin
+Postre helado tipo sundae
+Postre helado de hojaldre
+Tortilla noruega (baked Alaska)
+Pera Bella Helena
+Turrón helado (nougat)
+Limón o naranja helados (sorbete)
+Copa helada tipo café o chocolate con nata
+Tronco helado
+Copa helada sabor melocotón melba o pera Bella Helena
+=Beurre à 80% MG minimum
+Mantequilla mín. 80% de grasa
+Aceite de mantequilla o mantequilla concentrada
+Mantequilla 80% de grasa
+Mantequilla 60-62% de grasa
+Mantequilla o similar ligera (con menos grasa)
+Mantequilla, contenido de grasa sin precisar (ligera o no)
+Mantequilla o similar, contenido de grasa sin precisar
+Mantequilla 39-41% de grasa
+Grasa láctea 15-25% de grasa
+Aceite o manteca de cacao
+Aceite o grasa de coco
+Aceite o grasa de coco (copra)
+Grasa vegetal sólida (tipo margarina) para freír
+Aceite o manteca de karité
+Aceite para freír
+Aceite de palma
+Aceite o grasa de palmiste
+Aceite vegetal
+Aceite de hueso de albaricoque
+Aceite de almendra
+Aceite de cacahuete
+Aceite de aguacate
+Aceite de germen de trigo
+Aceite de colza
+Aceite de algodón
+Aceite de lino
+Aceite de maíz
+Aceite de avellana
+Aceite de nuez
+Aceite de oliva virgen extra
+Aceite de adormidera
+Aceite de pepitas de uva
+Aceite de salvado de arroz
+Aceite de sésamo
+Aceite de soja
+Aceite de girasol
+Aceite combinado (mezcla de aceites)
+Aceite combinado
+Aceite de camelina
+Aceite de cáñamo
+Aceite de argán
+Grasa para untar <= 41% de grasa
+Grasa para untar > 62% de grasa
+Grasa para untar > 41% y <= 62% de grasa
+Grasa para untar
+Aceite de hígado de bacalao
+Aceite de sardina
+Aceite de salmón
+Aceite de arenque
+Manteca de cerdo
+Tocino
+Grasa de pollo
+Grasa de pato
+Grasa de oca
+Grasa de pavo
+=Sauce
+Salsa
+Kétchup
+Salsa tártara
+Mayonesa (mín. 70% de grasa)
+Kétchup con menos azúcar
+Mayonesa con menos grasa (ligera)
+Salsa barbacoa
+Salsa de soja
+Vinagreta con aceite de oliva (50-75% de aceite)
+Vinagreta con menos grasa (25-50% de aceite)
+Vinagreta (50-75% de aceite)
+Harissa (salsa picante)
+Salsa borgoñona
+Salsa de mostaza
+Salsa de yogur
+Salsa americana
+Salsa alioli
+Salsa para verduras crudas o ensalada
+Salsa de pescado (nuoc mam)
+Salsa para hamburguesa
+Salsa kebab
+Salsa rouille
+Salsa a la pimienta
+Salsa fría
+Salsa de soja dulce
+Salsa para rollitos fritos a base de nuoc mam diluido
+Salsa vegetal tipo boloñesa
+Salsa de ostras
+Salsa argelina
+Salsa andaluza
+Salsa cóctel (rosa)
+Salsa para patatas fritas
+Salsa samurái
+Salsa de curry
+Salsa César
+Salsa teriyaki
+Salsa bechamel
+Salsa bearnesa
+Salsa holandesa
+Salsa de tomate con cebolla
+Salsa armoricana
+Salsa de tomate con carne o salsa boloñesa
+Salsa a la pimienta verde
+Salsa de madeira
+Salsa de chalota con nata
+Salsa carbonara
+Salsa cazadora
+Salsa de mantequilla blanca
+Salsa bechamel con mantequilla
+Salsa de mantequilla
+Salsa de nata
+Salsa de champiñones
+Salsa de nata con especias
+Salsa de nata con hierbas
+Salsa agridulce
+Salsa de vino tinto
+Salsa vasca o salsa de pimientos
+Salsa de tomate con champiñones
+Salsa de tomate con aceitunas
+Salsa pesto
+Salsa de queso para risotto o pasta
+Salsa de roquefort
+Salsa de champiñones y nata
+Salsa grand veneur
+Salsa india tipo tandoori o tikka masala
+Salsa de tomate con verduritas
+Salsa de tomate con queso
+Salsa pesto rosso
+Salsa caliente
+Salsa de acedera
+Salsa de chocolate
+Coulis de frutos rojos (frambuesas, fresas, grosellas, grosellas negras)
+Crema inglesa
+Pepinillo
+Mostaza
+Vinagre
+Mostaza a la antigua
+Alcaparras
+Cebollitas en vinagre
+Vinagre de sidra
+Vinagre balsámico
+Vinagre de vino tinto
+Aceituna negra
+Aceituna verde
+Aceitunas verdes
+Aceituna
+Miso
+Vino cocinado (alcohol evaporado)
+Licor fuerte (tipo ron)
+=Son de blé
+Salvado de trigo
+Salvado de avena
+Salvado de maíz
+Salvado de arroz
+Germen de trigo
+Gelatina
+Levadura de cerveza en copos
+Levadura de panadería fresca
+Tapenade (crema de aceitunas)
+Levadura de panadería seca
+Levadura química o polvo de hornear
+Vainilla
+Fondo de ternera para salsas y guisos
+Fondo de ave para salsas y guisos
+Caldo corto para pescado
+Gelatina de madeira
+Extracto de levadura
+Fumet de pescado
+Fondo de ternera
+Bicarbonato de sodio
+Leche de coco
+Almíbar de frutas en conserva
+Almíbar ligero de frutas en conserva
+Almíbar ligero de pera en conserva
+Salsa de tomate cocinada para pizza
+Gelificante para mermeladas
+Polen
+Base de pizza (masa y salsa de nata)
+Base de pizza (masa y salsa de tomate)
+Lecitina de soja
+Sustituto de comida hipocalórico
+Preparado culinario a base de soja
+Proteína de soja texturizada
+Aislado de soja
+Tofu natural
+Tofu sedoso
+Tofu ahumado
+Tempeh
+Seitán
+Crema de tomate seco
+Ktipiti (crema griega de feta y pimiento)
+Tzatziki a base de yogur
+Tzatziki a base de queso fresco
+Guacamole
+Hummus
+Crema de berenjena
+=Lait 1er âge
+Leche para lactantes (tipo 1)
+Leche de continuación (tipo 2)
+Bebida de frutas para bebé a partir de 4/6 meses
+Bebida a base de plantas para bebé
+Bebida infantil de cereales y leche con verduras para la cena a partir de 4/6 meses
+Bebida infantil de cereales y leche con fruta para la merienda a partir de 4/6 meses
+Bebida infantil de cereales y leche para el desayuno a partir de 4/6 meses
+Bebida infantil de cereales y leche para el desayuno a partir de 8/9 meses
+Bebida infantil de cereales y leche para el desayuno a partir de 12 meses
+Bebida infantil láctea con fruta para la merienda a partir de 4/6 meses (sin cereales)
+Bebida infantil de cereales y leche con verduras para la cena a partir de 12 meses
+Bebida infantil de cereales y leche para el desayuno
+Bebida infantil de cereales y leche
+Leche de crecimiento infantil
+Leche infantil para prematuros
+Tarrito de verduras
+Plato de verduras
+Sopa para bebé de verduras y patata
+Sopa para bebé de verduras
+Tarrito de fruta con plátano para bebé
+Tarrito de fruta sin plátano para bebé
+Postre lácteo infantil tipo natillas
+Postre lácteo infantil con arroz o sémola
+Postre lácteo infantil
+Cereales instantáneos
+Galleta para bebé
+Polvo de cacao para bebé

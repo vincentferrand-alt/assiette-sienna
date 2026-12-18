@@ -110,7 +110,7 @@
 36027|Nuggets di pollo
 25413|Hamburger
 25414|Cheeseburger
-25517|Panino al prosciutto (con burro)
+25517|Panino al prosciutto cotto (con burro)
 25547|Toast prosciutto e formaggio
 25647|Wrap pollo e verdure
 25405|Quiche lorraine

@@ -1,0 +1,123 @@
+9811|Pasta cocida
+9871|Pasta integral cocida
+9104|Arroz blanco cocido
+9103|Arroz integral cocido
+9125|Arroz basmati cocido
+9683|Cuscús cocido
+9081|Trigo cocido (tipo Ebly)
+9691|Bulgur cocido
+9341|Quinoa cocida
+4003|Patatas cocidas
+4002|Patatas al horno
+4047|Puré de patata
+4032|Patatas fritas
+4102|Boniato cocido
+20587|Lentejas cocidas
+20507|Garbanzos cocidos
+20502|Alubias blancas cocidas
+20503|Alubias rojas cocidas
+20066|Maíz en lata
+25510|Ñoquis cocidos
+9615|Polenta cocida
+7001|Pan blanco / barra de pan
+7200|Pan de molde
+7110|Pan integral
+7259|Pan de hamburguesa
+7603|Cruasán
+7730|Napolitana de chocolate
+7746|Brioche
+7300|Biscote (pan tostado)
+23799|Crepe solo
+23851|Gofre
+7815|Tortilla de trigo / wrap
+32003|Cereales de desayuno
+13039|Manzana
+13005|Plátano (sin piel)
+13034|Naranja (sin piel)
+13024|Mandarina / clementina (sin piel)
+13014|Fresas
+13395|Uvas
+13397|Pera
+13398|Melocotón (sin hueso)
+13399|Nectarina
+13021|Kiwi (sin piel)
+13002|Piña
+13026|Melón (sin piel)
+13036|Sandía (sin piel)
+13008|Cerezas
+13000|Albaricoque (sin hueso)
+13025|Mango (sin piel)
+13015|Frambuesas
+13028|Arándanos
+13100|Ciruela
+13038|Compota de manzana (azucarada)
+13187|Puré de manzana (sin azúcares añadidos)
+13046|Pasas
+20352|Zanahoria cocida
+20320|Judías verdes cocidas
+20326|Guisantes cocidos
+20350|Brócoli cocido
+20021|Calabacín cocido
+20276|Tomate
+20003|Remolacha cocida
+20044|Calabaza
+25604|Ensalada verde
+20019|Pepino
+20049|Mazorca de maíz cocida
+25903|Sopa de verduras
+19041|Leche semidesnatada
+19016|Leche entera
+19593|Yogur natural
+19587|Yogur con fruta (azucarado)
+19575|Yogur de sabores (azucarado)
+19646|Queso fresco batido
+19664|Petit suisse natural
+19719|Petit suisse con fruta
+39230|Natillas
+39212|Arroz con leche
+39206|Mousse de chocolate
+12115|Queso emmental
+12007|Queso camembert
+31004|Chocolate con leche
+31005|Chocolate negro
+31000|Barrita de chocolate
+24000|Galleta
+24684|Cookie de chocolate
+23000|Pastel (media)
+23081|Bizcocho cuatro cuartos
+24632|Magdalena
+23952|Muffin de chocolate
+23880|Dónut / berlina
+30999|Mermelada
+31008|Miel
+31032|Crema de cacao para untar
+31060|Gominolas
+39523|Helado (tarrina)
+31016|Azúcar
+2070|Zumo de naranja
+2074|Zumo de manzana
+2016|Zumo de uva
+18018|Cola (con azúcar)
+18010|Refresco de lima-limón (con azúcar)
+18048|Refresco de frutas con gas
+18058|Sirope con agua (menta, fresa…)
+19118|Leche con chocolate
+18104|Chocolate caliente
+2500|Smoothie
+18430|Agua
+18020|Té sin azúcar
+25404|Pizza
+36027|Nuggets de pollo
+25413|Hamburguesa
+25414|Hamburguesa con queso
+25517|Bocadillo de jamón (con mantequilla)
+25547|Sándwich mixto
+25647|Wrap de pollo y verduras
+25405|Quiche lorraine
+25085|Pasta a la boloñesa
+25081|Lasaña
+25019|Raviolis con tomate
+25088|Arroz tres delicias
+25608|Tabulé
+25456|Sushi / maki
+11008|Kétchup

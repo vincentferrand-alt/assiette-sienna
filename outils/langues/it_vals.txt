@@ -48,6 +48,7 @@ Etichetta
 Il mio cibo
 Tabella Ciqual
 {n} g di carboidrati per 100 g
+⚠️ Polvere o sciroppo? Questo valore sembra quello della bevanda o del piatto già PREPARATO. Se pesi la polvere o lo sciroppo, usa “Etichetta”.
 ✅ Salva
 📤 Invia a {n}
 ✅ Metti nel piatto

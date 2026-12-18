@@ -53,6 +53,7 @@ L.T={
 "Mon aliment":"Il mio cibo",
 "Table Ciqual":"Tabella Ciqual",
 "{n} g de glucides pour 100 g":"{n} g di carboidrati per 100 g",
+"⚠️ Poudre ou sirop ? Cette valeur semble être pour la boisson ou le plat déjà PRÉPARÉ. Si tu pèses la poudre ou le sirop, utilise « Étiquette ».":"⚠️ Polvere o sciroppo? Questo valore sembra quello della bevanda o del piatto già PREPARATO. Se pesi la polvere o lo sciroppo, usa “Etichetta”.",
 "✅ Enregistrer":"✅ Salva",
 "📤 Envoyer à {n}":"📤 Invia a {n}",
 "✅ Mettre dans l'assiette":"✅ Metti nel piatto",

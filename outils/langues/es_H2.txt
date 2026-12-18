@@ -1,0 +1,626 @@
+Bagel
+Pan de hamburguesa o perrito caliente
+Pan de hamburguesa o perrito caliente integral
+Pretzel
+Tortilla mexicana blanda (para rellenar)
+Blinis
+Biscote clásico
+Biscote dulce tipo brioche
+Biscote con germen de trigo
+Biscote
+Biscote con cereales
+Biscote integral
+Cracker de mesa con semillas
+Cracker de mesa con queso y semillas
+Cracker de mesa integral
+Cracker de mesa de trigo
+Tortita de arroz integral inflado
+Tortita de cereales inflados
+Tortita de maíz inflado
+Tortita de cereales inflados
+Tostada crujiente de centeno
+Pan tostado tipo brioche con pasas
+Pan tostado de trigo
+Pan tostado integral
+Pan tostado tipo brioche
+Panecillo tostado sueco de trigo
+Panecillo tostado sueco con cereales y semillas
+Tostada crujiente extrusionada
+Tostada crujiente extrusionada
+Panecillo tostado sueco integral
+Panecillo tostado sueco con fruta
+Panecillo tostado sueco tipo brioche
+Pan tostado con cereales
+Picatostes
+Picatostes naturales
+Pan rallado
+Colín (palito de pan)
+Palomitas de maíz
+Patatas fritas de bolsa
+Chips de maíz o nachos (tortilla chips)
+Snack salado o cracker de aperitivo
+Snack salado de aperitivo
+Cacahuetes recubiertos de galleta salada o aromatizada
+Fécula de patata
+Harina de trigo T110 (semiintegral)
+Harina de trigo T150 (integral)
+Harina de trigo T65
+Harina de trigo T55 (para pan)
+Harina de trigo con levadura incorporada
+Harina de trigo T45 (para repostería)
+Harina de trigo T80
+Harina de espelta
+Almidón de maíz (maicena)
+Harina de arroz
+Harina de centeno T170
+Harina de centeno T85
+Harina de centeno T130
+Harina de trigo sarraceno
+Harina de maíz
+Harina de cebada
+Harina de mijo
+Harina de castaña
+Harina de garbanzo
+Harina de soja integral
+Almidón de arroz
+Masa quebrada
+Masa de pizza fina
+Masa de hojaldre
+Hoja de brick
+Masa sablé
+Masa filo
+Masa de pizza
+=Viande blanche
+Carne blanca
+Carne roja
+Carne cocinada
+Ave
+Vacuno
+Vacuno estofado
+Ternera
+Cerdo
+Pavo
+Carnero
+Cordero
+Corzo
+Jabalí
+Ciervo
+Caza de pelo
+Faisán
+Caza de pluma
+Caballo
+Cabrito
+Conejo
+Conejo de monte
+Capón
+Codorniz
+Pato
+Oca
+Pichón
+Avestruz
+Sesos
+Corazón
+Hígado
+Lengua
+Mollejas (timo)
+Riñón
+Despojos
+Molleja de ave
+Gallina
+Pollo blanco
+Pollo de corral
+Pollo eviscerado sin menudillos
+Liebre
+Pintada
+Callos
+Sangre
+Embutidos
+Jamón con perejil en gelatina
+Jamón de cerdo para cocinar o asar
+Filete de beicon
+Jamón cocido
+Jamón con hueso estofado
+Paletilla de cerdo
+Rodaja de jamón cocido
+Jamón cocido en taquitos
+Codillo cocido
+Fiambre de pollo en lonchas
+Fiambre de pavo en lonchas
+Fiambre de ave
+Jamón curado
+Jamón curado ahumado
+Jamón de Bayona
+Jamón seco
+Jamón de Parma
+Jamón serrano
+Coppa
+Panceta enrollada curada
+=Saucisson sec
+Salchichón curado
+Salchichón curado puro cerdo
+Salchichón rosette o fuseau
+Salchichón curado de Lyon puro cerdo
+Salchicha seca
+Salchichón curado con nueces y/o avellanas
+Salchichón curado con menos grasa
+Salchicha chipolata cocinada
+Salchicha de Toulouse cocinada
+Carne de salchicha cruda
+Carne de salchicha
+Relleno de cerdo y vacuno crudo
+Salchicha de Morteau
+Salchicha de Montbéliard
+Salchicha de Morteau hervida
+Salchicha de Toulouse cruda
+Salchicha chipolata cruda
+Salchicha de ave estilo charcutero
+Salchicha de ave tipo frankfurt
+Salchicha de Frankfurt
+Salchicha merguez cruda
+Salchicha merguez
+Salchicha de hígado
+Salchicha de Estrasburgo
+Salchichas cóctel
+Salchicha de jamón puro cerdo
+Salchicha
+Confit de hígado de cerdo
+Confit de hígado de ave
+Paté a la pimienta verde
+Paté de jamón
+Paté o terrina de campaña
+Paté bretón
+Terrina de pato
+Paté de conejo
+Terrina de conejo
+Paté de caza
+Paté o terrina con setas
+Paté de hígado de cerdo
+Mousse de hígado de cerdo superior o crema de hígado
+Mousse de hígado de cerdo
+Mousse de pato
+Paté de hígado de ave
+Paté de hígado de oca
+Paté
+Paté en costra
+Rillettes tradicionales de cerdo
+Rillettes puro cerdo
+Rillettes superiores de cerdo
+Rillettes de Tours (cerdo)
+Rillettes de Le Mans (cerdo)
+Rillettes pura oca
+Rillettes de pato
+Rillettes de oca
+Rillettes de pollo
+Quenelle de ternera en salsa
+Quenelle de ave
+Quenelle de ave en salsa
+Quenelle de pescado en salsa
+Quenelle de pescado
+Quenelle natural
+Confit de pato
+Foie gras
+Galantina
+Rollo de cerdo con pistachos
+Jamón en costra
+Cabeza de jabalí (queso de cabeza)
+Morro de vaca
+Andouille (embutido de tripas)
+Andouille de Guéméné
+Andouille de Vire
+Andouillette (salchicha de tripas)
+Andouillette de Troyes
+Morcilla
+Boudin (morcilla)
+Morcilla antillana
+Boudin blanco (salchicha blanca)
+Boudin blanco trufado
+Taquitos de beicon naturales
+Panceta de cerdo en salazón
+Cecina italiana (bresaola)
+Corned beef
+Oreja de cerdo semisalada
+Pata de cerdo semisalada
+Panceta de cerdo semisalada
+Taquitos de beicon ahumado
+Taquitos de beicon
+Carne seca de los Grisones
+Picada de ave
+Asado de ave en salazón
+Pavé a la pimienta (embutido)
+Chorizo
+Chorizo superior
+Salami
+Salami puro cerdo
+Salami tipo danés
+Salchichón cocido con ajo
+Salchichón cocido puro cerdo
+Salchichón cocido en brioche
+Cervelas
+Cervelas de Obernai
+Cervelas con ajo
+Mortadela
+Mortadela con pistachos puro cerdo
+Salchichón de caballo tipo cervelas
+Lonchas finas vegetales
+Especialidad vegetal tipo paté
+Salchicha vegetal de tofu (apta para veganos)
+Quenelle de tofu (no apta para veganos)
+Salchicha vegetal de trigo o seitán
+Picada a base de vacuno y soja
+Salchicha de ave tipo frankfurt (con soja)
+=Mahi-mahi
+Lampuga (mahi-mahi)
+Salmón
+Bacalao fresco
+Solla
+Eglefino
+Arenque
+Carbonero
+Mendo limón
+Caballa
+Merlán
+Bacalao salado
+Mújol
+Raya
+Pintarroja
+Atún
+Lenguado
+Rape
+Pez espada
+Rodaballo
+Merluza
+Sardina
+Pargo (huachinango)
+Cabracho
+Abadejo
+Chopa (dorada gris)
+Maruca
+Fletán negro
+Trucha asalmonada
+Anguila
+Lucio
+Carpa
+Perca
+Trucha
+Trucha común
+Trucha arcoíris
+Panga
+Lubina
+Dorada
+Lubina rayada
+Abadejo de Alaska
+Fletán del Atlántico
+Limanda
+Atún de aleta amarilla (rabil)
+Atún listado
+Atún rojo
+Perro del norte
+Bonito del norte (atún blanco)
+Boquerón (anchoa)
+Eperlano
+Gallo
+Salmonete de roca
+Trucha marina
+Chopa (dorada gris)
+Boga
+Bonito del Atlántico
+Estornino (caballa del sur)
+Dentón
+Pez de San Pedro
+Rubio
+Corvallo
+Capelán
+Besugo (pagel)
+Salema
+Jurel
+Bacalao del Pacífico
+Congrio
+Granadero (de roca)
+Faneca
+Hígado de bacalao
+Pez sable
+Jurel tropical (caranga)
+Chicharro tropical
+Tiburón
+Aguja
+Lumpo
+Brema
+Salvelino (trucha alpina)
+Perro del norte moteado
+Espadín
+Corégono (lavareto)
+Mero
+Maruca azul
+Lenguado tropical
+Lubina (Mediterráneo)
+Rape rojo
+Gallineta nórdica
+Merluza azul (hoki)
+Merluza azul de Nueva Zelanda (hoki)
+Bejel (rubio)
+Salmón plateado del Pacífico (coho)
+Merluza del Cabo
+Jurel magro
+Jurel graso
+Arenque magro
+Arenque graso
+Pescaditos enteros para freír (pejerrey)
+Reloj anaranjado
+Salmonete
+Esturión europeo
+Tilapia
+Lota de río
+Lucioperca
+Perca del Nilo
+=Bigorneau
+Bígaro
+Vieira
+Quisquilla gris
+Gamba
+Bogavante
+Mejillón
+Bocina (caracol de mar)
+Langosta
+Cangrejo o buey de mar
+Almeja clam
+Cangrejo de río
+Camarón
+Berberecho
+Calamar
+Marisco
+Cigala
+Centollo
+Langostino blanco tropical (rosa)
+Langostino tropical (tigre)
+Langostino tropical (rosa)
+Pulpo
+Gambas
+Cangrejos de río
+Quisquillas grises
+Caracol
+Gamba salvaje
+Rana
+Ostra
+Mejillón común
+Sepia
+Mejillón del Mediterráneo
+Ostra cóncava
+Ostra plana
+Cangrejo
+Oreja de mar (abulón)
+Vieira americana
+Zamburiña o vieira del Perú
+Rillettes de cangrejo
+Rillettes de pescado
+Rillettes de salmón
+Rillettes de atún
+Rillettes de caballa
+Taramosalata
+Terrina de pescado
+Terrina de marisco (ej. vieiras)
+Buñuelo de gamba
+Mejillones
+Caracol en salsa de mantequilla y perejil
+Mejillones en salsa catalana o escabeche (tomate)
+Accra de pescado (buñuelo)
+Carpaccio de salmón marinado
+Salmón ahumado
+Arenque ahumado
+Huevas de lumpo
+Caviar
+Arenque marinado (rollmops)
+Pilchard (sardina)
+Nuggets o croquetas empanadas de pescado
+Pescado empanado
+Surimi
+Huevas de bacalao
+Haddock (eglefino ahumado)
+Huevas de trucha
+Atún en aceite de girasol
+Atún con tomate
+Huevas de salmón del Pacífico
+=Oeuf
+Huevo
+Huevo duro
+Huevo escalfado
+Huevo pasado por agua
+Huevos revueltos
+Huevo frito
+Huevo crudo
+Huevo de codorniz
+Huevo de pata
+Huevo de oca
+Huevo de pava
+Tortilla francesa
+Tortilla de queso
+Tortilla con taquitos de beicon
+Tortilla de champiñones
+Tortilla con cebollino
+Tortilla de patatas con cebolla
+Tortilla
+Leche de mezcla
+Leche entera
+Leche semidesnatada
+Leche 1
+Leche
+Leche desnatada
+Leche semidesnatada (o con algo menos de grasa)
+Leche de cabra
+Leche de yegua
+Leche de oveja
+Leche de búfala
+Leche en polvo
+Leche evaporada sin azúcares añadidos
+Leche condensada azucarada
+Leche fermentada para beber
+Leche fermentada o yogur para beber
+Leche fermentada tipo yogur con bífidus
+Leche fermentada tipo yogur con esteroles
+Yogur griego natural
+Yogur griego sobre base de fruta
+Yogur de leche de oveja
+Yogur de leche de cabra
+Yogur o leche fermentada
+Especialidad láctea rica en proteínas
+Leche fermentada para beber (suero de mantequilla)
+Yogur griego aromatizado
+Kéfir de leche
+Queso fresco batido
+Queso fresco tipo petit suisse
+Faisselle (queso fresco) con coulis de fruta
+Faisselle (queso fresco)
+Queso fresco batido y nata montada
+Queso fresco batido o especialidad láctea
+Mousse de queso fresco batido sobre base de fruta
+Natillas (crème dessert)
+Flan de huevo
+Cuajada aromatizada
+Leche gelificada aromatizada
+Copa con nata montada (chocolate, café, caramelo o vainilla)
+Crema horneada de huevo y leche
+Panna cotta
+Especialidad láctea o postre lácteo
+Pastel de sémola con pasas y caramelo
+Pastel de arroz con caramelo
+Batido (milkshake)
+Natillas de chocolate
+Mousse de chocolate (base láctea)
+Flan de caramelo (crème caramel)
+Crema de huevo (vasito de chocolate, vainilla, etc.)
+Arroz con leche de vainilla
+Crème brûlée (crema quemada)
+Natillas de vainilla
+Isla flotante (merengue con natillas)
+Sémola con leche
+Mousse con nata montada (chocolate, café, caramelo o vainilla)
+Natillas de café
+Natillas de caramelo
+Mousse de fruta
+Arroz con leche
+Mousse de chocolate o café
+Natillas de chocolate con bolitas de cereales de chocolate
+Tiramisú de café
+Tiramisú de fruta
+Mousse de crema de castañas
+Profiteroles (crema pastelera y salsa de chocolate)
+Mousse de chocolate tradicional
+Clafoutis de fruta
+Copa de fruta con nata montada
+Fondant de chocolate negro con crema inglesa
+Pastel de chocolate
+Torrija (pan perdido)
+Ponche de huevo (eggnog)
+Crema pastelera instantánea
+Postre de soja
+Postre vegetal sin soja (almendra, avena, cáñamo, coco, arroz)
+Postre vegetal sin soja (coco, arroz)
+Postre vegetal sin soja
+Mousse de chocolate vegetal
+=Mélange de fromages râpés
+Mezcla de quesos rallados (ej. para gratinar, pasta, pizza…)
+Queso
+Camembert
+Queso de pasta blanda y corteza enmohecida
+Camembert de leche cruda o termizada
+Camembert de leche pasteurizada
+Coulommiers
+Queso de pasta blanda en forma de cuadrado o ladrillo
+Brie
+Brie de Meaux
+Brie de Melun
+Carré de l'Est
+Chaource
+Maroilles
+Neufchâtel
+Queso de pasta blanda
+Queso de pasta blanda y corteza lavada
+Livarot
+Époisses
+Munster
+Langres
+Pont-l'Évêque
+Reblochon
+Saint-Marcellin
+Queso de pasta blanda y corteza mixta (lavada y enmohecida) coloreada
+Mont d'Or o vacherin (Francia o Suiza)
+Saint-Félicien
+Queso para tartiflette (pasta blanda y corteza mixta)
+Boulette d'Avesnes
+Queso de oveja corso de pasta blanda
+Queso de cabra láctico curado
+Sainte-Maure de Touraine (queso de cabra)
+Queso de cabra semicurado
+Queso de cabra en rulo
+Queso de cabra de pasta blanda y corteza natural
+Queso de cabra seco
+Queso de cabra de pasta blanda y corteza enmohecida (tipo camembert, cabécou)
+Queso de oveja de pasta blanda y corteza enmohecida
+Chabichou (queso de cabra)
+Pélardon (queso de cabra)
+Crottin de cabra
+Crottin de Chavignol (queso de cabra)
+Picodon (queso de cabra)
+Pouligny Saint-Pierre (queso de cabra)
+Sainte-Maure (queso de cabra)
+Selles-sur-Cher (queso de cabra)
+Chevrot (queso de cabra)
+Rocamadour (queso de cabra)
+Valençay (queso de cabra)
+Roquefort (queso de oveja)
+Fourme de Montbrison
+Queso azul de leche de vaca
+Queso azul de Auvernia
+Fourme d'Ambert
+Queso azul de Causses
+Gorgonzola
+Bleu de Gex (queso azul)
+Emmental de Saboya
+Queso de pasta prensada cocida
+Beaufort
+Cantal joven
+Comté
+Abondance
+Gruyère IGP Francia
+Gruyère
+Emmental
+Queso de pasta prensada cocida tipo emmental
+Ossau-Iraty (queso de oveja)
+Parmesano
+Fontina
+Pecorino (queso de oveja)
+Grana Padano
+Queso de pasta prensada sin cocer tipo maasdam
+Provolone
+Queso de pasta prensada sin cocer
+Cantal semicurado
+Cantal
+Salers
+Cheddar
+Edam
+Mimolette joven (menos de 6 meses)
+Gouda
+Mimolette semicurado (mín. 6 meses)
+Mimolette curado (mín. 12 meses)
+Mimolette
+Mimolette extracurado (mín. 18 meses)
+Morbier
+Queso de oveja de los Pirineos de pasta prensada sin cocer
+Saint-Nectaire
+Raclette (queso)
+Saint-Paulin (queso de pasta prensada sin cocer)
+Tomme de vaca
+Tomme
+Asiago
+Tome des Bauges
+Tête de Moine
+Raclette (queso) ahumado
+Gouda con comino
+Tomme de Saboya
+Tomme de los Pirineos
+Raclette de Saboya (queso)
+Queso de pasta prensada semicocida
+Queso de cabra de pasta prensada sin cocer
+Queso fundido en lonchas
+Especialidad de queso fundido aromatizado en cubitos para aperitivo
+Queso fundido en porciones (triángulo)
+Queso fundido
