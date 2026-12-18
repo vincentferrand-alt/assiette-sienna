@@ -73,7 +73,11 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .hero svg text{font-family:Gabarito,sans-serif}
 .hero.col{flex-direction:column;gap:12px}.hero.col .nb{flex:none;text-align:center}
 .t{animation:tourne .22s ease-out}@keyframes tourne{from{transform:scaleX(0)}}
-.blk.new{animation:pose .28s ease-out}@keyframes pose{from{transform:translateY(-26px);opacity:0}}
+.sw{position:relative;flex:none;width:100%;border-radius:var(--r);overflow:hidden;--dx:0px}.st-adulte .sw{border-radius:0}
+.sw .blk{transform:translateX(var(--dx));transition:transform .2s ease-out;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.sw .del{position:absolute;top:0;bottom:0;right:0;width:112px;border-radius:var(--r);background:#c8202f;color:#fff;font-size:16px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px;transform:translateX(calc(118px + var(--dx)));transition:transform .2s ease-out,visibility 0s .2s;visibility:hidden}
+.st-adulte .sw .del{border-radius:8px}.sw.vu .del{visibility:visible;transition:transform .2s ease-out}.sw.tire .blk,.sw.tire .del{transition:none}.gros .sw .del{font-size:18px}
+.sw.new{animation:pose .28s ease-out}@keyframes pose{from{transform:translateY(-26px);opacity:0}}
 .mid{flex:none;min-height:0;display:flex;flex-direction:column;margin:8px 0}
 .plus{display:none;flex:none;background:#fff;color:#0c1238;border-radius:14px;padding:10px 14px;font-size:16px;font-weight:700;margin-bottom:6px;align-items:center;gap:10px;box-shadow:inset 0 0 0 3px #e8602c}
 .plus.on{display:flex}
@@ -372,7 +376,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 /* écrans bas : petits téléphones, téléphone couché */
 @media (max-height:700px){body:not(.gros) .winfo .i,body:not(.gros) .numbtn i{display:none}body:not(.gros) .seg button{padding:7px}body:not(.gros) .fine button{min-height:40px}body:not(.gros) .acts .btn{min-height:54px}body:not(.gros) .btn{margin-bottom:7px}}
 @media (max-height:480px){#v-label{overflow-y:auto}.top{margin-bottom:4px;min-height:44px}.ib{width:44px;height:44px}.view{padding-top:max(8px,env(safe-area-inset-top));padding-bottom:max(8px,env(safe-area-inset-bottom))}.under{margin-top:4px;font-size:13px}.st-adulte .acts #p-add{width:54px;height:54px}.st-adulte .acts{padding-top:4px}.pkbar{padding:6px 14px}}
-@media (prefers-reduced-motion:reduce){.t,.blk.new{animation:none}}
+@media (prefers-reduced-motion:reduce){.t,.sw.new{animation:none}.sw .blk,.sw .del,.sw.vu .del{transition:none}}
 </style>
 </head>
 <body>
@@ -897,10 +901,10 @@ function renderPlate(){
     L.innerHTML=`<div class="empty">${T('L\'assiette est vide.<br>Appuie sur « {n} » !',{n:lab()[0]})}</div>`;nbAvant=0;if(PH.has('plate'))phDel('plate').then(phPlate);
   }else{
     const neuf=nbAvant>=0&&n>nbAvant,zm=gros?88:style==='ado'?72:62;nbAvant=n;
-    L.innerHTML=(hint?`<div class="phint">${T('Touche un aliment pour le changer ou l\'enlever.')}</div>`:'')+plate.map((p,i)=>{
+    L.innerHTML=(hint?`<div class="phint">${T('Touche pour changer, glisse à gauche pour enlever.')}</div>`:'')+plate.map((p,i)=>{
       const h=Math.round(hs[i]),z=Math.round(Math.min(h-8,zm)),d=style==='enfant'?`<span style="width:${z}px;height:${z}px">${pic(p.e,Math.round(z*.72))}</span>`:pic(p.e,z);
       const det=dos&&style==='adulte'?nvItem(p):qtxt(p);
-      return `<button class="blk${h>=(gros?76:64)?' hi':h<42?' lo':''}${neuf&&i===n-1?' new':''}" style="height:${h}px;--f:${colOf(p)}" onclick="editItem(${i})"><span class="im">${d}</span><span class="tx"><span class="nm"><b>${p.al?'⚠️ ':''}${esc(fN(p))}</b><small>${esc(det)}</small></span><span class="c">${fr(p.g*p.c/100)} g</span></span></button>`}).reverse().join('');
+      return `<div class="sw${neuf&&i===n-1?' new':''}"><button class="blk${h>=(gros?76:64)?' hi':h<42?' lo':''}" style="height:${h}px;--f:${colOf(p)}" onclick="editItem(${i})"><span class="im">${d}</span><span class="tx"><span class="nm"><b>${p.al?'⚠️ ':''}${esc(fN(p))}</b><small>${esc(det)}</small></span><span class="c">${fr(p.g*p.c/100)} g</span></span></button><button class="del" aria-label="${esc(T('Enlever {n} ?',{n:fN(p)}))}" data-i="${i}" onclick="enleve(${i});renderPlate()">${ico('trash',20,2.4)}${T('Enlever')}</button></div>`}).reverse().join('');
   }
   const pile=n?[...L.children].reduce((a,e)=>a+e.offsetHeight+gap,0)+1:gros?150:110;
   const haut=deux?0:n>5?Math.min(pile,H+hint+gap):pile;
@@ -920,6 +924,32 @@ function renderPlate(){
 }
 function finPile(){const L=$('list');L.classList.toggle('more',L.scrollHeight-L.clientHeight-L.scrollTop>6)}
 $('list').addEventListener('scroll',finPile,{passive:true});
+/* Glisser un aliment vers la gauche découvre « Enlever » à droite. Rien n'est effacé sans appuyer dessus. */
+const SWW=118;let SW=null,swT=0;
+function swPose(e,d){e.style.setProperty('--dx',d+'px');e.classList.toggle('vu',d<0)}
+function swFerme(sauf){let n=0;document.querySelectorAll('#list .sw.vu').forEach(e=>{if(e!==sauf){swPose(e,0);n++}});return n>0}
+/* Les appuis sont lus au relevé du doigt : juste après un glissement, Chrome avale parfois le premier « click ». */
+document.addEventListener('pointerdown',ev=>{if(!ev.target.closest('#list'))swFerme()},true);
+(L=>{
+  L.addEventListener('pointerdown',ev=>{
+    SW=null;if(ev.button>0||!ev.isPrimary)return;const e=ev.target.closest('.sw'),autre=swFerme(e);if(!e)return;
+    SW={e,del:ev.target.closest('.del'),autre,x:ev.clientX,y:ev.clientY,b:e.classList.contains('vu')?-SWW:0,d:0,on:false};
+  });
+  L.addEventListener('pointermove',ev=>{
+    if(!SW||!ev.isPrimary)return;const x=ev.clientX-SW.x,y=ev.clientY-SW.y;
+    if(!SW.on){if(Math.abs(y)>10&&Math.abs(y)>=Math.abs(x)){SW=null;return}if(Math.abs(x)<10)return;SW.on=true;SW.x+=x<0?-10:10;SW.e.classList.add('tire');try{L.setPointerCapture(ev.pointerId)}catch(e){}return}
+    SW.d=Math.max(-SWW-14,Math.min(0,SW.b+x));swPose(SW.e,SW.d);
+  });
+  const fin=ev=>{
+    if(!SW||!ev.isPrimary)return;const s=SW,ok=ev.type==='pointerup';SW=null;
+    if(s.on){swT=Date.now()+120;s.e.classList.remove('tire');swPose(s.e,ok&&s.d<(s.b?-SWW*.75:-40)?-SWW:0);return}
+    if(!ok||!s.b&&!s.autre)return;
+    swT=Date.now()+400; // le « click » qui suit ne doit pas ouvrir l'aliment qui se trouve dessous
+    if(s.del){enleve(+s.del.dataset.i);renderPlate()}else swFerme();
+  };
+  L.addEventListener('pointerup',fin);L.addEventListener('pointercancel',fin);
+  L.addEventListener('click',ev=>{if(Date.now()<swT){ev.stopPropagation();ev.preventDefault()}},true);
+})($('list'));
 /* « FROMAGE BLANC NATURE » (écrit ainsi dans Open Food Facts) devient « Fromage blanc nature » */
 function joli(n){return String(n).replace(/^[^(]+/,m=>m.replace(/[^\p{L}]/gu,'').length>4&&m===m.toUpperCase()?m.charAt(0)+m.slice(1).toLowerCase():m)}
 function nvItem(p){const s=nvSum([p]);return T('Prot.')+' '+s[0].txt+' · '+T('Fibres')+' '+s[1].txt+' · '+s[2].txt}
@@ -979,7 +1009,8 @@ function semaine(){
   return `<div class="sem">${pl.length?`<div class="m">${fr(Math.round(pl.reduce((s,x)=>s+x.t,0)/pl.length))}<small>g</small></div><p>${T('de glucides par jour en moyenne')}</p>`:''}${j.map(x=>`<div class="j"><span>${x.d.toLocaleDateString(LOC,{weekday:'short'})}</span><div>${fus(x.it)}</div><b>${x.n?fr(x.t)+' g':'—'}</b></div>`).join('')}</div>`;
 }
 
-function delItem(i){if(!plate[i])return;ask(T('Enlever {n} ?',{n:fN(plate[i])}),()=>{plate.splice(i,1);editIdx=-1;nbAvant=-1;savePlate();show('plate')})}
+function delItem(i){if(!plate[i])return;ask(T('Enlever {n} ?',{n:fN(plate[i])}),()=>{enleve(i);show('plate')})}
+function enleve(i){plate.splice(i,1);editIdx=-1;nbAvant=-1;savePlate()}
 function clearPlate(){if(!plate.length)return;ask(T('Vider l\'assiette sans l\'enregistrer ?'),()=>{plate=[];savePlate();renderPlate()})}
 function mealLabel(d){const h=d.getHours();return h<10?['🥐',T('Petit-déjeuner')]:h<15?['🍝',T('Déjeuner')]:h<18?['🍪',T('Goûter')]:['🌙',T('Dîner')]}
 function finishMeal(){
@@ -2475,7 +2506,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-19.7';
+const APP_VERSION='2026-12-19.8';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);
@@ -2591,7 +2622,7 @@ let RI=(history.state&&history.state.r)|0,RIGN=false;
 const iOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const accueil=()=>role==='suiveur'?'hist':'plate';
 function retGarde(){
-  if(RIGN||$('m-ask').dataset.quit)return;
+  if(RIGN||$('m-ask').dataset.quit||navigator.userActivation&&!navigator.userActivation.hasBeenActive)return;
   const n=document.querySelectorAll('.modal.on').length+(viewOn(accueil())?0:2)+2;
   try{while(RI<n)history.pushState({r:++RI},'')}catch(e){}
 }
@@ -2600,6 +2631,7 @@ const FERME={'m-key':()=>{closeM('m-key');resetPad()},'m-scan':()=>closeScan(),'
 function retour(){ // false = on est déjà à l'accueil
   const on=[...document.querySelectorAll('.modal.on')].filter(e=>e.id!=='m-role');
   if(on.length){const m=on.find(e=>e.id==='m-ask')||on.find(e=>e.id==='m-key')||on[on.length-1];(FERME[m.id]||(()=>closeM(m.id)))();return true}
+  if(viewOn('plate')&&swFerme())return true;
   if(viewOn(accueil()))return false;
   if(viewOn('plate'))openHist();else document.querySelector('.view.on .top button').click();
   return true;
@@ -2616,7 +2648,7 @@ window.addEventListener('popstate',e=>{
   if(n>=avant)return;
   if(retour())retGarde();else quitter();
 });
-['click','keyup'].forEach(t=>document.addEventListener(t,()=>setTimeout(()=>{if(!$('m-ask').classList.contains('on'))delete $('m-ask').dataset.quit;retGarde()},0),true));
+['click','pointerup','keyup'].forEach(t=>document.addEventListener(t,()=>setTimeout(()=>{if(!$('m-ask').classList.contains('on'))delete $('m-ask').dataset.quit;retGarde()},0),true));
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&$('m-ask').dataset.quit){closeM('m-ask');delete $('m-ask').dataset.quit}}); // rouverte après être sortie
 
 registerSW();

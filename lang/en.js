@@ -388,7 +388,7 @@ L.T={
 "Suivi":"Follow",
 "Terminer":"Finish",
 "Tes aliments s'empilent : plus un bloc est haut, plus il a de glucides. À la fin du repas, appuie sur « {n} » pour le garder dans l'historique.":"Your foods stack up: the taller a block, the more carbs it has. At the end of the meal, tap “{n}” to keep it in the history.",
-"Touche un aliment pour le changer ou l'enlever.":"Tap a food to change or remove it.",
+"Touche pour changer, glisse à gauche pour enlever.":"Tap to change, swipe left to remove.",
 "Tourne le bord de l'assiette, ou touche le grand chiffre pour écrire le poids de la balance.":"Turn the edge of the plate, or tap the big number to type the weight from the scales.",
 "Tu pourras changer dans les réglages.":"You can change it later in Settings.",
 "Un doute ? Regarde l'étiquette ou demande à un adulte.":"Not sure? Check the label or ask an adult.",

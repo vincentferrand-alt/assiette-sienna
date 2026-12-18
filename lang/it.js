@@ -388,7 +388,7 @@ L.T={
 "Suivi":"Segui",
 "Terminer":"Termina",
 "Tes aliments s'empilent : plus un bloc est haut, plus il a de glucides. À la fin du repas, appuie sur « {n} » pour le garder dans l'historique.":"I tuoi alimenti si impilano: più un blocco è alto, più carboidrati ha. Alla fine del pasto, tocca “{n}” per conservarlo nella cronologia.",
-"Touche un aliment pour le changer ou l'enlever.":"Tocca un alimento per cambiarlo o toglierlo.",
+"Touche pour changer, glisse à gauche pour enlever.":"Tocca per cambiare, scorri a sinistra per togliere.",
 "Tourne le bord de l'assiette, ou touche le grand chiffre pour écrire le poids de la balance.":"Gira il bordo del piatto, oppure tocca il numero grande per scrivere il peso della bilancia.",
 "Tu pourras changer dans les réglages.":"Potrai cambiarlo nelle impostazioni.",
 "Un doute ? Regarde l'étiquette ou demande à un adulte.":"Un dubbio? Guarda l'etichetta o chiedi a un adulto.",
