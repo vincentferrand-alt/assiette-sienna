@@ -1,4 +1,4 @@
-name: Bases de produits des autres pays (copie de test)
+name: Bases de produits des autres pays
 
 # Fabrique les fichiers de produits Royaume-Uni + Irlande, Italie et Espagne sur la branche play-store.
 # Ne publie PAS le site : l'appli en ligne (branche main) n'est pas touchée.
