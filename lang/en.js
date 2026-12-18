@@ -207,7 +207,7 @@ L.T={
 "Quand tu connais déjà les glucides (ex : 50 g de pain = 25 g de glucides).":"When you already know the carbs (e.g. 50 g of bread = 25 g of carbs).",
 "🔄 Petit souci de synchro, je relance…":"🔄 Small sync problem, restarting…",
 "🐞 Dernières erreurs":"🐞 Latest errors",
-"Effacer":"Clear",
+"Effacer":"Delete",
 "Compteur enfant":"Child",
 "Note ses repas. Réglages protégés par le code parent.":"Records their meals. Settings protected by the parent code.",
 "Compteur adulte":"Adult",
@@ -465,7 +465,12 @@ L.T={
 "Quitter l'application ?":"Leave the app?",
 "Refais le geste de retour pour quitter.":"Go back again to leave.",
 "Ton assiette est gardée.":"Your plate is saved.",
-"Rester":"Stay"
+"Rester":"Stay",
+"Viande, œufs et autres":"Meat, eggs and other",
+"{n} : enlevé":"{n}: removed",
+"Assiette vidée":"Plate cleared",
+"Repas effacé":"Meal deleted",
+"{n} : effacé":"{n}: deleted"
 };
 /* Unités (toujours enregistrées en français) */
 L.U={"portion":"portion","unité":"unit","pomme":"apple","banane":"banana","orange":"orange","clémentine":"clementine","fraise":"strawberry","grain":"grape","poire":"pear","pêche":"peach","nectarine":"nectarine","kiwi":"kiwi","cerise":"cherry","abricot":"apricot","prune":"plum","tranche":"slice","tronçon 10 cm":"10 cm piece","biscotte":"rusk","croissant":"croissant","pain au chocolat":"chocolate croissant","crêpe":"pancake","crepe":"pancake","gaufre":"waffle","galette":"piece","pain":"bun","pot":"pot","carré":"square","barre":"bar","part":"slice","donut":"doughnut","cuillère à café":"teaspoon","cuillère à soupe":"tablespoon","bonbon":"sweet","morceau":"piece","verre":"glass","canette":"can","brique":"carton","tasse":"cup","croque":"toastie","pièce":"piece","bouteille":"bottle","paquet":"packet","boîte":"box","boite":"box","sachet":"bag","boule":"ball","gâteau":"cake","bâtonnet":"stick","gourde":"pouch","saucisse":"sausage","rouleau":"roll","œuf":"egg","bol":"bowl","gaufrette":"wafer","tablette":"bar","bloc":"block","yaourt":"yoghurt","barquette":"tray","assiette":"plate","glace":"ice cream","plat":"dish","cornet":"cone","tartelette":"small tart","chips":"crisp"};
