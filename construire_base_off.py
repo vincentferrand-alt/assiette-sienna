@@ -8,7 +8,8 @@ Source : export officiel d'Open Food Facts (CSV, séparateur tabulation, ~0,9 Go
 Licence des données : Open Database License (ODbL) — source à citer : Open Food Facts.
 
 On ne garde QUE : code-barres, nom, marque, glucides pour 100 g, poids d'une unité
-(calculé à partir de la portion indiquée sur le paquet), nom de l'unité, type d'aliment.
+(calculé à partir de la portion indiquée sur le paquet), nom de l'unité, type d'aliment,
+et, s'ils sont connus, protéines, fibres et énergie (kcal) pour 100 g.
 Seulement les produits vendus en France, avec un nom et des glucides renseignés.
 
 Utilisation :
@@ -39,6 +40,14 @@ def f(x):
         return v if v == v else None  # écarte NaN
     except (TypeError, ValueError):
         return None
+
+
+def nutri(champs, i, maxi, dec):
+    """Valeur pour 100 g si elle est connue et plausible, sinon None (affichée « — » dans l'appli, jamais 0)."""
+    v = f(champs[i]) if i is not None else None
+    if v is None or v < 0 or v > maxi:
+        return None
+    return round(v, dec) if dec else int(round(v))
 
 
 def singulier(w):
@@ -106,6 +115,7 @@ def main():
     i_marque = opt("brands")
     for c in cibles:
         c["i_nom"] = opt("product_name_" + c["lang"])
+    i_prot, i_fib, i_kcal, i_kj = opt("proteins_100g"), opt("fiber_100g"), opt("energy-kcal_100g"), opt("energy_100g")
     i_taille, i_qte = opt("serving_size"), opt("serving_quantity")
     i_scans, i_compl, i_type = opt("unique_scans_n"), opt("completeness"), opt("pnns_groups_2")
     i_pop = opt("popularity_tags")
@@ -176,10 +186,15 @@ def main():
             scans = sum(1 for t in tags if "scans" in t) + 2 * sum(1 for t in tags if "-fr-" in t and "scans" in t)
         compl = f(champs[i_compl]) if i_compl is not None else None
         score = ((scans or 0), (compl or 0))
+        kcal = nutri(champs, i_kcal, 900, 0)
+        if kcal is None and i_kj is not None:
+            kj = nutri(champs, i_kj, 3800, 1)
+            kcal = None if kj is None else int(round(kj / 4.184))
+        nut = (nutri(champs, i_prot, 100, 1), nutri(champs, i_fib, 100, 1), kcal)
         seq += 1
         for c, nom in noms:
             c["vus"] += 1
-            item = (score, seq, (code, nom[:90], marque[:40], round(glu, 1), per, lab, typ))
+            item = (score, seq, (code, nom[:90], marque[:40], round(glu, 1), per, lab, typ, nut))
             if len(c["tas"]) < a.max:
                 heapq.heappush(c["tas"], item)
             elif item > c["tas"][0]:
@@ -191,7 +206,7 @@ def main():
         produits = [r for _, _, r in sorted(cible["tas"], reverse=True)]
         types = sorted({r[6] for r in produits if r[6] and r[6].lower() != "unknown"})
         idx = {t: i for i, t in enumerate(types)}
-        p = [[r[0], r[1], r[2], r[3], r[4], r[5], idx.get(r[6], -1)] for r in produits]
+        p = [[r[0], r[1], r[2], r[3], r[4], r[5], idx.get(r[6], -1)] + (list(r[7]) if any(x is not None for x in r[7]) else []) for r in produits]
         gardes = {r[0] for r in p}
         for c in (CONTROLE if "en:france" in cible["pays"] else ()):
             if c in gardes:
@@ -206,7 +221,7 @@ def main():
             "v": 2,
             "date": datetime.date.today().isoformat(),
             "source": "Open Food Facts — Open Database License (ODbL)",
-            "champs": ["code", "nom", "marque", "glucides_100g", "poids_unite_g", "unite", "type"],
+            "champs": ["code", "nom", "marque", "glucides_100g", "poids_unite_g", "unite", "type", "proteines_100g", "fibres_100g", "kcal_100g"],
             "cats": types,
             "rapport": rapport,
             "p": p,

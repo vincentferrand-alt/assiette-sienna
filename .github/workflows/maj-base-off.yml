@@ -28,15 +28,17 @@ jobs:
           python-version: "3.12"
 
       - name: Construire produits-off.json depuis l'export officiel Open Food Facts
-        if: github.event_name != 'push' || hashFiles('produits-off.json') == ''
-        run: python construire_base_off.py --out produits-off.json
+        if: github.event_name != 'push' || hashFiles('produits-off.json') == '' || contains(github.event.head_commit.message, '[bases]')
+        run: |
+          python construire_base_off.py --out produits-off.json
+          python construire_base_off.py --max 100000 --pays en:united-kingdom+en:ireland --langue en --out produits-off-gb.json --aussi en:italy it produits-off-it.json --aussi en:spain es produits-off-es.json
 
       - name: Garder le fichier dans le dépôt
-        if: github.event_name != 'push' || hashFiles('produits-off.json') == ''
+        if: github.event_name != 'push' || hashFiles('produits-off.json') == '' || contains(github.event.head_commit.message, '[bases]')
         run: |
           git config user.name "maj-base-off"
           git config user.email "maj-base-off@users.noreply.github.com"
-          git add produits-off.json
+          git add produits-off*.json
           git diff --cached --quiet || git commit -m "Mise à jour de la base Open Food Facts"
           git push
 
@@ -46,7 +48,8 @@ jobs:
           for f in index.html sw.js manifest.webmanifest icon-192.png icon-512.png produits-off*.json; do
             if [ -f "$f" ]; then cp "$f" _site/; fi
           done
-          cp -r lang _site/
+          cp valeurs.js _site/
+          cp -r lang fonts _site/
 
       - uses: actions/upload-pages-artifact@v3
         with:
