@@ -338,6 +338,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .lay2 #v-pick.on{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto auto minmax(0,1fr) auto;column-gap:12px}
 .lay2 #v-pick>*{grid-column:1/3}.lay2 #v-pick>.find{grid-column:1;grid-row:3}.lay2 #v-pick>.tools{grid-column:2;grid-row:3}.lay2 #v-pick>.top{grid-row:1}.lay2 #v-pick>.remote{grid-row:2}.lay2 #v-pick>.cats{grid-row:4}.lay2 #v-pick>.grid{grid-row:5}.lay2 #v-pick>.pkbar{grid-row:6}
 .lay2 .tool{min-height:54px}
+.lay2 #v-label{overflow-y:auto}.lay2 #v-label .emojis{min-height:62px}
 /* écrans bas : petits téléphones, téléphone couché */
 @media (max-height:700px){body:not(.gros) .winfo,body:not(.gros) .numbtn i{display:none}body:not(.gros) .seg button{padding:7px}body:not(.gros) .fine button{min-height:40px}body:not(.gros) .acts .btn{min-height:54px}body:not(.gros) .btn{margin-bottom:7px}}
 @media (max-height:480px){#v-label{overflow-y:auto}.top{margin-bottom:4px;min-height:44px}.ib{width:44px;height:44px}.view{padding-top:max(8px,env(safe-area-inset-top));padding-bottom:max(8px,env(safe-area-inset-bottom))}.under{margin-top:4px;font-size:13px}.st-adulte .acts #p-add{width:54px;height:54px}.st-adulte .acts{padding-top:4px}.pkbar{padding:6px 14px}}
@@ -2127,7 +2128,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-19.2';
+const APP_VERSION='2026-12-19.3';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);
