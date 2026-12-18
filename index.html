@@ -50,7 +50,7 @@ input{font-family:inherit;color:inherit}
 button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 svg{display:block;flex:none}
 #app{max-width:760px;margin:0 auto;height:100vh;height:100dvh;display:flex;flex-direction:column}
-.view{display:none;flex:1;min-height:0;flex-direction:column;padding:max(12px,env(safe-area-inset-top)) 16px max(12px,env(safe-area-inset-bottom));overflow:hidden}
+.view{display:none;flex:1;min-height:0;flex-direction:column;padding:max(12px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));overflow:hidden}
 .view.on{display:flex}
 .scroll{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:none}
 .scroll::-webkit-scrollbar{display:none}
@@ -63,7 +63,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .back{width:auto;background:var(--sec);color:var(--sect);height:48px;border-radius:24px;padding:0 18px 0 12px;font-size:17px;font-weight:700;display:flex;align-items:center;gap:4px;white-space:nowrap;flex:none}
 /* ---------- ACCUEIL ---------- */
 .home{flex:1;min-height:0;display:flex;flex-direction:column}
-.hero{flex:none;position:relative;display:flex;justify-content:center;align-items:center}
+.hero{flex:1 1 0;min-height:0;min-width:0;position:relative;display:flex;justify-content:center;align-items:center}
 .hero .pl{position:relative}
 .hero .ib{position:absolute;right:-22px;bottom:2px;background:#fff;color:var(--blk);box-shadow:0 2px 8px rgba(0,0,0,.18)}
 .st-adulte .hero .ib{background:var(--sec);color:var(--sect);box-shadow:none;right:-34px}
@@ -71,10 +71,10 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .hero .nb small{display:block;font-size:clamp(13px,4vw,16px);font-weight:700;color:var(--on);letter-spacing:0;margin-top:7px}
 .st-ado .hero.face{justify-content:space-between;gap:8px}.st-ado .hero.face .pl{margin-right:22px}.st-ado .blk .im{width:72px}
 .hero svg text{font-family:Gabarito,sans-serif}
-.hero.col{flex-direction:column;gap:22px}.hero.col .nb{flex:none;text-align:center}
+.hero.col{flex-direction:column;gap:12px}.hero.col .nb{flex:none;text-align:center}
 .t{animation:tourne .22s ease-out}@keyframes tourne{from{transform:scaleX(0)}}
 .blk.new{animation:pose .28s ease-out}@keyframes pose{from{transform:translateY(-26px);opacity:0}}
-.mid{flex:1;min-height:0;display:flex;flex-direction:column;margin:8px 0}
+.mid{flex:none;min-height:0;display:flex;flex-direction:column;margin:8px 0}
 .plus{display:none;flex:none;background:#fff;color:#0c1238;border-radius:14px;padding:10px 14px;font-size:16px;font-weight:700;margin-bottom:6px;align-items:center;gap:10px;box-shadow:inset 0 0 0 3px #e8602c}
 .plus.on{display:flex}
 .list{display:flex;flex-direction:column;gap:5px}
@@ -84,8 +84,8 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .blk .im{width:66px;display:flex;justify-content:center;flex:none}
 .st-enfant .blk .im span{background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .blk .nm{flex:1;min-width:0}
-.blk .nm b{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;font-size:18px;font-weight:700;line-height:1.15;word-break:break-word}
-.blk.hi .nm b{-webkit-line-clamp:2}
+.blk .nm b{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;font-size:18px;font-weight:700;line-height:1.2}
+.blk.hi .nm b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;white-space:normal;word-break:break-word}
 .blk .nm small{display:block;font-size:14px;font-weight:600;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .blk .c{font-size:22px;font-weight:800;white-space:nowrap}.blk.hi .c{font-size:26px}
 .st-ado .blk .c{font-family:Unbounded,Gabarito,sans-serif;font-size:17px}.st-ado .blk.hi .c{font-size:21px}
@@ -296,18 +296,51 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .gdots i{width:10px;height:10px;border-radius:50%;background:var(--line)}.gdots i.on{background:var(--acc)}
 #toast{display:none;position:fixed;left:50%;top:max(10px,env(safe-area-inset-top));transform:translateX(-50%);background:#0c1238;color:#fff;border-radius:16px;padding:10px 16px;font-size:15px;font-weight:600;z-index:30;max-width:92vw;text-align:center;box-shadow:0 0 0 1.5px #7d8be0}
 #upd-bar{position:fixed;left:50%;bottom:max(10px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:30;background:#fff;color:#0c1238;border-radius:18px;padding:12px 18px;font-size:16px;font-weight:800;box-shadow:0 0 0 3px #ffc21a,0 6px 20px rgba(0,0,0,.35);white-space:nowrap}
-/* ---------- GRANDS ÉCRANS : iPad, téléphone pliant ouvert, ordinateur ---------- */
-@media (min-width:640px){
- #app{max-width:1040px}
- .view{padding-left:24px;padding-right:24px}
- .home{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:1fr auto auto;column-gap:28px}
- .hero{grid-column:1;grid-row:1}.mid{grid-column:2;grid-row:1/4;margin:0}.acts{grid-column:1;grid-row:2}.under span{text-wrap:balance}.under{grid-column:1;grid-row:3}
- #v-weight,#v-label{max-width:560px;width:100%;margin:0 auto}
- .grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}.st-ado .grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
- #h-list{max-width:640px;width:100%;margin:0 auto}
-}
-@media (max-height:700px){.winfo,.numbtn i{display:none}.seg button{padding:7px}.fine button{min-height:40px}.acts .btn{min-height:54px}.btn{margin-bottom:7px}}
-@media (max-height:480px){#v-weight,#v-label{overflow-y:auto}#v-weight .wz{flex:none;height:250px}}
+/* ---------- GRANDS ÉCRANS ET ÉCRANS LARGES ----------
+ Les classes « gros » et « lay2 » sont posées par layout() selon la place, jamais selon le modèle. */
+#app{max-width:820px}
+.lay2 #app{max-width:1180px}
+.gros .view{padding-left:max(28px,env(safe-area-inset-left));padding-right:max(28px,env(safe-area-inset-right));padding-top:max(18px,env(safe-area-inset-top));padding-bottom:max(18px,env(safe-area-inset-bottom))}
+.gros h1{font-size:30px}.gros.st-ado h1{font-size:25px}
+.gros .ib{width:56px;height:56px;border-radius:28px}.gros .ib svg{width:28px;height:28px}
+.gros .list{gap:7px}.gros.st-adulte .list{gap:4px}
+.gros .blk{gap:16px;padding-right:22px;padding-left:12px}.gros .blk .im{width:92px}
+.gros .blk .nm b{font-size:22px}.gros .blk .nm small{font-size:17px}.gros .blk .c{font-size:28px}.gros .blk.hi .c{font-size:34px}
+.gros.st-ado .blk .c{font-size:22px}.gros.st-ado .blk.hi .c{font-size:28px}
+.gros.st-adulte .blk{padding:0}.gros.st-adulte .blk .im{width:68px}.gros.st-adulte .blk .nm b{font-size:21px}.gros.st-adulte .blk .c{font-size:25px}
+.gros .blk.lo .nm b{font-size:18px}.gros .blk.lo .nm small{font-size:15px}.gros .blk.lo .c{font-size:21px}
+.gros .phint{font-size:17px;padding:4px 12px 8px}.gros .empty{font-size:23px}.gros .plus{font-size:19px;padding:13px 18px}
+.gros .hero .nb small{font-size:20px}
+.gros .acts{gap:14px}.gros .acts .btn{min-height:74px;font-size:25px}
+.gros.st-adulte .acts .btn{font-size:18px;min-height:66px}.gros.st-adulte .acts #p-add{width:78px;height:78px}
+.gros .under,.gros .lnk{font-size:16px}
+.gros .search{font-size:20px;padding:16px 22px}.gros .scanb{width:62px;height:62px}.gros .tool{min-height:54px;font-size:18px}.gros .cat{min-height:50px;font-size:18px;padding:0 20px}
+.gros .grid{grid-template-columns:repeat(auto-fill,minmax(134px,1fr));gap:22px 12px}.gros .card{font-size:19px}.gros .card small{font-size:16px}
+.gros .card .e{width:122px;height:122px;border-width:10px}.gros .card .e svg{width:72px;height:72px}
+.gros.st-ado .grid{grid-template-columns:repeat(auto-fill,minmax(188px,1fr));gap:10px}.gros.st-ado .card{min-height:158px;padding:14px 16px;font-size:20px}.gros.st-ado .card .e{width:auto;height:auto;border:0}
+.gros.st-adulte .card{min-height:74px;font-size:20px}.gros.st-adulte .card .e{width:54px;height:54px;border-width:5px}.gros.st-adulte .card .e svg{width:32px;height:32px}.gros.st-adulte .card small{font-size:17px}
+.gros .pkbar{font-size:18px;padding:14px 20px}.gros .pkbar b{font-size:25px}
+#v-weight,#v-label{max-width:620px;width:100%;margin:0 auto}
+.gros .winfo{font-size:17px}.gros .warn{font-size:17px}.gros .seg button{font-size:20px;padding:14px}.gros .fine button{min-height:60px;font-size:24px}.gros .res{font-size:22px}.gros .numbtn i{font-size:16px}
+.gros .wheelbox{max-width:420px}.gros #w-ok{font-size:25px}
+.gros .box{max-width:540px;padding:28px 26px}.gros .box h2{font-size:27px}.gros .box p{font-size:18px}
+.gros .hrow{padding:16px}.gros .hrow .hl{font-size:20px}.gros .hrow .hl small{font-size:16px}.gros .hrow .ht{font-size:29px}.gros.st-ado .hrow .ht{font-size:22px}.gros .hdet div.l{font-size:18px}.gros .hrow .hem{max-width:340px}
+#h-list{max-width:760px;width:100%;margin:0 auto}
+/* plus large que haut : deux colonnes égales, l'espace entre les deux tombe sur la pliure */
+.lay2 .home{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto auto;column-gap:28px}
+.lay2 .hero{grid-column:1;grid-row:1}.lay2 .mid{grid-column:2;grid-row:1/4;margin:0}.lay2 .acts{grid-column:1;grid-row:2}.lay2 .under{grid-column:1;grid-row:3}
+.lay2 .list>:last-child{margin-bottom:auto}
+.lay2 #v-weight{max-width:none}
+.lay2 #v-weight.on{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) repeat(7,auto) minmax(0,1fr);column-gap:28px;overflow-y:auto}
+.lay2 #v-weight>*{grid-column:2}.lay2 #v-weight>.top,.lay2 #v-weight>.winfo{grid-column:1/3}.lay2 #v-weight>.top{grid-row:1}.lay2 #v-weight>.winfo{grid-row:2}
+.lay2 #v-weight>.wz{grid-column:1;grid-row:3/12;min-height:200px}
+.lay2 #v-weight>.warn{grid-row:4}.lay2 #v-weight>.seg{grid-row:5}.lay2 #v-weight>.numbtn{grid-row:6}.lay2 #v-weight>.uwbtn{grid-row:7}.lay2 #v-weight>.fine{grid-row:8}.lay2 #v-weight>.res{grid-row:9}.lay2 #v-weight>.wbot{grid-row:10}
+.lay2 #v-pick.on{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto auto minmax(0,1fr) auto;column-gap:12px}
+.lay2 #v-pick>*{grid-column:1/3}.lay2 #v-pick>.find{grid-column:1;grid-row:3}.lay2 #v-pick>.tools{grid-column:2;grid-row:3}.lay2 #v-pick>.top{grid-row:1}.lay2 #v-pick>.remote{grid-row:2}.lay2 #v-pick>.cats{grid-row:4}.lay2 #v-pick>.grid{grid-row:5}.lay2 #v-pick>.pkbar{grid-row:6}
+.lay2 .tool{min-height:54px}
+/* écrans bas : petits téléphones, téléphone couché */
+@media (max-height:700px){body:not(.gros) .winfo,body:not(.gros) .numbtn i{display:none}body:not(.gros) .seg button{padding:7px}body:not(.gros) .fine button{min-height:40px}body:not(.gros) .acts .btn{min-height:54px}body:not(.gros) .btn{margin-bottom:7px}}
+@media (max-height:480px){#v-label{overflow-y:auto}.top{margin-bottom:4px;min-height:44px}.ib{width:44px;height:44px}.view{padding-top:max(8px,env(safe-area-inset-top));padding-bottom:max(8px,env(safe-area-inset-bottom))}.under{margin-top:4px;font-size:13px}.st-adulte .acts #p-add{width:54px;height:54px}.st-adulte .acts{padding-top:4px}.pkbar{padding:6px 14px}}
 @media (prefers-reduced-motion:reduce){.t,.blk.new{animation:none}}
 </style>
 </head>
@@ -511,7 +544,7 @@ const nb=n=>n.toLocaleString(LOC);
 Q.forEach(x=>{x[4]=x[1];if(L.Q)x[1]=L.Q[x[0]]||x[1]}); // x[4] = nom français, gardé pour choisir l'icône
 C.forEach(f=>{if(L.C)f[2]=L.C[f[3]]||f[2]});
 const NOMS=new Map();C.forEach(f=>NOMS.set('c'+f[3],f[2]));Q.forEach(x=>NOMS.set('q'+x[0],x[1]));
-const fN=f=>f.k==='d'?T('Glucides directs'):f.k==='c0'?T('Viande / poisson / œuf'):NOMS.get(f.k)||f.n;
+const fN=f=>f.k==='d'?T('Glucides directs'):f.k==='c0'?T('Viande / poisson / œuf'):NOMS.get(f.k)||(String(f.k||'')[0]==='o'?joli(f.n):f.n);
 function trPage(){
   document.documentElement.lang=LANG;
   const prop=t=>t.replace(/\s+/g,' ').trim();
@@ -666,7 +699,7 @@ const nuit=()=>!!(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').
 function styleDefaut(){return role==='adulte'||role==='suiveur'?'adulte':'enfant'}
 function applyStyle(){
   const s=load('mp_style','');style=STYLES[s]?s:styleDefaut();
-  document.body.className='st-'+style;
+  document.body.className='st-'+style;layout();
   const n=NAPPES[NAP]||NAPPES.bleu;n.forEach((c,i)=>document.body.style.setProperty('--n'+(i+1),c));
   const bg=getComputedStyle(document.body).backgroundColor;document.documentElement.style.background=bg;
   document.querySelectorAll('meta[name="theme-color"]').forEach(m=>{m.content=bg});
@@ -754,9 +787,9 @@ function assLarg(hpx,wmax,acc){const h=HAUT[acc]||0,c=acc==='casque'?32:acc==='l
 
 /* ---------- LA PILE ----------
  Plus un bloc est haut, plus il a de glucides. Hauteur minimale pour rester lisible : c'est le chiffre qui compte. */
-function hauteurs(v,A,H,mn,gap){
+function hauteurs(v,k0,H,mn,gap){
   const av=H-gap*(v.length-1),som=a=>a.reduce((x,y)=>x+y,0);
-  let h=v.map(c=>Math.max(mn,c/A*H));
+  let h=v.map(c=>Math.max(mn,c*k0));
   if(som(h)<=av)return h;
   if(mn*v.length>=av)return v.map(()=>mn);
   const fix=new Set();let k=0;
@@ -768,34 +801,56 @@ function hauteurs(v,A,H,mn,gap){
 }
 let dos=false,nbAvant=-1;
 function flip(){dos=!dos;renderPlate()}
+/* ---------- MISE EN PAGE ----------
+ Aucun modèle de téléphone n'est codé : on regarde seulement la place disponible.
+ lay2 = écran plus large que haut : assiette à gauche, pile à droite (la pliure tombe entre les deux).
+ gros = écran d'au moins 600 points dans les deux sens (tablette, téléphone pliant ouvert) : tout est plus grand. */
+function layout(){
+  const w=innerWidth,h=innerHeight,b=document.body.classList;
+  b.toggle('lay2',w>=560&&w>h*1.08);b.toggle('gros',Math.min(w,h)>=600);
+}
 function renderPlate(){
-  const tot=plateTotal(plate),big=innerWidth>=640,trop=tot>SEUILS.a;
-  const home=$('v-plate').querySelector('.home').clientHeight||600,larg=big?Math.min(420,innerWidth*.42):innerWidth-32;
-  const acc=style==='adulte'?'rien':ACC[style]||'rien',face=style==='ado'&&!dos&&!big;
-  const hp=big?Math.min(home-190,430):Math.max(136,Math.min(home*(style==='ado'?(dos?.4:.21):plate.length>5&&home<640?.27:.37),300));
-  const w=assLarg(hp,face?larg*.42:larg-60,acc),bi=`<button class="ib" aria-label="${dos?T('Revenir au total'):T('Protéines, fibres et énergie')}" onclick="flip()">${dos?ico('back',24,2.6):ico('info',30,3.2)}</button>`;
+  const tot=plateTotal(plate),trop=tot>SEUILS.a,n=plate.length,B=document.body.classList,deux=B.contains('lay2'),gros=B.contains('gros');
+  const L=$('list'),home=$('v-plate').querySelector('.home'),mid=home.querySelector('.mid');
+  $('p-plus').classList.toggle('on',trop);if(trop)$('p-plus').innerHTML=ico('bell',22,2.4)+'<span>'+T('Plus que d\'habitude : tu vérifies ?')+'</span>';
+  $('p-done').disabled=!n;$('p-vide').style.display=n?'':'none';
+  // 1. la pile : chaque bloc garde sa proportion, entre une hauteur mini (lisible) et une hauteur maxi
+  const ch=home.clientHeight||600,cw=home.clientWidth||innerWidth-32,bas=home.querySelector('.acts').offsetHeight+home.querySelector('.under').offsetHeight+8;
+  const dispo=ch-bas-16,col=deux?(cw-28)/2:cw,plus=trop?$('p-plus').offsetHeight+6:0,hint=n&&n<3&&ch>420?(gros?42:cw<345?52:36):0,gap=style==='adulte'?4:gros?7:5;
+  let H=(deux?ch-6:dispo*(n>5?.64:n>3?.58:.52))-plus-hint;
+  const base=gros?62:50,mn=Math.max(36,Math.min(base,Math.floor((H-gap*(n-1))/Math.max(n,1)))),cap=deux?Math.max(mn,H*.5):gros?200:150;
+  const v=plate.map(p=>p.g*p.c/100),k0=Math.min(deux||gros?7:5,cap/Math.max(1,...v)),hs=n?hauteurs(v,k0,H,mn,gap):[];
+  if(!n){
+    L.innerHTML=`<div class="empty">${T('L\'assiette est vide.<br>Appuie sur « {n} » !',{n:lab()[0]})}</div>`;nbAvant=0;
+  }else{
+    const neuf=nbAvant>=0&&n>nbAvant,zm=gros?88:style==='ado'?72:62;nbAvant=n;
+    L.innerHTML=(hint?`<div class="phint">${T('Touche un aliment pour le changer ou l\'enlever.')}</div>`:'')+plate.map((p,i)=>{
+      const h=Math.round(hs[i]),z=Math.round(Math.min(h-8,zm)),d=style==='enfant'?`<span style="width:${z}px;height:${z}px">${pic(p.e,Math.round(z*.72))}</span>`:pic(p.e,z);
+      const det=dos&&style==='adulte'?nvItem(p):qtxt(p);
+      return `<button class="blk${h>=(gros?76:64)?' hi':h<42?' lo':''}${neuf&&i===n-1?' new':''}" style="height:${h}px;--f:${colOf(p)}" onclick="editItem(${i})"><span class="im">${d}</span><span class="tx"><span class="nm"><b>${p.al?'⚠️ ':''}${esc(fN(p))}</b><small>${esc(det)}</small></span><span class="c">${fr(p.g*p.c/100)} g</span></span></button>`}).reverse().join('');
+  }
+  const pile=n?[...L.children].reduce((a,e)=>a+e.offsetHeight+gap,0)+1:gros?150:110;
+  const haut=deux?0:n>5?Math.min(pile,H+hint+gap):pile;
+  mid.style.height=deux?'':Math.round(haut+plus)+'px';
+  // 2. l'assiette prend toute la place qui reste
+  const hh=Math.max(96,deux?dispo:dispo-haut-plus),ado=style==='ado'&&!dos,colonne=ado&&hh>=300,face=ado&&!colonne;
+  const t=fr(tot),em=t.replace(/\D/g,'').length*.8+(/\D/.test(t)?.36:0)+.1;
+  const fs=Math.round(Math.min(colonne?(gros?118:92):hh*.42,(face?col*.5:col*.9)/em,face?84:118));
+  const acc=style==='adulte'?'rien':ACC[style]||'rien',hA=colonne?hh-fs-(gros?62:50):hh-8;
+  const w=assLarg(hA,face?col*.40:Math.min(col-64,gros?520:360),acc);
+  const bi=`<button class="ib" aria-label="${dos?T('Revenir au total'):T('Protéines, fibres et énergie')}" onclick="flip()">${dos?ico('back',24,2.6):ico('info',30,3.2)}</button>`;
   const pl=`<div class="pl"><div class="${renderPlate.d!==dos?'t':''}" onclick="flip()">${assiette(plate,{w,full:SEUILS.a,dos,num:style!=='ado'&&!dos})}</div>${bi}</div>`;
   renderPlate.d=dos;
-  const t=fr(tot),nbz=big?76:t.length>4?44:t.length>3?56:t.length>2?64:80;
-  $('hero').className='hero'+(face?' face':'')+(big&&innerHeight>560?' col':'');
-  $('hero').innerHTML=style==='ado'&&!dos?`<div class="nb" style="font-size:min(${nbz}px,${big?9:nbz/3.9}vw)${big?';flex:none'+(innerHeight>560?'':';margin-right:26px'):''}">${t}<small>${T('g de glucides')}</small></div>${pl}`:pl;
-  $('p-plus').classList.toggle('on',trop);if(trop)$('p-plus').innerHTML=ico('bell',22,2.4)+'<span>'+T('Plus que d\'habitude : tu vérifies ?')+'</span>';
-  $('p-done').disabled=!plate.length;$('p-vide').style.display=plate.length?'':'none';
-  const L=$('list');
-  if(!plate.length){L.innerHTML=`<div class="empty">${T('L\'assiette est vide.<br>Appuie sur « {n} » !',{n:lab()[0]})}</div>`;nbAvant=0;finPile();return}
-  const gap=style==='adulte'?4:5,H=Math.max(150,L.clientHeight-(plate.length<3?34:0)),n=plate.length,tient=Math.floor((H-gap*(n-1))/n),mn=Math.max(36,Math.min(style==='adulte'?48:n>5?44:50,tient));
-  const hs=hauteurs(plate.map(p=>p.g*p.c/100),Math.max(SEUILS.a,1),H,mn,gap);
-  const neuf=nbAvant>=0&&plate.length>nbAvant;nbAvant=plate.length;
-  L.innerHTML=(plate.length<3?`<div class="phint">${T('Touche un aliment pour le changer ou l\'enlever.')}</div>`:'')+plate.map((p,i)=>{
-    const h=Math.round(hs[i]),z=Math.round(Math.min(h-8,style==='ado'?72:62)),d=style==='enfant'?`<span style="width:${z}px;height:${z}px">${pic(p.e,Math.round(z*.72))}</span>`:pic(p.e,z);
-    const det=dos&&style==='adulte'?nvItem(p):qtxt(p);
-    return `<button class="blk${h>=64?' hi':h<42?' lo':''}${neuf&&i===plate.length-1?' new':''}" style="height:${h}px;--f:${colOf(p)}" onclick="editItem(${i})"><span class="im">${d}</span><span class="tx"><span class="nm"><b>${p.al?'⚠️ ':''}${esc(fN(p))}</b><small>${esc(det)}</small></span><span class="c">${fr(p.g*p.c/100)} g</span></span></button>`}).reverse().join('');
+  $('hero').className='hero'+(face?' face':'')+(colonne?' col':'');
+  $('hero').innerHTML=ado?`<div class="nb" style="font-size:${fs}px">${t}<small>${T('g de glucides')}</small></div>${pl}`:pl;
   finPile();
 }
 function finPile(){const L=$('list');L.classList.toggle('more',L.scrollHeight-L.clientHeight-L.scrollTop>6)}
 $('list').addEventListener('scroll',finPile,{passive:true});
+/* « FROMAGE BLANC NATURE » (écrit ainsi dans Open Food Facts) devient « Fromage blanc nature » */
+function joli(n){return String(n).replace(/^[^(]+/,m=>m.replace(/[^\p{L}]/gu,'').length>4&&m===m.toUpperCase()?m.charAt(0)+m.slice(1).toLowerCase():m)}
 function nvItem(p){const s=nvSum([p]);return T('Prot.')+' '+s[0].txt+' · '+T('Fibres')+' '+s[1].txt+' · '+s[2].txt}
-let rsT=0;window.addEventListener('resize',()=>{clearTimeout(rsT);rsT=setTimeout(()=>{if(viewOn('plate'))renderPlate();if(viewOn('weight'))drawW()},120)});
+let rsT=0;window.addEventListener('resize',()=>{clearTimeout(rsT);rsT=setTimeout(()=>{layout();if(viewOn('plate'))renderPlate();if(viewOn('weight')){fitWheel();setVal(val,false)}},120)});
 if(window.matchMedia)try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>applyStyle())}catch(e){}
 function plateTotal(items){return items.reduce((s,p)=>s+p.g*p.c/100,0)}
 const barre=items=>items.map(p=>{const v=p.g*p.c/100;return v>0?`<i style="flex:${v.toFixed(2)};--f:${colOf(p)}"></i>`:''}).join('');
@@ -2072,7 +2127,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-19.1';
+const APP_VERSION='2026-12-19.2';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);
