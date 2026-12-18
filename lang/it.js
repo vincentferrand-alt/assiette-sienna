@@ -461,7 +461,7 @@ L.T={
 "Restaurer":"Ripristina",
 "C'est fait":"Fatto",
 "Repas ajoutés : {n}.":"Pasti aggiunti: {n}.",
-"La dernière fois ({d}) : {q}":"L'ultima volta ({d}): {q}",
+"La dernière fois : {q} ({d})":"L'ultima volta: {q} ({d})",
 "Quitter l'application ?":"Uscire dall'app?",
 "Refais le geste de retour pour quitter.":"Torna indietro un'altra volta per uscire.",
 "Ton assiette est gardée.":"Il tuo piatto resta salvato.",

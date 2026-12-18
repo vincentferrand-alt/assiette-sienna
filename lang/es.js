@@ -461,7 +461,7 @@ L.T={
 "Restaurer":"Restaurar",
 "C'est fait":"Listo",
 "Repas ajoutés : {n}.":"Comidas añadidas: {n}.",
-"La dernière fois ({d}) : {q}":"La última vez ({d}): {q}",
+"La dernière fois : {q} ({d})":"La última vez: {q} ({d})",
 "Quitter l'application ?":"¿Salir de la aplicación?",
 "Refais le geste de retour pour quitter.":"Vuelve atrás otra vez para salir.",
 "Ton assiette est gardée.":"Tu plato queda guardado.",

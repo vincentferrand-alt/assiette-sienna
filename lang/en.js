@@ -461,7 +461,7 @@ L.T={
 "Restaurer":"Restore",
 "C'est fait":"Done",
 "Repas ajoutés : {n}.":"Meals added: {n}.",
-"La dernière fois ({d}) : {q}":"Last time ({d}): {q}",
+"La dernière fois : {q} ({d})":"Last time: {q} ({d})",
 "Quitter l'application ?":"Leave the app?",
 "Refais le geste de retour pour quitter.":"Go back again to leave.",
 "Ton assiette est gardée.":"Your plate is saved.",
