@@ -224,7 +224,7 @@ body.compact .total .big{font-size:clamp(36px,7vh,52px)}
   <button class="btn" onclick="openPick()">➕ Ajouter un aliment</button>
   <button class="btn green" id="p-done" onclick="finishMeal()">✅ Repas terminé</button>
   <div style="text-align:center;flex:none"><button class="btn small" onclick="clearPlate()">🗑️ Vider sans enregistrer</button></div>
-  <div class="foot">Valeurs de la table Ciqual (ANSES) et d'Open Food Facts : indicatives. Toujours vérifier l'étiquette quand il y en a une. La dose d'insuline se décide avec l'équipe médicale.</div>
+  <div class="foot">Valeurs de la table Ciqual (ANSES) et d'Open Food Facts : indicatives. <b>En cas de doute, vérifie sur l'étiquette ou demande à un adulte.</b></div>
 </section>
 
 <!-- CHOIX ALIMENT -->
@@ -335,7 +335,7 @@ body.compact .total .big{font-size:clamp(36px,7vh,52px)}
   <p id="st-ver" style="font-size:13px;color:#789;margin:0"></p>
   <div id="st-errs" style="text-align:left;font-size:12px;color:#789;margin:6px 0"></div>
   <div class="two"><button class="btn grey" onclick="closeSettings()">Fermer</button></div>
-  <p style="font-size:12px;color:#789">Les produits se mettent à jour tout seuls quand l'appli est ouverte avec internet. Données : <a href="https://openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a> (licence ODbL) et table Ciqual de l'Anses (Licence Ouverte). Valeurs indicatives, à vérifier sur l'étiquette.</p>
+  <p style="font-size:12px;color:#789">Les produits se mettent à jour tout seuls quand l'appli est ouverte avec internet. Données : <a href="https://openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a> (licence ODbL) et table Ciqual de l'Anses (Licence Ouverte). Valeurs indicatives, à vérifier sur l'étiquette. L'appli ne remplace pas l'avis d'un professionnel de santé.</p>
 </div></div>
 <!-- MODAL CONTACT -->
 <div class="modal" id="m-contact"><div class="box">
@@ -1660,11 +1660,13 @@ const GUIDE={
   compteur:[
     {i:'<div class="gi-grid"><span>🍝</span><span>🍎</span><span>🥛</span><span>🍪</span><span>🥖</span><span class="gi-plus">➕</span></div>',t:'1. Ajoute tes aliments',p:'Appuie sur « ➕ Ajouter un aliment », puis touche l\'image de ce que tu manges. Tu peux aussi chercher son nom ou scanner le code-barres 📷.'},
     {i:'<div class="gi-wheel"><div>145</div><div class="on">150 g</div><div>155</div></div>',t:'2. Choisis le poids',p:'Tourne la roue, ou touche le grand chiffre pour écrire le poids de la balance. Pas de balance ? Choisis « 🔢 Unités » (ex : 2 biscuits).'},
-    {i:'<div class="gi-total"><small>Total de glucides</small><b>47 g</b></div>',t:'3. Repas terminé',p:'Le total de glucides s\'affiche en haut. À la fin du repas, appuie sur « ✅ Repas terminé » pour le garder dans l\'historique.'}],
+    {i:'<div class="gi-total"><small>Total de glucides</small><b>47 g</b></div>',t:'3. Repas terminé',p:'Le total de glucides s\'affiche en haut. À la fin du repas, appuie sur « ✅ Repas terminé » pour le garder dans l\'historique.'},
+    {i:'<div class="gi-total al"><small>Un doute ?</small><b>🤔 🔍</b></div>',t:'4. En cas de doute, vérifie',p:'Les valeurs sont indicatives. Compare avec l\'étiquette du paquet. Si un chiffre te paraît bizarre, demande à un adulte avant de continuer.'}],
   suiveur:[
     {i:'<div class="gi-total"><small>👀 En ce moment</small><b>32 g</b></div>',t:'1. En direct',p:'L\'écran Suivi montre ce que l\'enfant est en train de mettre dans son assiette, avec le total de glucides.'},
     {i:'<div class="gi-grid"><span>🥐</span><span>🍝</span><span>🍪</span><span>🌙</span></div>',t:'2. Les repas du jour',p:'Chaque repas terminé s\'ajoute, avec le total de la journée. Touche un repas pour voir le détail.'},
-    {i:'<div class="gi-total al"><small>⚠️ Plus que d\'habitude</small><b>250 g</b></div>',t:'3. Les alertes',p:'Si un poids ou des glucides dépassent les seuils fixés dans ⚙️ Réglages, l\'enfant doit confirmer et un ⚠️ s\'affiche ici.'}]
+    {i:'<div class="gi-total al"><small>⚠️ Plus que d\'habitude</small><b>250 g</b></div>',t:'3. Les alertes',p:'Si un poids ou des glucides dépassent les seuils fixés dans ⚙️ Réglages, l\'enfant doit confirmer et un ⚠️ s\'affiche ici.'},
+    {i:'<div class="gi-total al"><small>Un doute ?</small><b>🤔 🔍</b></div>',t:'4. En cas de doute, vérifie',p:'Les valeurs sont indicatives. Si un chiffre paraît bizarre, compare avec l\'étiquette du paquet.'}]
 };
 let gStep=0,gList=[];
 function openGuide(){gList=GUIDE[role==='suiveur'?'suiveur':'compteur'];gStep=0;renderGuide();$('m-guide').classList.add('on')}
