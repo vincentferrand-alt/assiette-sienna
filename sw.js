@@ -2,7 +2,7 @@
    - la page : réseau d'abord (pour recevoir les nouvelles versions), sinon la copie gardée sur l'appareil ;
    - les modules Firebase : gardés sur l'appareil après le premier chargement ;
    - produits-off….json : gérés par l'appli elle-même (IndexedDB), pas ici. */
-const V = 'assiette-v7';
+const V = 'assiette-v8';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
   './lang/en.js', './lang/en-aliments.js', './lang/it.js', './lang/it-aliments.js',
   './lang/es.js', './lang/es-aliments.js'];
