@@ -79,7 +79,9 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .st-adulte .sw .del{border-radius:8px}.sw.ca{border-radius:20px;margin-bottom:8px}.sw.ca .hrow{margin-bottom:0}.sw.ca .del,.st-adulte .sw.ca .del{border-radius:20px}.grid .sw.ca{margin-bottom:0}.st-adulte .grid .sw.ca{margin:0 0 8px}
 .leg{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;padding-bottom:8px;flex:none}.leg span{display:flex;align-items:center;gap:7px;height:26px;font-size:14px;min-width:0}.leg i{width:13px;height:13px;border-radius:4px;background:var(--f);flex:none}.leg em{font-style:normal;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--onsub)}.leg b{font-weight:700;white-space:nowrap}.gros .leg span{height:30px;font-size:17px}
 #toast button{background:#ffc21a;color:#0c1238;border-radius:12px;font-size:16px;font-weight:800;padding:0 14px;min-height:44px;flex:none}#toast.an{align-items:center;gap:12px;padding:8px 8px 8px 16px;text-align:left;width:max-content}.sw.vu .del{visibility:visible;transition:transform .2s ease-out}.sw.tire .gl,.sw.tire .del{transition:none}.gros .sw .del{font-size:18px}
-.sw.new{animation:pose .28s ease-out}@keyframes pose{from{transform:translateY(-26px);opacity:0}}
+.sw.new{animation:pose .28s ease-out .18s both}.vol{position:fixed;z-index:5;pointer-events:none;display:flex;align-items:center;justify-content:center;will-change:transform}.pl svg{transform-box:fill-box;transform-origin:center}
+.modal.on{animation:fond .16s ease-out}.modal.on .box{animation:monte .22s cubic-bezier(.2,.9,.3,1.15)}@keyframes fond{from{opacity:0}}@keyframes monte{from{transform:translateY(26px) scale(.97)}}
+@keyframes pose{from{transform:translateY(-26px);opacity:0}}
 .mid{flex:none;min-height:0;display:flex;flex-direction:column;margin:8px 0}
 .plus{display:none;flex:none;background:#fff;color:#0c1238;border-radius:14px;padding:10px 14px;font-size:16px;font-weight:700;margin-bottom:6px;align-items:center;gap:10px;box-shadow:inset 0 0 0 3px #e8602c}
 .plus.on{display:flex}
@@ -372,13 +374,13 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .lay2 #v-weight>.wz{grid-column:1;grid-row:3/12;min-height:200px}
 .lay2 #v-weight>.warn{grid-row:4}.lay2 #v-weight>.seg{grid-row:5}.lay2 #v-weight>.numbtn{grid-row:6}.lay2 #v-weight>.uwbtn{grid-row:7}.lay2 #v-weight>.fine{grid-row:8}.lay2 #v-weight>.res{grid-row:9}.lay2 #v-weight>.wbot{grid-row:10}
 .lay2 #v-pick.on{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto auto minmax(0,1fr) auto;column-gap:12px}
-.lay2 #v-pick>*{grid-column:1/3}.lay2 #v-pick>.find{grid-column:1;grid-row:3}.lay2 #v-pick>.tools{grid-column:2;grid-row:3}.lay2 #v-pick>.top{grid-row:1}.lay2 #v-pick>.remote{grid-row:2}.lay2 #v-pick>.cats{grid-row:4}.lay2 #v-pick>.grid{grid-row:5}.lay2 #v-pick>.pkbar{grid-row:6}
+.lay2 #v-pick>*{grid-column:1/3}.lay2 #v-pick>.find{grid-column:1;grid-row:4}.lay2 #v-pick>.tools{grid-column:2;grid-row:4}.lay2 #v-pick>.top{grid-row:1}.lay2 #v-pick>.remote{grid-row:2}.lay2 #v-pick>.cats{grid-row:3}.lay2 #v-pick>.grid{grid-row:5}.lay2 #v-pick>.pkbar{grid-row:6}
 .lay2 .tool{min-height:54px}
 .lay2 #v-label{overflow-y:auto}.lay2 #v-label .emojis{min-height:62px}
 /* écrans bas : petits téléphones, téléphone couché */
 @media (max-height:700px){body:not(.gros) .winfo .i,body:not(.gros) .numbtn i{display:none}body:not(.gros) .seg button{padding:7px}body:not(.gros) .fine button{min-height:40px}body:not(.gros) .acts .btn{min-height:54px}body:not(.gros) .btn{margin-bottom:7px}}
 @media (max-height:480px){#v-label{overflow-y:auto}.top{margin-bottom:4px;min-height:44px}.ib{width:44px;height:44px}.view{padding-top:max(8px,env(safe-area-inset-top));padding-bottom:max(8px,env(safe-area-inset-bottom))}.under{margin-top:4px;font-size:13px}.st-adulte .acts #p-add{width:54px;height:54px}.st-adulte .acts{padding-top:4px}.pkbar{padding:6px 14px}}
-@media (prefers-reduced-motion:reduce){.t,.sw.new{animation:none}.sw .gl,.sw .del,.sw.vu .del{transition:none}}
+@media (prefers-reduced-motion:reduce){.t,.sw.new,.modal.on,.modal.on .box{animation:none}.sw .gl,.sw .del,.sw.vu .del{transition:none}}
 </style>
 </head>
 <body>
@@ -401,12 +403,12 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 <section class="view" id="v-pick">
   <div class="top"><button class="ib" data-ic="back" aria-label="Retour" onclick="pickBack()"></button><h1 id="pick-title">Quel aliment ?</h1></div>
   <div class="remote" id="remote-bar" style="display:none"></div>
-  <div class="find"><input class="search" id="q" placeholder="🔍 Chercher (pomme, pâtes, BN, Nutella…)" oninput="onSearch()" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="scanb" data-ic="scan" aria-label="Scanner" onclick="openScan()"></button></div>
   <div class="tools">
     <button class="tool" onclick="openLabel()"><span data-ic="label"></span>Étiquette</button>
     <button class="tool" onclick="openDirect()"><span data-ic="plus"></span>Glucides directs</button>
   </div>
   <div class="cats" id="cats"></div>
+  <div class="find"><input class="search" id="q" placeholder="🔍 Chercher (pomme, pâtes, BN, Nutella…)" oninput="onSearch()" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="scanb" data-ic="scan" aria-label="Scanner" onclick="openScan()"></button></div>
   <div class="grid scroll" id="grid"></div>
   <div class="pkbar" id="pk-bar" style="display:none"></div>
 </section>
@@ -721,10 +723,65 @@ let mode='g', val=0, weight=0, uw=0, ul='unité', keyMode='w';
 const H=60;
 
 function show(v){
-  document.querySelectorAll('.view').forEach(e=>e.classList.remove('on'));$('v-'+v).classList.add('on');
+  finGlisse();
+  const av=document.querySelector('.view.on'),ap=$('v-'+v),gl=av&&av!==ap&&mouv(),R=gl&&av.getBoundingClientRect(),C=gl&&getComputedStyle(av),
+    st=gl&&`display:${C.display};grid-template-columns:${C.gridTemplateColumns};grid-template-rows:${C.gridTemplateRows};position:fixed;left:${R.left}px;top:${R.top}px;width:${R.width}px;height:${R.height}px;pointer-events:none`;
+  document.querySelectorAll('.view').forEach(e=>e.classList.remove('on'));ap.classList.add('on');
   if(v==='plate'){remoteTarget=null;renderPlate()}if(v==='pick'){remoteUI();renderPick()}
   document.querySelectorAll('.scroll').forEach(s=>{if(s.closest('#v-'+v)&&v!=='pick')s.scrollTop=0});
+  if(gl)glisse(av,ap,st,prof(v)>=prof(av.id.slice(2))?1:-1);
 }
+/* ---------- MOUVEMENTS ----------
+ Courts (moins d'une demi-seconde) et jamais bloquants : les données sont déjà enregistrées quand ça bouge.
+ Rien ne bouge si le téléphone demande de réduire les animations. */
+const CALME=matchMedia('(prefers-reduced-motion:reduce)');
+function mouv(){return !CALME.matches&&!document.hidden&&!!document.body.animate&&!(navigator.userActivation&&!navigator.userActivation.hasBeenActive)}
+const prof=v=>v===accueil()?0:v==='weight'||v==='label'||v==='bilan'?2:1;
+let GLI=null;
+function finGlisse(){if(!GLI)return;const g=GLI;GLI=null;g.a.forEach(x=>x.cancel());g.av.style.cssText=g.css;g.ap.style.pointerEvents=''}
+function glisse(av,ap,st,sens){ // l'écran d'avant part d'un côté, le nouveau arrive de l'autre
+  const css=av.style.cssText,o={duration:230,easing:'cubic-bezier(.25,.8,.35,1)'};
+  av.style.cssText=css+';'+st;ap.style.transform='';ap.style.pointerEvents='none';
+  const g=GLI={av,ap,css,a:[av.animate([{transform:'none'},{transform:`translateX(${-100*sens}%)`}],{...o,fill:'forwards'}),ap.animate([{transform:`translateX(${100*sens}%)`},{transform:'none'}],o)]};
+  setTimeout(()=>{if(GLI===g)ap.style.pointerEvents=''},110); // juste de quoi éviter un double appui ; ensuite on peut déjà toucher
+  g.a[1].onfinish=()=>{if(GLI===g)finGlisse()};setTimeout(()=>{if(GLI===g)finGlisse()},500);
+}
+/* Les aliments ajoutés volent jusqu'au centre de l'assiette */
+function vole(items){
+  const a=$('hero').querySelector('.pl svg');if(!a||!mouv())return;
+  const r=a.getBoundingClientRect(),x1=r.left+r.width/2,y1=r.top+r.height/2,l=items.slice(0,6),z=document.body.classList.contains('gros')?120:88,un=l.length===1;
+  l.forEach((p,i)=>{
+    const e=document.createElement('div');e.className='vol';e.innerHTML=pic(p.e,z);e.style.cssText=`left:${-z/2}px;top:${-z/2}px;width:${z}px;height:${z}px`;document.body.appendChild(e);
+    const x0=innerWidth*(un?.5:(i+1)/(l.length+1)),y0=innerHeight*(un?.5:.72),t=(x,y,s)=>`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${s})`;
+    const an=e.animate([{transform:t(x0,y0,.8),opacity:0},{transform:t(x0,y0-24,1.1),opacity:1,offset:.25},{transform:t(x1,y1,.45),opacity:1,offset:.88},{transform:t(x1,y1,.2),opacity:0}],{duration:480,delay:i*70,easing:'ease-in-out',fill:'both'});
+    const fin=()=>{e.remove();if(i===l.length-1){const s=$('hero').querySelector('.pl svg');if(s&&s.animate)s.animate([{transform:'scale(1)'},{transform:'scale(1.05)'},{transform:'scale(1)'}],{duration:200,easing:'ease-out'})}};
+    an.onfinish=fin;setTimeout(()=>{if(e.isConnected)e.remove()},1500);
+  });
+}
+/* Petit rebond quand on tire un écran qui ne peut pas (ou plus) défiler */
+let REB=null;
+function rebCible(){const m=[...document.querySelectorAll('.modal.on .box')].pop();return m||document.querySelector('.view.on')}
+document.addEventListener('touchstart',e=>{
+  REB=null;if(e.touches.length!==1||!mouv0()||e.target.closest('.wz,#m-scan,input[type=range]'))return;
+  const c=rebCible();let s=e.target;while(s&&s!==document.body&&!(s.scrollHeight>s.clientHeight+1&&/auto|scroll/.test(getComputedStyle(s).overflowY)))s=s.parentElement;
+  if(s===document.body||!c||!c.contains(e.target))s=null;
+  if(!c||!c.contains(e.target)||s&&iOS)return; // iPhone et iPad : les listes rebondissent déjà toutes seules
+  REB={c,s,x:e.touches[0].clientX,y:e.touches[0].clientY,ok:false};
+},{passive:true});
+document.addEventListener('touchmove',e=>{
+  const g=REB;if(!g)return;if(e.touches.length!==1){rebFin();return}
+  const x=e.touches[0].clientX,y=e.touches[0].clientY;
+  if(!g.ok){const dx=Math.abs(x-g.x),dy=Math.abs(y-g.y);if(dx<8&&dy<8)return;if(dx>=dy){REB=null;return}g.ok=true;g.y=y}
+  const d=y-g.y,s=g.s;
+  if(s&&(d>0?s.scrollTop>1:s.scrollTop+s.clientHeight<s.scrollHeight-1)){g.y=y;if(g.b){g.b=0;g.c.style.transform=''}return}
+  g.b=Math.sign(d)*46*(1-Math.exp(-Math.abs(d)/150));g.c.style.transition='none';g.c.style.transform=`translateY(${g.b.toFixed(1)}px)`;
+},{passive:true});
+function rebFin(){
+  const g=REB;REB=null;if(!g||!g.b)return;const c=g.c;c.style.transform='';c.style.transition='';
+  c.animate([{transform:`translateY(${g.b}px)`},{transform:`translateY(${-g.b*.16}px)`,offset:.55},{transform:'none'}],{duration:340,easing:'ease-out'});
+}
+['touchend','touchcancel'].forEach(t=>document.addEventListener(t,rebFin,{passive:true}));
+const mouv0=()=>!CALME.matches&&!!document.body.animate; // le premier geste compte aussi
 function closeM(id){$(id).classList.remove('on')}
 function ask(t,cb,yes,no,cls){
   $('a-b').classList.remove('col');
@@ -896,7 +953,7 @@ function layout(){
 }
 function renderPlate(){
   const tot=plateTotal(plate),trop=tot>SEUILS.a,fam9=dos&&style!=='adulte',R=fam9?familles(plate):plate,n=R.length,np=plate.length,B=document.body.classList,deux=B.contains('lay2'),gros=B.contains('gros');
-  const L=$('list'),home=$('v-plate').querySelector('.home'),mid=home.querySelector('.mid');
+  let venus=null;const L=$('list'),home=$('v-plate').querySelector('.home'),mid=home.querySelector('.mid');
   $('p-plus').classList.toggle('on',trop);if(trop)$('p-plus').innerHTML=ico('bell',22,2.4)+'<span>'+T('Plus que d\'habitude : tu vérifies ?')+'</span>';
   $('p-done').disabled=!n;$('p-vide').style.display=n?'':'none';
   // 1. la pile : chaque bloc garde sa proportion, entre une hauteur mini (lisible) et une hauteur maxi
@@ -908,7 +965,7 @@ function renderPlate(){
   if(!n){
     L.innerHTML=`<div class="empty">${T('L\'assiette est vide.<br>Appuie sur « {n} » !',{n:lab()[0]})}</div>`;nbAvant=0;if(PH.has('plate'))phDel('plate').then(phPlate);
   }else{
-    const neuf=!dos&&nbAvant>=0&&np>nbAvant,zm=gros?88:style==='ado'?72:62;nbAvant=np;
+    const neuf=!dos&&nbAvant>=0&&np>nbAvant,zm=gros?88:style==='ado'?72:62;if(neuf)venus=plate.slice(nbAvant);nbAvant=np;
     L.innerHTML=(leg?leg.h:hint?`<div class="phint">${T('Touche pour changer, glisse à gauche pour enlever.')}</div>`:'')+R.map((p,i)=>{
       const h=Math.round(hs[i]),z=Math.round(Math.min(h-8,zm)),d=style==='enfant'?`<span style="width:${z}px;height:${z}px">${pic(p.e,Math.round(z*.72))}</span>`:pic(p.e,z);
       if(fam9)return `<button class="blk${h>=(gros?76:64)?' hi':h<42?' lo':''}" style="height:${h}px;--f:${p.col}" onclick="flip()"><span class="im">${d}</span><span class="tx"><span class="nm"><b>${esc(p.n)}</b>${h<42?'':`<small>${esc(p.l)}</small>`}</span><span class="c">${fr(p.g)} g</span></span></button>`;
@@ -929,7 +986,7 @@ function renderPlate(){
   renderPlate.d=dos;
   $('hero').className='hero'+(face?' face':'')+(colonne?' col':'');
   $('hero').innerHTML=ado?`<div class="nb" style="font-size:${fs}px">${t}<small>${T('g de glucides')}</small></div>${pl}`:pl;
-  finPile();
+  finPile();if(venus)vole(venus);
 }
 function finPile(){const L=$('list');L.classList.toggle('more',L.scrollHeight-L.clientHeight-L.scrollTop>6)}
 $('list').addEventListener('scroll',finPile,{passive:true});
@@ -1453,7 +1510,8 @@ function renderPick(){
 function onSearch(){
   const raw=$('q').value.trim();
   if(raw!==lastQ){showAllQ=false;lastQ=raw}
-  $('cats').style.display=raw?'none':'flex';
+  const fi=$('q').parentNode,y0=fi.offsetTop;$('cats').style.display=raw?'none':'flex';
+  const dy=y0-fi.offsetTop;if(dy&&mouv())[fi,$('grid')].forEach(e=>e.animate([{transform:`translateY(${dy}px)`},{transform:'none'}],{duration:180,easing:'ease-out'}));
   clearTimeout(qTimer);qTok++;
   const key=norm(raw);
   onl=onlineCache.has(key)?{state:'done',recs:onlineCache.get(key),q:raw}:{state:'idle',recs:[],q:raw};
@@ -2542,7 +2600,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-19.9';
+const APP_VERSION='2026-12-19.10';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);
