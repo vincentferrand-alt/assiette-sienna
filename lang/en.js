@@ -470,7 +470,18 @@ L.T={
 "{n} : enlevé":"{n}: removed",
 "Assiette vidée":"Plate cleared",
 "Repas effacé":"Meal deleted",
-"{n} : effacé":"{n}: deleted"
+"{n} : effacé":"{n}: deleted",
+"Mouvements":"Motion",
+"Apparence":"Appearance",
+"Famille":"Family",
+"Partager les repas entre appareils":"Share meals between devices",
+"Aide":"Help",
+"Guide, contact, mises à jour":"Guide, contact, updates",
+"Espace parent":"Parent area",
+"Qui utilise l'appareil, alertes, code":"Who uses the device, alerts, code",
+"Plus":"More",
+"Repas enregistré : {n} g de glucides":"Meal saved: {n} g of carbs",
+"Ton téléphone demande moins de mouvements. Choisis « Oui » pour les voir quand même ici.":"Your phone asks for less motion. Choose “Yes” to see it here anyway."
 };
 /* Unités (toujours enregistrées en français) */
 L.U={"portion":"portion","unité":"unit","pomme":"apple","banane":"banana","orange":"orange","clémentine":"clementine","fraise":"strawberry","grain":"grape","poire":"pear","pêche":"peach","nectarine":"nectarine","kiwi":"kiwi","cerise":"cherry","abricot":"apricot","prune":"plum","tranche":"slice","tronçon 10 cm":"10 cm piece","biscotte":"rusk","croissant":"croissant","pain au chocolat":"chocolate croissant","crêpe":"pancake","crepe":"pancake","gaufre":"waffle","galette":"piece","pain":"bun","pot":"pot","carré":"square","barre":"bar","part":"slice","donut":"doughnut","cuillère à café":"teaspoon","cuillère à soupe":"tablespoon","bonbon":"sweet","morceau":"piece","verre":"glass","canette":"can","brique":"carton","tasse":"cup","croque":"toastie","pièce":"piece","bouteille":"bottle","paquet":"packet","boîte":"box","boite":"box","sachet":"bag","boule":"ball","gâteau":"cake","bâtonnet":"stick","gourde":"pouch","saucisse":"sausage","rouleau":"roll","œuf":"egg","bol":"bowl","gaufrette":"wafer","tablette":"bar","bloc":"block","yaourt":"yoghurt","barquette":"tray","assiette":"plate","glace":"ice cream","plat":"dish","cornet":"cone","tartelette":"small tart","chips":"crisp"};

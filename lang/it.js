@@ -470,7 +470,18 @@ L.T={
 "{n} : enlevé":"{n}: tolto",
 "Assiette vidée":"Piatto svuotato",
 "Repas effacé":"Pasto eliminato",
-"{n} : effacé":"{n}: eliminato"
+"{n} : effacé":"{n}: eliminato",
+"Mouvements":"Movimenti",
+"Apparence":"Aspetto",
+"Famille":"Famiglia",
+"Partager les repas entre appareils":"Condividi i pasti tra dispositivi",
+"Aide":"Aiuto",
+"Guide, contact, mises à jour":"Guida, contatti, aggiornamenti",
+"Espace parent":"Area genitori",
+"Qui utilise l'appareil, alertes, code":"Chi usa il dispositivo, avvisi, codice",
+"Plus":"Altro",
+"Repas enregistré : {n} g de glucides":"Pasto salvato: {n} g di carboidrati",
+"Ton téléphone demande moins de mouvements. Choisis « Oui » pour les voir quand même ici.":"Il tuo telefono chiede meno movimenti. Scegli «Sì» per vederli comunque qui."
 };
 /* Unités (toujours enregistrées en français) */
 L.U={"portion":"porzione","unité":"pezzo","pomme":"mela","banane":"banana","orange":"arancia","clémentine":"clementina","fraise":"fragola","grain":"chicco","poire":"pera","pêche":"pesca","nectarine":"nettarina","kiwi":"kiwi","cerise":"ciliegia","abricot":"albicocca","prune":"prugna","tranche":"fetta","tronçon 10 cm":"pezzo da 10 cm","biscotte":"fetta biscottata","croissant":"cornetto","pain au chocolat":"saccottino","crêpe":"crêpe","gaufre":"waffle","galette":"piadina","pain":"panino","pot":"vasetto","carré":"quadratino","barre":"barretta","biscuit":"biscotto","part":"fetta","donut":"ciambella","cuillère à café":"cucchiaino","cuillère à soupe":"cucchiaio","bonbon":"caramella","morceau":"zolletta","verre":"bicchiere","canette":"lattina","brique":"brick","tasse":"tazza","croque":"toast","pièce":"pezzo","bouteille":"bottiglia","paquet":"confezione","boîte":"scatola","boite":"scatola","sachet":"bustina","boule":"pallina","gâteau":"torta","bâtonnet":"bastoncino","gourde":"pouch","saucisse":"salsiccia","rouleau":"rotolo","œuf":"uovo","bol":"ciotola","gaufrette":"wafer","tablette":"tavoletta","bloc":"blocco","yaourt":"yogurt","barquette":"vaschetta","assiette":"piatto","glace":"gelato","plat":"piatto","cornet":"cono","tartelette":"tartelletta","chips":"patatina","biscotto":"biscotto","fetta":"fetta","porzione":"porzione","slices":"fetta"};
