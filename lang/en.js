@@ -487,7 +487,22 @@ L.T={
 "Au déjeuner":"At lunch",
 "Au goûter":"At snack time",
 "Au dîner":"At dinner",
-"Les autres":"Others"
+"Les autres":"Others",
+"Effacer cet aliment":"Delete this food",
+"Modifier cet aliment":"Edit this food",
+"Effacer « {n} » ? Les repas déjà notés ne changent pas.":"Delete “{n}”? Meals already saved don't change.",
+"Effacer toutes mes données":"Delete all my data",
+"Effacer toutes mes données ?":"Delete all my data?",
+"Repas, menus, favoris, aliments créés, photos et réglages de cet appareil seront effacés. On ne peut pas revenir en arrière.":"Meals, menus, favourites, foods you created, photos and settings on this device will be deleted. This can't be undone.",
+"Cet appareil quitte aussi la famille. Les repas déjà partagés restent sur les autres appareils.":"This device also leaves the family. Meals already shared stay on the other devices.",
+"Faire une sauvegarde d'abord":"Make a backup first",
+"Vraiment tout effacer ?":"Really delete everything?",
+"Il n'y aura pas de bouton « Annuler ».":"There will be no “Undo” button.",
+"Oui, tout effacer":"Yes, delete everything",
+"Effacement…":"Deleting…",
+"Confidentialité":"Privacy",
+"Ce nom est déjà pris":"This name is already used",
+"Touche cet aliment dans « Mes aliments », puis le crayon, pour le changer.":"Tap this food in “My foods”, then the pencil, to change it."
 };
 /* Unités (toujours enregistrées en français) */
 L.U={"portion":"portion","unité":"unit","pomme":"apple","banane":"banana","orange":"orange","clémentine":"clementine","fraise":"strawberry","grain":"grape","poire":"pear","pêche":"peach","nectarine":"nectarine","kiwi":"kiwi","cerise":"cherry","abricot":"apricot","prune":"plum","tranche":"slice","tronçon 10 cm":"10 cm piece","biscotte":"rusk","croissant":"croissant","pain au chocolat":"chocolate croissant","crêpe":"pancake","crepe":"pancake","gaufre":"waffle","galette":"piece","pain":"bun","pot":"pot","carré":"square","barre":"bar","part":"slice","donut":"doughnut","cuillère à café":"teaspoon","cuillère à soupe":"tablespoon","bonbon":"sweet","morceau":"piece","verre":"glass","canette":"can","brique":"carton","tasse":"cup","croque":"toastie","pièce":"piece","bouteille":"bottle","paquet":"packet","boîte":"box","boite":"box","sachet":"bag","boule":"ball","gâteau":"cake","bâtonnet":"stick","gourde":"pouch","saucisse":"sausage","rouleau":"roll","œuf":"egg","bol":"bowl","gaufrette":"wafer","tablette":"bar","bloc":"block","yaourt":"yoghurt","barquette":"tray","assiette":"plate","glace":"ice cream","plat":"dish","cornet":"cone","tartelette":"small tart","chips":"crisp"};

@@ -487,7 +487,22 @@ L.T={
 "Au déjeuner":"A pranzo",
 "Au goûter":"A merenda",
 "Au dîner":"A cena",
-"Les autres":"Gli altri"
+"Les autres":"Gli altri",
+"Effacer cet aliment":"Elimina questo alimento",
+"Modifier cet aliment":"Modifica questo alimento",
+"Effacer « {n} » ? Les repas déjà notés ne changent pas.":"Eliminare “{n}”? I pasti già salvati non cambiano.",
+"Effacer toutes mes données":"Elimina tutti i miei dati",
+"Effacer toutes mes données ?":"Eliminare tutti i miei dati?",
+"Repas, menus, favoris, aliments créés, photos et réglages de cet appareil seront effacés. On ne peut pas revenir en arrière.":"Pasti, menù, preferiti, alimenti creati, foto e impostazioni di questo dispositivo saranno eliminati. Non si può tornare indietro.",
+"Cet appareil quitte aussi la famille. Les repas déjà partagés restent sur les autres appareils.":"Questo dispositivo lascia anche la famiglia. I pasti già condivisi restano sugli altri dispositivi.",
+"Faire une sauvegarde d'abord":"Fai prima un backup",
+"Vraiment tout effacer ?":"Eliminare davvero tutto?",
+"Il n'y aura pas de bouton « Annuler ».":"Non ci sarà un pulsante “Annulla”.",
+"Oui, tout effacer":"Sì, elimina tutto",
+"Effacement…":"Eliminazione…",
+"Confidentialité":"Privacy",
+"Ce nom est déjà pris":"Questo nome è già usato",
+"Touche cet aliment dans « Mes aliments », puis le crayon, pour le changer.":"Tocca questo alimento in “I miei cibi”, poi la matita, per modificarlo."
 };
 /* Unités (toujours enregistrées en français) */
 L.U={"portion":"porzione","unité":"pezzo","pomme":"mela","banane":"banana","orange":"arancia","clémentine":"clementina","fraise":"fragola","grain":"chicco","poire":"pera","pêche":"pesca","nectarine":"nettarina","kiwi":"kiwi","cerise":"ciliegia","abricot":"albicocca","prune":"prugna","tranche":"fetta","tronçon 10 cm":"pezzo da 10 cm","biscotte":"fetta biscottata","croissant":"cornetto","pain au chocolat":"saccottino","crêpe":"crêpe","gaufre":"waffle","galette":"piadina","pain":"panino","pot":"vasetto","carré":"quadratino","barre":"barretta","biscuit":"biscotto","part":"fetta","donut":"ciambella","cuillère à café":"cucchiaino","cuillère à soupe":"cucchiaio","bonbon":"caramella","morceau":"zolletta","verre":"bicchiere","canette":"lattina","brique":"brick","tasse":"tazza","croque":"toast","pièce":"pezzo","bouteille":"bottiglia","paquet":"confezione","boîte":"scatola","boite":"scatola","sachet":"bustina","boule":"pallina","gâteau":"torta","bâtonnet":"bastoncino","gourde":"pouch","saucisse":"salsiccia","rouleau":"rotolo","œuf":"uovo","bol":"ciotola","gaufrette":"wafer","tablette":"tavoletta","bloc":"blocco","yaourt":"yogurt","barquette":"vaschetta","assiette":"piatto","glace":"gelato","plat":"piatto","cornet":"cono","tartelette":"tartelletta","chips":"patatina","biscotto":"biscotto","fetta":"fetta","porzione":"porzione","slices":"fetta"};
