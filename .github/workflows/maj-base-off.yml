@@ -48,7 +48,7 @@ jobs:
           for f in index.html sw.js manifest.webmanifest icon-192.png icon-512.png produits-off*.json; do
             if [ -f "$f" ]; then cp "$f" _site/; fi
           done
-          cp valeurs.js _site/
+          cp valeurs.js dessins.js _site/
           cp -r lang fonts _site/
 
       - uses: actions/upload-pages-artifact@v3
