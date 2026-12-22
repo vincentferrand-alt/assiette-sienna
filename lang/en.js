@@ -504,7 +504,14 @@ L.T={
 "Ce nom est déjà pris":"This name is already used",
 "Touche cet aliment dans « Mes aliments », puis le crayon, pour le changer.":"Tap this food in “My foods”, then the pencil, to change it.",
 "Nombre":"Number",
-"Dessin":"Picture"
+"Dessin":"Picture",
+"C'était quand ?":"When was it?",
+"Jour":"Day",
+"Heure":"Time",
+"Hier":"Yesterday",
+"Changer l'heure du repas":"Change the meal time",
+"Choisis un jour de la semaine passée et une heure.":"Choose a day from the past week and a time.",
+"Cette heure n'est pas encore passée.":"That time hasn't come yet."
 };
 /* Unités (toujours enregistrées en français) */
 L.U={"portion":"portion","unité":"unit","pomme":"apple","banane":"banana","orange":"orange","clémentine":"clementine","fraise":"strawberry","grain":"grape","poire":"pear","pêche":"peach","nectarine":"nectarine","kiwi":"kiwi","cerise":"cherry","abricot":"apricot","prune":"plum","tranche":"slice","tronçon 10 cm":"10 cm piece","biscotte":"rusk","croissant":"croissant","pain au chocolat":"chocolate croissant","crêpe":"pancake","crepe":"pancake","gaufre":"waffle","galette":"piece","pain":"bun","pot":"pot","carré":"square","barre":"bar","part":"slice","donut":"doughnut","cuillère à café":"teaspoon","cuillère à soupe":"tablespoon","bonbon":"sweet","morceau":"piece","verre":"glass","canette":"can","brique":"carton","tasse":"cup","croque":"toastie","pièce":"piece","bouteille":"bottle","paquet":"packet","boîte":"box","boite":"box","sachet":"bag","boule":"ball","gâteau":"cake","bâtonnet":"stick","gourde":"pouch","saucisse":"sausage","rouleau":"roll","œuf":"egg","bol":"bowl","gaufrette":"wafer","tablette":"bar","bloc":"block","yaourt":"yoghurt","barquette":"tray","assiette":"plate","glace":"ice cream","plat":"dish","cornet":"cone","tartelette":"small tart","chips":"crisp"};

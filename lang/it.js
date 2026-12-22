@@ -504,7 +504,14 @@ L.T={
 "Ce nom est déjà pris":"Questo nome è già usato",
 "Touche cet aliment dans « Mes aliments », puis le crayon, pour le changer.":"Tocca questo alimento in “I miei cibi”, poi la matita, per modificarlo.",
 "Nombre":"Numero",
-"Dessin":"Disegno"
+"Dessin":"Disegno",
+"C'était quand ?":"Quando è stato?",
+"Jour":"Giorno",
+"Heure":"Ora",
+"Hier":"Ieri",
+"Changer l'heure du repas":"Cambia l'ora del pasto",
+"Choisis un jour de la semaine passée et une heure.":"Scegli un giorno dell'ultima settimana e un'ora.",
+"Cette heure n'est pas encore passée.":"Quest'ora non è ancora passata."
 };
 /* Unités (toujours enregistrées en français) */
 L.U={"portion":"porzione","unité":"pezzo","pomme":"mela","banane":"banana","orange":"arancia","clémentine":"clementina","fraise":"fragola","grain":"chicco","poire":"pera","pêche":"pesca","nectarine":"nettarina","kiwi":"kiwi","cerise":"ciliegia","abricot":"albicocca","prune":"prugna","tranche":"fetta","tronçon 10 cm":"pezzo da 10 cm","biscotte":"fetta biscottata","croissant":"cornetto","pain au chocolat":"saccottino","crêpe":"crêpe","gaufre":"waffle","galette":"piadina","pain":"panino","pot":"vasetto","carré":"quadratino","barre":"barretta","biscuit":"biscotto","part":"fetta","donut":"ciambella","cuillère à café":"cucchiaino","cuillère à soupe":"cucchiaio","bonbon":"caramella","morceau":"zolletta","verre":"bicchiere","canette":"lattina","brique":"brick","tasse":"tazza","croque":"toast","pièce":"pezzo","bouteille":"bottiglia","paquet":"confezione","boîte":"scatola","boite":"scatola","sachet":"bustina","boule":"pallina","gâteau":"torta","bâtonnet":"bastoncino","gourde":"pouch","saucisse":"salsiccia","rouleau":"rotolo","œuf":"uovo","bol":"ciotola","gaufrette":"wafer","tablette":"tavoletta","bloc":"blocco","yaourt":"yogurt","barquette":"vaschetta","assiette":"piatto","glace":"gelato","plat":"piatto","cornet":"cono","tartelette":"tartelletta","chips":"patatina","biscotto":"biscotto","fetta":"fetta","porzione":"porzione","slices":"fetta"};

@@ -49,7 +49,7 @@ button{font-family:inherit;cursor:pointer;border:0;color:inherit;background:none
 input{font-family:inherit;color:inherit}
 button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 svg{display:block;flex:none}
-#app{max-width:760px;margin:0 auto;height:100vh;height:100dvh;display:flex;flex-direction:column}
+#app{max-width:760px;margin:0 auto;height:100vh;height:100dvh;height:min(100dvh,var(--vh,100dvh));display:flex;flex-direction:column}
 .view{display:none;flex:1;min-height:0;flex-direction:column;padding:max(12px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));overflow:hidden}
 .view.on{display:flex}
 .scroll{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:none}
@@ -201,10 +201,10 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .st-ado .res b{font-family:Unbounded,Gabarito,sans-serif;color:var(--acc);font-size:clamp(23px,4vh,32px)}
 .wbot{flex:none;display:flex;gap:10px}.wbot .btn{margin:0}.wbot #w-ok{flex:1;width:auto;min-width:0}.wbot #w-del{width:auto;flex:none;padding-left:18px;padding-right:18px;display:none}
 /* ---------- FENÊTRES ---------- */
-.modal{position:fixed;inset:0;background:rgba(6,8,30,.66);display:none;align-items:center;justify-content:center;padding:14px;z-index:10}
+.modal{position:fixed;inset:0;bottom:auto;height:var(--vh,100%);background:rgba(6,8,30,.66);display:none;align-items:center;justify-content:center;padding:14px;z-index:10}
 #m-key{z-index:15}#m-ask{z-index:20}
 .modal.on{display:flex}
-.box{background:var(--card);color:var(--ink);border-radius:28px;padding:20px 18px;width:100%;max-width:430px;text-align:center;max-height:94vh;max-height:94dvh;overflow:auto;overflow-x:hidden;scrollbar-width:none}
+.box{background:var(--card);color:var(--ink);border-radius:28px;padding:20px 18px;width:100%;max-width:430px;text-align:center;max-height:94vh;max-height:94dvh;max-height:calc(var(--vh,100dvh)*.94);overflow:auto;overflow-x:hidden;scrollbar-width:none}
 .st-ado .box,.st-adulte .box{border-radius:22px}
 .box h2{margin:0 0 12px;font-size:23px;font-weight:800;line-height:1.2}
 .box p{font-size:16px;line-height:1.4;margin:6px 0 10px}
@@ -309,7 +309,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .rp button.on{background:var(--pri);color:var(--prit);box-shadow:none}
 .rtot{border-top:1.5px solid var(--line);padding:12px 0 2px;font-size:17px;font-weight:600}.rtot b{display:block;font-size:30px;font-weight:800;line-height:1.15}
 .rtot small{display:block;font-size:14px;color:var(--sub);font-weight:500}.rtot em{display:block;font-style:normal;background:#fff;color:#0c1238;box-shadow:inset 0 0 0 3px #e8602c;border-radius:12px;padding:8px 10px;margin-top:8px;font-size:15px;font-weight:700}
-.mnsug{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}.mnsug .pill{font-size:15px;padding:9px 14px}
+.trow{display:grid;grid-template-columns:3fr 2fr;gap:8px;margin-bottom:12px}.trow input{min-width:0}.st-ado .trow input{color-scheme:dark}#t-m button{display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:15px;text-align:left}.mnsug{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}.mnsug .pill{font-size:15px;padding:9px 14px}
 .mrow{display:flex;align-items:center;gap:10px;margin:0}.mrow .hh{flex:1;min-width:0}
 .mrow .ib{background:var(--bsec);color:var(--ink)}
 .bilb{margin-left:auto}.bilb span{display:flex}
@@ -339,7 +339,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .gdots{display:flex;gap:8px;justify-content:center;margin:6px 0}
 .gdots i{width:10px;height:10px;border-radius:50%;background:var(--line)}.gdots i.on{background:var(--acc)}
 #toast{display:none;position:fixed;left:50%;top:max(10px,env(safe-area-inset-top));transform:translateX(-50%);background:#0c1238;color:#fff;border-radius:16px;padding:10px 16px;font-size:15px;font-weight:600;z-index:30;max-width:92vw;text-align:center;box-shadow:0 0 0 1.5px #7d8be0}
-#upd-bar{position:fixed;left:50%;bottom:max(10px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:30;background:#fff;color:#0c1238;border-radius:18px;padding:12px 18px;font-size:16px;font-weight:800;box-shadow:0 0 0 3px #ffc21a,0 6px 20px rgba(0,0,0,.35);white-space:nowrap}
+#upd-bar{position:fixed;left:50%;bottom:calc(max(10px,env(safe-area-inset-bottom)) + var(--vb,0px));transform:translateX(-50%);z-index:30;background:#fff;color:#0c1238;border-radius:18px;padding:12px 18px;font-size:16px;font-weight:800;box-shadow:0 0 0 3px #ffc21a,0 6px 20px rgba(0,0,0,.35);white-space:nowrap}
 /* ---------- GRANDS ÉCRANS ET ÉCRANS LARGES ----------
  Les classes « gros » et « lay2 » sont posées par layout() selon la place, jamais selon le modèle. */
 #app{max-width:820px}
@@ -364,7 +364,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .gros.st-ado .grid{grid-template-columns:repeat(auto-fill,minmax(188px,1fr));gap:10px}.gros.st-ado .card{min-height:158px;padding:14px 16px;font-size:20px}.gros.st-ado .card .e{width:auto;height:auto;border:0}
 .gros.st-adulte .card{min-height:74px;font-size:20px}.gros.st-adulte .card .e{width:54px;height:54px;border-width:5px}.gros.st-adulte .card .e svg{width:32px;height:32px}.gros.st-adulte .card small{font-size:17px}
 .gros .pkbar{font-size:18px;padding:14px 20px}.gros .pkbar b{font-size:25px}
-#v-weight,#v-label{max-width:620px;width:100%;margin:0 auto}
+#v-weight{overflow-y:auto;scrollbar-width:none}#v-weight,#v-label{max-width:620px;width:100%;margin:0 auto}
 .gros .winfo{font-size:17px}.gros .warn{font-size:17px}.gros .seg button{font-size:20px;padding:14px}.gros .fine button{min-height:60px;font-size:24px}.gros .res{font-size:22px}.gros .numbtn i{font-size:16px}
 .gros .wheelbox{max-width:420px}.gros #w-ok{font-size:25px}
 .gros .box{max-width:540px;padding:28px 26px}.gros .box h2{font-size:27px}.gros .box p{font-size:18px}
@@ -479,6 +479,14 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
   <div id="r-list"></div>
   <div class="rtot" id="r-tot"></div>
   <div class="two"><button class="btn grey" onclick="closeM('m-rest')">Annuler</button><button class="btn green" onclick="saveRest()">Enregistrer</button></div>
+</div></div>
+<!-- QUAND ÉTAIT CE REPAS ? -->
+<div class="modal" id="m-time"><div class="box">
+  <h2>C'était quand ?</h2>
+  <div class="langs" id="t-j"></div>
+  <div class="langs" id="t-m"></div>
+  <div class="trow"><input class="t" id="t-d" type="date" aria-label="Jour" onchange="timeUI()"><input class="t" id="t-h" type="time" aria-label="Heure" onchange="timeUI()"></div>
+  <div class="two"><button class="btn grey" onclick="closeM('m-time')">Annuler</button><button class="btn green" onclick="saveTime()">Enregistrer</button></div>
 </div></div>
 <!-- NOM D'UN MENU -->
 <div class="modal" id="m-menu"><div class="box">
@@ -1054,8 +1062,23 @@ function flip(){dos=!dos;renderPlate()}
  Aucun modèle de téléphone n'est codé : on regarde seulement la place disponible.
  lay2 = écran plus large que haut : assiette à gauche, pile à droite (la pliure tombe entre les deux).
  gros = écran d'au moins 600 points dans les deux sens (tablette, téléphone pliant ouvert) : tout est plus grand. */
+/* Hauteur visible. Sur certains téléphones (pliant fermé, plein écran), le navigateur annonce une page plus haute que l'écran :
+ le bas de l'appli sortait alors de l'écran. On prend donc la plus petite des mesures fiables. */
+const ANDR=/Android/i.test(navigator.userAgent);
+function hautVisible(){
+  let h=innerHeight;const v=window.visualViewport,a=document.activeElement;
+  if(ANDR&&screen.height>200)h=Math.min(h,screen.height);
+  if(v&&Math.abs(v.scale-1)<.01&&v.height<h&&h-v.height<140&&!(a&&/INPUT|TEXTAREA/.test(a.tagName)))h=v.height; // au-delà de 140 px, c'est le clavier
+  return Math.round(h);
+}
+let VH=0;
+function hauteur(){
+  const h=hautVisible(),e=document.documentElement.style;if(h===VH)return;VH=h;
+  e.setProperty('--vh',h+'px');e.setProperty('--vb',Math.max(0,innerHeight-h)+'px');
+  layout();if(viewOn('plate'))renderPlate();if(viewOn('weight')&&cur){fitWheel();setVal(val,false)}
+}
 function layout(){
-  const w=innerWidth,h=innerHeight,b=document.body.classList;
+  const w=innerWidth,h=VH||hautVisible(),b=document.body.classList;
   b.toggle('lay2',w>=560&&w>h*1.08);b.toggle('gros',Math.min(w,h)>=600);
 }
 function renderPlate(){
@@ -1127,6 +1150,7 @@ document.addEventListener('pointerdown',ev=>{swA=swFerme(ev.target.closest('.sw'
 /* « FROMAGE BLANC NATURE » (écrit ainsi dans Open Food Facts) devient « Fromage blanc nature » */
 function joli(n){return String(n).replace(/^[^(]+/,m=>m.replace(/[^\p{L}]/gu,'').length>4&&m===m.toUpperCase()?m.charAt(0)+m.slice(1).toLowerCase():m)}
 function nvItem(p){const s=nvSum([p]);return T('Prot.')+' '+s[0].txt+' · '+T('Fibres')+' '+s[1].txt+' · '+s[2].txt}
+['resize','orientationchange','pageshow'].forEach(t=>window.addEventListener(t,()=>{hauteur();setTimeout(hauteur,350)}));['fullscreenchange','visibilitychange','focusout'].forEach(t=>document.addEventListener(t,()=>setTimeout(hauteur,300)));if(window.visualViewport)visualViewport.addEventListener('resize',hauteur);
 let rsT=0;window.addEventListener('resize',()=>{clearTimeout(rsT);rsT=setTimeout(()=>{layout();if(viewOn('plate'))renderPlate();if(viewOn('weight')){fitWheel();setVal(val,false)}},120)});
 if(window.matchMedia)try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>applyStyle())}catch(e){}
 function plateTotal(items){return items.reduce((s,p)=>s+p.g*p.c/100,0)}
@@ -2283,9 +2307,38 @@ function renderHist(){
     <div class="hdet" id="hd${i}">${phRepas(m)}${m.items.map(x=>`<div class="l">${pic(x.e,32,x.k)}<span>${x.al?'⚠️ ':''}${esc(fN(x))} · ${esc(qtxt(x))}</span><b>${fr(x.g*x.c/100)} g</b></div>`).join('')}<div class="nt">${nvLine(m.items)}</div>
     <div class="two"><button class="btn green" onclick="reuseMeal(${i})">${T('↩️ Remettre dans l\'assiette')}</button><button class="btn grey" onclick="openRest(${i})">${T('Il en restait')}</button></div>
     <button class="btn plusb" aria-expanded="false" onclick="const o=this.nextElementSibling.classList.toggle('on');this.setAttribute('aria-expanded',o)">${ico('dots',22,4)}${T('Plus')}</button>
-    <div class="hplus">${phAjout(m)}<button class="btn grey" onclick="newMenu(hist[${i}].items,'${esc(lab).replace(/&#39;/g,'\\&#39;')}')">${T('En faire un menu')}</button><button class="btn grey" onclick="delMeal(${i})">${T('Effacer')}</button></div></div></div><button class="del" aria-label="${T('Effacer ce repas de l\'historique ?')}" onclick="effRepas(${i})">${ico('trash',20,2.4)}${T('Effacer')}</button></div>`;
+    <div class="hplus">${phAjout(m)}<button class="btn grey" onclick="openTime(${i})">${T('Changer l\'heure du repas')}</button><button class="btn grey" onclick="newMenu(hist[${i}].items,'${esc(lab).replace(/&#39;/g,'\\&#39;')}')">${T('En faire un menu')}</button><button class="btn grey" onclick="delMeal(${i})">${T('Effacer')}</button></div></div></div><button class="del" aria-label="${T('Effacer ce repas de l\'historique ?')}" onclick="effRepas(${i})">${ico('trash',20,2.4)}${T('Effacer')}</button></div>`;
   });
   $('h-list').innerHTML=live+sum+h;
+}
+/* Repas noté en retard : on corrige le jour et l'heure. Le bilan, « Fréquents » et le nom du repas suivent l'heure.
+ Limité aux 6 derniers jours : le partage familial ne lit que 7 jours. */
+let TIM=null;
+const jourIso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),heureIso=d=>String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');
+const ilya=n=>{const d=new Date();d.setDate(d.getDate()-n);return d};
+function openTime(i){
+  const m=hist[i];if(!m)return;const d=new Date(m.t),j=jourIso(d),mi=jourIso(ilya(6));TIM=mealKey(m);
+  $('t-d').value=j;$('t-d').min=j<mi?j:mi;$('t-d').max=jourIso(new Date());$('t-h').value=heureIso(d);timeUI();$('m-time').classList.add('on');
+}
+function timeSet(id,v){$(id).value=v;timeUI()}
+function timeUI(){
+  const j=$('t-d').value,h=$('t-h').value,l=h&&mealLabel(new Date('2026-01-01T'+h))[1],b=(on,f,t)=>`<button class="${on?'on':''}" onclick="${f}">${t}</button>`;
+  $('t-j').innerHTML=[[0,T('Aujourd\'hui')],[1,T('Hier')]].map(([n,t])=>{const v=jourIso(ilya(n));return b(j===v,`timeSet('t-d','${v}')`,t)}).join('');
+  $('t-m').innerHTML=['08:00','12:30','16:30','19:30'].map(x=>{const [e,t]=mealLabel(new Date('2026-01-01T'+x));return b(l===t,`timeSet('t-h','${x}')`,pic(e,26)+t)}).join('');
+}
+function saveTime(){
+  const m=hist.find(x=>mealKey(x)===TIM),j=$('t-d').value,d=new Date(j+'T'+$('t-h').value);
+  if(!m){closeM('m-time');return}
+  if(isNaN(d)||j<$('t-d').min){info(T('Oups'),T('Choisis un jour de la semaine passée et une heure.'));return}
+  if(d>new Date()){info(T('Oups'),T('Cette heure n\'est pas encore passée.'));return}
+  closeM('m-time');const av=m.t,k=mealKey(m),pose=t=>{
+    const x=hist.find(y=>mealKey(y)===k);if(!x)return;x.t=t;hist.sort((a,b)=>a.t<b.t?1:-1);save('mp_hist',hist);
+    if(fam&&FB)FB.set(famPath()+'/repas/'+mealRid(x),mealDoc(x)).then(()=>{x.sync=1}).catch(syncFail);
+    if(viewOn('hist')){renderHist();const n=hist.indexOf(x);ouvreRepas(n);const e=$('hd'+n);if(e)e.closest('.sw').scrollIntoView({block:'nearest'})}
+  };
+  if(heureIso(d)===heureIso(new Date(av))&&j===jourIso(new Date(av)))return;
+  pose(d.toISOString());
+  annulable(mealLabel(d)[1]+' · '+d.toLocaleDateString(LOC,{weekday:'long',day:'numeric',month:'long'})+', '+d.toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit'}),()=>pose(av));
 }
 function reuseMeal(i){
   const go=()=>{plate=plate.concat(hist[i].items.map(entier));savePlate();show('plate')};
@@ -2805,7 +2858,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-22.5';
+const APP_VERSION='2026-12-22.6';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);
@@ -2966,7 +3019,7 @@ window.addEventListener('popstate',e=>{
 ['click','pointerup','keyup'].forEach(t=>document.addEventListener(t,()=>setTimeout(()=>{if(!$('m-ask').classList.contains('on'))delete $('m-ask').dataset.quit;retGarde()},0),true));
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&$('m-ask').dataset.quit){closeM('m-ask');delete $('m-ask').dataset.quit}}); // rouverte après être sortie
 
-registerSW();mouvUI();
+registerSW();mouvUI();hauteur();setTimeout(hauteur,1200);
 if(standalone())$('fs-btn').style.display='none';
 applyTitle();
 if(!role&&(hist.length||plate.length)){role='enfant';save('mp_role',role)}
