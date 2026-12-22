@@ -193,7 +193,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .st-ado .numbtn{font-family:Unbounded,Gabarito,sans-serif;font-size:clamp(30px,5.8vh,48px)}.st-adulte .numbtn{font-weight:500}
 .numbtn small{font-size:.45em}
 .numbtn i{display:block;font-style:normal;font-family:Gabarito,sans-serif;font-size:14px;color:var(--onsub);font-weight:500}
-.uwbtn{flex:none;margin:2px auto;background:var(--sec);color:var(--sect);border-radius:14px;padding:8px 14px;font-size:15px;font-weight:700;display:none}
+.uwbtn,#p-vide{position:relative}.uwbtn:after,#p-vide:after{content:'';position:absolute;inset:-6px}.uwbtn{flex:none;margin:2px auto;background:var(--sec);color:var(--sect);border-radius:14px;padding:8px 14px;font-size:15px;font-weight:700;display:none}
 .fine{flex:none;display:flex;gap:8px;margin:6px 0}
 .fine button{flex:1;background:var(--sec);color:var(--sect);border-radius:var(--rb);min-height:46px;font-size:20px;font-weight:700}
 .res{flex:none;display:flex;align-items:baseline;justify-content:space-between;padding:2px 4px;margin:4px 0 8px;font-size:18px;font-weight:600;color:var(--onsub)}
@@ -208,7 +208,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .st-ado .box,.st-adulte .box{border-radius:22px}
 .box h2{margin:0 0 12px;font-size:23px;font-weight:800;line-height:1.2}
 .box p{font-size:16px;line-height:1.4;margin:6px 0 10px}
-.box a{color:inherit}
+.box a:not(.btn){color:inherit}
 .box input.big{width:100%;font-size:32px;font-weight:700;text-align:center;padding:12px;border-radius:16px;border:3px solid var(--acc);background:var(--soft);margin-bottom:6px}
 .box label{display:block;text-align:left;font-size:14px;color:var(--sub);margin:8px 0 2px;font-weight:600}
 .box input.t{width:100%;font-size:19px;border:2px solid var(--line);border-radius:14px;padding:10px 12px;text-align:left;background:var(--soft)}
@@ -469,7 +469,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 <!-- MODAL CLAVIER -->
 <div class="modal" id="m-key"><div class="box">
   <h2 id="k-t">⚖️ Poids en grammes</h2>
-  <input class="big" id="k-in" type="number" inputmode="decimal" min="0" max="2000" step="any" onkeydown="if(event.key==='Enter')okKeypad()">
+  <input class="big" id="k-in" aria-label="Nombre" type="number" inputmode="decimal" min="0" max="2000" step="any" onkeydown="if(event.key==='Enter')okKeypad()">
   <div class="two"><button class="btn grey" onclick="closeM('m-key');resetPad()">Annuler</button><button class="btn green" onclick="okKeypad()">OK</button></div>
 </div></div>
 
@@ -1661,6 +1661,11 @@ function onSearch(){
   clearTimeout(qTimer);qTok++;
   const key=norm(raw);
   onl=onlineCache.has(key)?{state:'done',recs:onlineCache.get(key),q:raw}:{state:'idle',recs:[],q:raw};
+  // avec la grande liste de produits, on attend 80 ms sans nouvelle lettre : la frappe reste fluide sur les téléphones lents
+  clearTimeout(grT);if(raw&&BASE.length>20000)grT=setTimeout(()=>{if($('q').value.trim()===raw)cherche(raw,key)},80);else cherche(raw,key);
+}
+let grT=0;
+function cherche(raw,key){
   renderGrid();
   // En ligne automatiquement seulement si ma base trouve peu de produits (pour respecter les limites d'Open Food Facts)
   if(key.replace(/[^a-z0-9]/g,'').length>=2&&!onlineCache.has(key)&&lastLocalCom<8)qTimer=setTimeout(()=>runOnline(raw,false),900);
@@ -2234,7 +2239,7 @@ function openLabel(){
   $('x-ref').value=100;$('x-car').value='';$('x-w').value='';$('x-name').value='';xEmo='🛒';
   renderXEmo();calcX();show('label');
 }
-function renderXEmo(){$('x-emo').innerHTML=XEMO.map(e=>`<button class="${e===xEmo?'on':''}" onclick="xEmo='${e}';renderXEmo()">${pic(e,36)}</button>`).join('')}
+function renderXEmo(){$('x-emo').innerHTML=XEMO.map((e,i)=>`<button class="${e===xEmo?'on':''}" onclick="xEmo='${e}';renderXEmo()" aria-label="${T('Dessin')} ${i+1}">${pic(e,36)}</button>`).join('')}
 function xVals(){const g=id=>parseFloat(String($(id).value).replace(',','.'));return {ref:g('x-ref'),car:g('x-car'),w:g('x-w')}}
 function calcX(){
   const {ref,car,w}=xVals();
@@ -2800,7 +2805,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-22.4';
+const APP_VERSION='2026-12-22.5';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);
