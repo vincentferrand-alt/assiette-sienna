@@ -292,7 +292,7 @@ L.T={
 "Valeurs de la table Ciqual (ANSES) et d'Open Food Facts : indicatives. <b>En cas de doute, vérifie sur l'étiquette ou demande à un adulte.</b>":"Valori della tabella Ciqual (ANSES, Francia) e di Open Food Facts: indicativi. <b>Se hai un dubbio, controlla l'etichetta o chiedi a un adulto.</b>",
 "Pâtes, riz, semoule, lentilles… : l'étiquette est presque toujours pour le produit <b>cru</b>. Pèse alors avant la cuisson.":"Pasta, riso, couscous, lenticchie…: l'etichetta è quasi sempre per il prodotto <b>crudo</b>. Allora pesalo prima della cottura.",
 "Les produits se mettent à jour tout seuls quand l'appli est ouverte avec internet. Données : <a href=\"https://openfoodfacts.org\" target=\"_blank\" rel=\"noopener\">Open Food Facts</a> (licence ODbL) et table Ciqual de l'Anses (Licence Ouverte). Valeurs indicatives, à vérifier sur l'étiquette. L'appli ne remplace pas l'avis d'un professionnel de santé.":"I prodotti si aggiornano da soli quando l'app è aperta con internet. Dati: <a href=\"https://openfoodfacts.org\" target=\"_blank\" rel=\"noopener\">Open Food Facts</a> (licenza ODbL) e tabella Ciqual dell'Anses (Licenza Aperta). Valori indicativi, da controllare sull'etichetta. L'app non sostituisce il parere di un professionista sanitario.",
-"🔍 Chercher (pomme, pâtes, BN, Nutella…)":"🔍 Cerca (mela, pasta, Nutella…)",
+"Chercher un aliment":"Cerca un alimento",
 "Nom (facultatif) : Gâteaux de mamie":"Nome (facoltativo): Torta della nonna",
 "Ex : Gâteau de mamie":"Es.: Torta della nonna",
 "Ex : 45":"Es.: 45",

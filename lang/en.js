@@ -292,7 +292,7 @@ L.T={
 "Valeurs de la table Ciqual (ANSES) et d'Open Food Facts : indicatives. <b>En cas de doute, vérifie sur l'étiquette ou demande à un adulte.</b>":"Values from the Ciqual table (ANSES, France) and Open Food Facts: a guide only. <b>If in doubt, check the label or ask an adult.</b>",
 "Pâtes, riz, semoule, lentilles… : l'étiquette est presque toujours pour le produit <b>cru</b>. Pèse alors avant la cuisson.":"Pasta, rice, couscous, lentils…: read the packet carefully. Is the number for the <b>raw (dry)</b> food or the <b>cooked</b> food? Weigh it the same way.",
 "Les produits se mettent à jour tout seuls quand l'appli est ouverte avec internet. Données : <a href=\"https://openfoodfacts.org\" target=\"_blank\" rel=\"noopener\">Open Food Facts</a> (licence ODbL) et table Ciqual de l'Anses (Licence Ouverte). Valeurs indicatives, à vérifier sur l'étiquette. L'appli ne remplace pas l'avis d'un professionnel de santé.":"The products update by themselves when the app is opened with internet. Data: <a href=\"https://openfoodfacts.org\" target=\"_blank\" rel=\"noopener\">Open Food Facts</a> (ODbL licence) and the Ciqual table from Anses (Open Licence). Values are a guide only: check them on the label. The app does not replace advice from a health professional.",
-"🔍 Chercher (pomme, pâtes, BN, Nutella…)":"🔍 Search (apple, pasta, Nutella…)",
+"Chercher un aliment":"Search for a food",
 "Nom (facultatif) : Gâteaux de mamie":"Name (optional): Grandma's cakes",
 "Ex : Gâteau de mamie":"E.g. Grandma's cake",
 "Ex : 45":"E.g. 45",

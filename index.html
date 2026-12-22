@@ -69,7 +69,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .st-adulte .hero .ib{background:var(--sec);color:var(--sect);box-shadow:none;right:-34px}
 .hero .nb{flex:1;min-width:0;font-family:Unbounded,Gabarito,sans-serif;font-weight:800;color:var(--acc);line-height:1;letter-spacing:-.03em}
 .hero .nb small{display:block;font-size:clamp(13px,4vw,16px);font-weight:700;color:var(--on);letter-spacing:0;margin-top:7px}
-.st-ado .hero.face{justify-content:space-between;gap:8px}.st-ado .hero.face .pl{margin-right:22px}.st-ado .blk .im{width:72px}
+.st-ado .hero.face{justify-content:space-between;gap:8px}.st-ado .hero.face .pl{margin-right:50px}.st-ado .hero.face .ib{right:-50px}.st-ado .blk .im{width:72px}
 .hero svg text{font-family:Gabarito,sans-serif}
 .hero.col{flex-direction:column;gap:12px}.hero.col .nb{flex:none;text-align:center}
 .t{animation:tourne .22s ease-out}@keyframes tourne{from{transform:scaleX(0)}}
@@ -79,7 +79,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .st-adulte .sw .del{border-radius:8px}.sw.ca{border-radius:20px;margin-bottom:8px}.sw.ca .hrow{margin-bottom:0}.sw.ca .del,.st-adulte .sw.ca .del{border-radius:20px}.grid .sw.ca{margin-bottom:0}.st-adulte .grid .sw.ca{margin:0 0 8px}
 .leg{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;padding-bottom:8px;flex:none}.leg span{display:flex;align-items:center;gap:7px;height:26px;font-size:14px;min-width:0}.leg i{width:13px;height:13px;border-radius:4px;background:var(--f);flex:none}.leg em{font-style:normal;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--onsub)}.leg b{font-weight:700;white-space:nowrap}.gros .leg span{height:30px;font-size:17px}
 #toast button{background:#ffc21a;color:#0c1238;border-radius:12px;font-size:16px;font-weight:800;padding:0 14px;min-height:44px;flex:none}#toast.an{align-items:center;gap:12px;padding:8px 8px 8px 16px;text-align:left;width:max-content}.sw.vu .del{visibility:visible;transition:transform .2s ease-out}.sw.tire .gl,.sw.tire .del{transition:none}.gros .sw .del{font-size:18px}
-.sw.new{animation:pose .28s ease-out .18s both}.vol{position:fixed;z-index:5;pointer-events:none;display:flex;align-items:center;justify-content:center;will-change:transform}.pl svg{transform-box:fill-box;transform-origin:center}
+.sw.new{animation:pose .28s ease-out .18s both}.vol{position:fixed;z-index:5;pointer-events:none;display:flex;align-items:center;justify-content:center;will-change:transform}.pl svg,.oe,.bou{transform-box:fill-box;transform-origin:center}
 .modal.on{animation:fond .16s ease-out}.modal.on .box{animation:monte .22s cubic-bezier(.2,.9,.3,1.15)}@keyframes fond{from{opacity:0}}@keyframes monte{from{transform:translateY(26px) scale(.97)}}
 @keyframes pose{from{transform:translateY(-26px);opacity:0}}
 .mid{flex:none;min-height:0;display:flex;flex-direction:column;margin:8px 0}
@@ -283,7 +283,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
 .sem .j{display:flex;align-items:center;gap:12px;height:30px;font-size:16px}.sem .j span{width:44px}.sem .j b{width:62px;text-align:right;font-weight:600}
 .sem .j div{flex:1;height:14px;border-radius:7px;background:var(--sec);display:flex;overflow:hidden}.sem .j i{background:var(--f,var(--f0))}
 /* ---------- PHOTOS, SAUVEGARDE ---------- */
-.hero .ib.ph{right:auto;left:-22px}.st-adulte .hero .ib.ph{left:-34px}.st-ado .hero.face .ib.ph{left:auto;right:-22px;bottom:56px}
+.hero .ib.ph{right:auto;left:-22px}.st-adulte .hero .ib.ph{left:-34px}.st-ado .hero.face .ib.ph{left:auto;right:-50px;bottom:56px}
 .ib.ph.ok{padding:3px;background:#fff}.ib.ph img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
 #ph-img{display:block;max-width:100%;max-height:56vh;max-height:56dvh;margin:0 auto;border-radius:18px}#ph-p{font-size:15px;margin:10px 0 0;max-height:20vh;overflow:auto}
 #m-photo .two .btn{font-size:16px;padding:13px 4px}
@@ -412,7 +412,7 @@ h1{margin:0;font-family:var(--tf),Gabarito,sans-serif;font-weight:800;font-size:
     <button class="tool" onclick="openDirect()"><span data-ic="plus"></span>Glucides directs</button>
   </div>
   <div class="cats" id="cats"></div>
-  <div class="find"><input class="search" id="q" placeholder="🔍 Chercher (pomme, pâtes, BN, Nutella…)" oninput="onSearch()" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="scanb" data-ic="scan" aria-label="Scanner" onclick="openScan()"></button></div>
+  <div class="find"><input class="search" id="q" placeholder="Chercher un aliment" oninput="onSearch()" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="scanb" data-ic="scan" aria-label="Scanner" onclick="openScan()"></button></div>
   <div class="grid scroll" id="grid"></div>
   <div class="pkbar" id="pk-bar" style="display:none"></div>
 </section>
@@ -764,15 +764,51 @@ function glisse(av,ap,st,sens){ // l'écran d'avant part d'un côté, le nouveau
 /* Les aliments ajoutés volent jusqu'au centre de l'assiette */
 function vole(items){
   const a=$('hero').querySelector('.pl svg');if(!a||!mouv())return;
-  const r=a.getBoundingClientRect(),x1=r.left+r.width/2,y1=r.top+r.height/2,l=items.slice(0,6),z=document.body.classList.contains('gros')?120:88,un=l.length===1;
+  const r=a.getBoundingClientRect(),x1=r.left+r.width/2,y1=r.top+r.height/2,l=items.slice(0,6),z=document.body.classList.contains('gros')?120:88,un=l.length===1;regarde(0,8,520+l.length*70);
   l.forEach((p,i)=>{
     const e=document.createElement('div');e.className='vol';e.innerHTML=pic(p.e,z);e.style.cssText=`left:${-z/2}px;top:${-z/2}px;width:${z}px;height:${z}px`;document.body.appendChild(e);
     const x0=innerWidth*(un?.5:(i+1)/(l.length+1)),y0=innerHeight*(un?.5:.72),t=(x,y,s)=>`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) scale(${s})`;
     const an=e.animate([{transform:t(x0,y0,.8),opacity:0},{transform:t(x0,y0-24,1.1),opacity:1,offset:.25},{transform:t(x1,y1,.45),opacity:1,offset:.88},{transform:t(x1,y1,.2),opacity:0}],{duration:480,delay:i*70,easing:'ease-in-out',fill:'both'});
-    const fin=()=>{e.remove();if(i===l.length-1){const s=$('hero').querySelector('.pl svg');if(s&&s.animate)s.animate([{transform:'scale(1)'},{transform:'scale(1.05)'},{transform:'scale(1)'}],{duration:200,easing:'ease-out'})}};
+    const fin=()=>{e.remove();if(i===l.length-1){croque();const s=$('hero').querySelector('.pl svg');if(s&&s.animate)s.animate([{transform:'scale(1)'},{transform:'scale(1.05)'},{transform:'scale(1)'}],{duration:200,easing:'ease-out'})}};
     an.onfinish=fin;setTimeout(()=>{if(e.isConnected)e.remove()},1500);
   });
 }
+/* ---------- L'ASSIETTE VIVANTE ----------
+ L'anneau se remplit et le total défile jusqu'au nouveau chiffre ; le visage cligne des yeux et suit l'aliment du regard.
+ Règle : l'expression ne dépend JAMAIS des glucides ni de la quantité. Le visage ne juge pas ce qui est mangé. */
+let VIV={t:0,n:'',a:[]},vivT=0;
+const visage=()=>$('hero').querySelector('.yeux');
+function anneaux(){ // angles [début, fin] de chaque aliment, comme dans assiette()
+  const tot=plateTotal(plate),full=Math.max(SEUILS.a||100,tot);let a=0;const l=[];
+  plate.forEach(p=>{const v=p.g*p.c/100;if(!(v>0))return;const b=a+v/full*360;l.push([a,b]);a=b});return l;
+}
+function vivre(tot,vol){
+  const av=VIV,l=anneaux(),h=$('hero');VIV={t:tot,n:style,a:l};
+  if(dos||av.n!==style||!mouv()||Math.abs(av.t-tot)<.05)return;
+  const arcs=[...h.querySelectorAll('.arc')],svg=h.querySelector('.tot'),nb=(svg||h.querySelector('.nb'));if(!nb)return;
+  const txt=nb.firstChild,fini=txt.nodeValue,dec=/\D/.test(fini)||av.t%1>.04&&av.t%1<.96,rim=style==='adulte'?15:style==='ado'?34:26,R=152-8-rim/2;
+  const court=fr(av.t).length>fini.length; // le chiffre est écrit plus gros quand il est plus court : on ne fait défiler que l'anneau
+  const bout=av.a.length?av.a[av.a.length-1][1]:0,de=l.map((x,i)=>av.a[i]||[bout,bout]),att=vol?380:0,dur=vol?420:320,t0=performance.now();
+  const pose=k=>{
+    arcs.forEach((e,i)=>{if(!l[i])return;const a=de[i][0]+(l[i][0]-de[i][0])*k,b=de[i][1]+(l[i][1]-de[i][1])*k;e.setAttribute('d',b-a<.3?'':arcP(R,a+(a?Math.min(2.4,(b-a)/3):0),Math.min(b,359.9)))});
+    const v=av.t+(tot-av.t)*k;txt.nodeValue=k>=1||court?fini:dec?fr(v):fr(Math.round(v));
+  };
+  pose(0);const pas=t=>{if(!txt.isConnected)return;const x=Math.max(0,Math.min(1,(t-t0-att)/dur));pose(1-Math.pow(1-x,3));if(x<1)requestAnimationFrame(pas)};requestAnimationFrame(pas);
+  setTimeout(()=>{if(txt.isConnected)pose(1)},att+dur+400); // même si le téléphone saute des images, le bon total s'affiche
+}
+function cligne(un){ // un = clin d'œil d'un seul côté
+  const y=visage();if(!y||!mouv())return;
+  [...y.querySelectorAll('.oe')].forEach((e,i)=>{if(un&&i===0)return;e.animate([{transform:'scaleY(1)'},{transform:'scaleY(.08)',offset:un?.25:.5},{transform:'scaleY(.08)',offset:un?.75:.5},{transform:'scaleY(1)'}],{duration:un?460:170,easing:'ease-in-out'})});
+}
+function regarde(x,y,ms){const e=visage();if(!e||!mouv())return;const k=style==='ado'?.6:1,t=`translate(${x*k}px,${y*k}px)`;e.animate([{transform:'none'},{transform:t,offset:.2},{transform:t,offset:.8},{transform:'none'}],{duration:ms,easing:'ease-in-out'})}
+function croque(){const e=$('hero').querySelector('.bou');if(!e||!mouv())return;e.animate([{transform:'scale(1)'},{transform:'scale(.8,1.9)'},{transform:'scale(1)'},{transform:'scale(.8,1.6)'},{transform:'scale(1)'}],{duration:380})}
+function clin(){const s=$('hero').querySelector('.pl svg');cligne(1);if(s&&mouv())s.animate([{transform:'none'},{transform:'translateY(-10px) rotate(-3deg)'},{transform:'translateY(0) rotate(2deg)'},{transform:'none'}],{duration:460,easing:'ease-out'})}
+(function vie(){ // un clignement de temps en temps, seulement quand l'assiette est à l'écran
+  clearTimeout(vivT);vivT=setTimeout(()=>{
+    if(viewOn('plate')&&!dos&&!document.querySelector('.modal.on')&&!GLI&&!document.hidden){const z=Math.random();if(z<.7)cligne();else regarde(z<.8?-7:z<.9?7:0,z<.9?0:7,1300)}
+    vie();
+  },2600+Math.random()*3600);
+})();
 /* Petit rebond quand on tire un écran qui ne peut pas (ou plus) défiler */
 let REB=null;
 function rebCible(){const m=[...document.querySelectorAll('.modal.on .box')].pop();return m||document.querySelector('.view.on')}
@@ -912,7 +948,7 @@ function assiette(items,o){
   }
   g+=`<circle cx="160" cy="160" r="152" fill="${pl}"/><circle cx="160" cy="160" r="${R}" fill="none" stroke="${tr}" stroke-width="${rim}"/>`;
   const tot=items.reduce((x,p)=>x+p.g*p.c/100,0),full=Math.max(o.full||100,tot);let a=0;
-  items.forEach((p,i)=>{const v=p.g*p.c/100;if(!(v>0))return;const b=a+v/full*360;g+=`<path d="${arcP(R,a+(a?Math.min(2.4,(b-a)/3):0),Math.min(b,359.9))}" fill="none" stroke="${colOf(p,s)}" stroke-width="${rim}"/>`;a=b});
+  items.forEach((p,i)=>{const v=p.g*p.c/100;if(!(v>0))return;const b=a+v/full*360;g+=`<path class="arc" d="${arcP(R,a+(a?Math.min(2.4,(b-a)/3):0),Math.min(b,359.9))}" fill="none" stroke="${colOf(p,s)}" stroke-width="${rim}"/>`;a=b});
   if(ad&&!o.mini)for(let k=0;k<20;k++){const t=(k*18-90)*Math.PI/180,r1=ri+rim+(k%5?1:2),r2=ri+rim+8;g+=`<path d="M${(160+r1*Math.cos(t)).toFixed(1)} ${(160+r1*Math.sin(t)).toFixed(1)}L${(160+r2*Math.cos(t)).toFixed(1)} ${(160+r2*Math.sin(t)).toFixed(1)}" stroke="${ink}" stroke-width="${k%5?1.4:2.6}" opacity=".55"/>`}
   if(!ado&&!o.mini)g+=`<circle cx="160" cy="160" r="${ri-7}" fill="none" stroke="${dk?'#2b3675':'#d3dbf7'}" stroke-width="2"/>`;
   if(ad&&o.mini)g+=`<circle cx="160" cy="160" r="151" fill="none" stroke="#c9d1ee" stroke-width="3"/>`;
@@ -923,12 +959,13 @@ function assiette(items,o){
     L3.forEach((l,i)=>{const y=150+i*30,w=88;g+=`<path d="M${160-w} ${y}H${160+w}" stroke="${dk?'#46529b':'#d3dbf7'}" stroke-width="1.8"/><text x="${160-w}" y="${y+21}" font-size="17" font-weight="500" fill="${sub}">${l[0]}</text><text x="${160+w}" y="${y+21}" text-anchor="end" font-size="18" font-weight="800" fill="${ink}">${l[1]}</text>`});
     if(inc)g+=`<text x="160" y="255" text-anchor="middle" font-size="14" font-weight="600" fill="${ado?'#a8361c':dk?'#ffb08a':'#b03a12'}">${T('incomplet')}</text>`;
   }else if(!ad&&!(o.mini&&!items.length)){
-    if(ado)g+=`<g fill="${ink}"><path d="M106 132a19 19 0 0 0 38 0Z"/><path d="M176 132a19 19 0 0 0 38 0Z"/></g><path d="M98 131h54M168 131h54" stroke="${ink}" stroke-width="8" stroke-linecap="round"/><g fill="#fff"><circle cx="131" cy="139" r="4"/><circle cx="201" cy="139" r="4"/></g><path d="M140 190q24 15 46-5" fill="none" stroke="${ink}" stroke-width="8" stroke-linecap="round"/>`;
-    else g+=`<g fill="${ink}"><ellipse cx="124" cy="98" rx="9" ry="12"/><ellipse cx="196" cy="98" rx="9" ry="12"/></g><g fill="#fff"><circle cx="127" cy="93" r="3.4"/><circle cx="199" cy="93" r="3.4"/></g><path d="M150 110q10 9 20 0" fill="none" stroke="${ink}" stroke-width="5" stroke-linecap="round"/><g fill="#ff9db4"><ellipse cx="101" cy="118" rx="10" ry="6.5"/><ellipse cx="219" cy="118" rx="10" ry="6.5"/></g>`;
+    // .yeux = les deux yeux (le regard), .oe = un œil (clignement), .bou = la bouche
+    if(ado)g+=`<g class="yeux">${[[106,131],[176,201]].map(([x,c])=>`<g class="oe"><path d="M${x} 132a19 19 0 0 0 38 0Z" fill="${ink}"/><circle cx="${c}" cy="139" r="4" fill="#fff"/></g>`).join('')}</g><path d="M98 131h54M168 131h54" stroke="${ink}" stroke-width="8" stroke-linecap="round"/><path class="bou" d="M140 190q24 15 46-5" fill="none" stroke="${ink}" stroke-width="8" stroke-linecap="round"/>`;
+    else g+=`<g class="yeux">${[124,196].map(x=>`<g class="oe"><ellipse cx="${x}" cy="98" rx="9" ry="12" fill="${ink}"/><circle cx="${x+3}" cy="93" r="3.4" fill="#fff"/></g>`).join('')}</g><path class="bou" d="M150 110q10 9 20 0" fill="none" stroke="${ink}" stroke-width="5" stroke-linecap="round"/><g fill="#ff9db4"><ellipse cx="101" cy="118" rx="10" ry="6.5"/><ellipse cx="219" cy="118" rx="10" ry="6.5"/></g>`;
   }
   if(o.num){
     const t=fr(tot),z=ad?(t.length>4?70:t.length>3?84:98):(t.length>4?58:t.length>3?68:78),y=ad?182:192;
-    g+=`<text x="160" y="${y}" text-anchor="middle" font-size="${z}" font-weight="${ad?500:800}" fill="${ink}">${t}<tspan font-size="${Math.round(z*.42)}" dx="5">g</tspan></text><text x="160" y="${y+30}" text-anchor="middle" font-size="19" font-weight="600" fill="${dk?'#b9c3ee':'#4a558f'}">${T('de glucides')}</text>`;
+    g+=`<text class="tot" x="160" y="${y}" text-anchor="middle" font-size="${z}" font-weight="${ad?500:800}" fill="${ink}">${t}<tspan font-size="${Math.round(z*.42)}" dx="5">g</tspan></text><text x="160" y="${y+30}" text-anchor="middle" font-size="19" font-weight="600" fill="${dk?'#b9c3ee':'#4a558f'}">${T('de glucides')}</text>`;
   }
   const h=HAUT[acc]||0,cote=acc==='casque'?32:acc==='loup'?18:ad?2:0,W=320+2*cote,H=320+h;
   return `<svg role="img" aria-label="${fr(tot)} g" width="${o.w}" height="${Math.round(o.w*H/W)}" viewBox="${-cote} ${-h} ${W} ${H}">${g}</svg>`;
@@ -995,13 +1032,14 @@ function renderPlate(){
   const t=fr(tot),em=t.replace(/\D/g,'').length*.8+(/\D/.test(t)?.36:0)+.1;
   const fs=Math.round(Math.min(colonne?(gros?118:92):hh*.42,(face?col*.5:col*.9)/em,face?84:118));
   const acc=style==='adulte'?'rien':ACC[style]||'rien',hA=colonne?hh-fs-(gros?62:50):hh-8;
-  const w=assLarg(hA,face?col*.40:Math.min(col-64,gros?520:360),acc);
+  const w=assLarg(hA,face?Math.min(col*.36,col-58-fs*em):Math.min(col-64,gros?520:360),acc);
   const bi=`<button class="ib" aria-label="${dos?T('Revenir au total'):T('Protéines, fibres et énergie')}" onclick="flip()">${dos?ico('back',24,2.6):ico('info',30,3.2)}</button>`;
   const pl=`<div class="pl"><div class="${renderPlate.d!==dos?'t':''}" onclick="flip()">${assiette(plate,{w,full:SEUILS.a,dos,num:style!=='ado'&&!dos})}</div>${bi}${phBouton()}</div>`;
   renderPlate.d=dos;
   $('hero').className='hero'+(face?' face':'')+(colonne?' col':'');
   $('hero').innerHTML=ado?`<div class="nb" style="font-size:${fs}px">${t}<small>${T('g de glucides')}</small></div>${pl}`:pl;
   finPile();if(venus)vole(venus);
+  vivre(tot,!!venus);
 }
 function finPile(){const L=$('list');L.classList.toggle('more',L.scrollHeight-L.clientHeight-L.scrollTop>6)}
 $('list').addEventListener('scroll',finPile,{passive:true});
@@ -1126,7 +1164,7 @@ function saveMeal(items){
   if(sv-t>.04)m.srv=Math.round(sv*10)/10;
   phGarde(String(m.id));hist.unshift(m);syncMealAdded(m);
   hist=hist.slice(0,300);save('mp_hist',hist);
-  plate=[];dos=false;savePlate();renderPlate();if(ANN)toast('',0);
+  plate=[];dos=false;savePlate();renderPlate();if(ANN)toast('',0);if(viewOn('plate'))clin();
 }
 /* ---------- JE N'AI PAS TOUT MANGÉ ----------
  Chaque aliment garde s = grammes servis (et qs = unités servies) ; g devient ce qui a été mangé.
@@ -1537,7 +1575,14 @@ function topUse(){return Object.entries(use).map(([k,u])=>({k,...u})).sort((a,b)
 function renderPick(){
   $('cats').innerHTML=CATS.map(c=>`<button class="cat ${c.id===cat?'on':''}" style="--f:${(style==='ado'?FAMA:FAMK)[c.id]||''}" onclick="cat='${c.id}';$('q').value='';onl={state:'idle',recs:[],q:''};renderPick()">${c.id==='fav'?ico('star',16,2,1):c.id==='men'?ico('menu',16,3):FAMK[c.id]?'<i></i>':''}${c.n}</button>`).join('');pkBar();
   $('cats').style.display=$('q').value.trim()?'none':'flex';$('v-pick').classList.toggle('cher',!!$('q').value.trim());
-  renderGrid();
+  catVue();renderGrid();
+}
+/* la catégorie choisie reste toujours visible dans la rangée */
+function catVue(){
+  const c=$('cats'),o=c.querySelector('.on');if(!o||!c.clientWidth)return;
+  const x=Math.max(0,Math.min(c.scrollWidth-c.clientWidth,o.offsetLeft-c.offsetLeft-(c.clientWidth-o.offsetWidth)/2)),d=x-c.scrollLeft;if(Math.abs(d)<2)return;
+  if(catVue.vu===cat||!mouv()||c.dataset.pret!=='1'){c.scrollLeft=x}else c.scrollTo({left:x,behavior:'smooth'});
+  catVue.vu=cat;c.dataset.pret='1';
 }
 function onSearch(){
   const raw=$('q').value.trim();
@@ -2636,7 +2681,7 @@ function applyIcons(){
 /* ---------- MISE À JOUR DE L'APPLI ----------
  APP_VERSION change à chaque nouvelle version publiée. L'appli regarde sur le site s'il y a plus récent
  (à l'ouverture et quand on y revient) et propose de mettre à jour. Les repas et réglages ne sont jamais effacés. */
-const APP_VERSION='2026-12-19.11';
+const APP_VERSION='2026-12-22.1';
 let updChecked=0,updNew='';
 async function fetchSiteVersion(){
   const r=await fetch('./index.html',{cache:'no-store'});if(!r.ok)throw new Error('http '+r.status);

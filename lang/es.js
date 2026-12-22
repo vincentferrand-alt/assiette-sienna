@@ -292,7 +292,7 @@ L.T={
 "Valeurs de la table Ciqual (ANSES) et d'Open Food Facts : indicatives. <b>En cas de doute, vérifie sur l'étiquette ou demande à un adulte.</b>":"Valores de la tabla Ciqual (ANSES, Francia) y de Open Food Facts: orientativos. <b>Si dudas, comprueba la etiqueta o pregunta a un adulto.</b>",
 "Pâtes, riz, semoule, lentilles… : l'étiquette est presque toujours pour le produit <b>cru</b>. Pèse alors avant la cuisson.":"Pasta, arroz, cuscús, lentejas…: la etiqueta casi siempre es para el producto <b>crudo</b>. Pésalo entonces antes de cocinarlo.",
 "Les produits se mettent à jour tout seuls quand l'appli est ouverte avec internet. Données : <a href=\"https://openfoodfacts.org\" target=\"_blank\" rel=\"noopener\">Open Food Facts</a> (licence ODbL) et table Ciqual de l'Anses (Licence Ouverte). Valeurs indicatives, à vérifier sur l'étiquette. L'appli ne remplace pas l'avis d'un professionnel de santé.":"Los productos se actualizan solos cuando la app está abierta con internet. Datos: <a href=\"https://openfoodfacts.org\" target=\"_blank\" rel=\"noopener\">Open Food Facts</a> (licencia ODbL) y tabla Ciqual de Anses (Licencia Abierta). Valores orientativos, a comprobar en la etiqueta. La app no sustituye la opinión de un profesional sanitario.",
-"🔍 Chercher (pomme, pâtes, BN, Nutella…)":"🔍 Buscar (manzana, pasta, Nutella…)",
+"Chercher un aliment":"Buscar alimento",
 "Nom (facultatif) : Gâteaux de mamie":"Nombre (opcional): Bizcocho casero",
 "Ex : Gâteau de mamie":"Ej.: Bizcocho de la abuela",
 "Ex : 45":"Ej.: 45",
